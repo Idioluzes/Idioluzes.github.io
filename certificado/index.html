@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Conferir certificado — Grande Ateu</title>
+<!--
+  CONFERÊNCIA DO CERTIFICADO (26/11/2026)
+  É a página que abre quando alguém aponta a câmera para o QR Code do certificado.
+  O QR leva a .../certificado/?c=GA-XXXX-XXXX-XXXX; a página lê o registro em
+  escola_biblica/certificados/<código> no banco (o mesmo que o app grava ao emitir,
+  lib/nucleo/certificado_online.dart) e diz se ele existe.
+
+  Publicar: esta pasta "certificado" vai para a raiz do site (idioluzes.github.io).
+  O endereço do QR mora na planilha de links do app (aba config, certificado_conferencia).
+  Trocou o banco de lugar? Troque BANCO abaixo.
+-->
+<style>
+  :root {
+    --papel: #FBF6EA; --tinta: #2F2A22; --ouro: #B08D3F; --suave: #6B6455;
+    --fundo: #EFE7D4; --ok: #2E6B3A; --ruim: #8C2F23;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --papel: #24211B; --tinta: #F1EADB; --ouro: #C9A85A; --suave: #B5AC98;
+            --fundo: #171511; --ok: #7BC48A; --ruim: #E58B7D; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--fundo); color: var(--tinta);
+    font-family: Georgia, "PT Serif", "Times New Roman", serif;
+    display: flex; align-items: center; justify-content: center; padding: 24px 16px;
+  }
+  .folha {
+    width: 100%; max-width: 560px; background: var(--papel);
+    border: 3px solid var(--ouro); outline: 1px solid var(--ouro); outline-offset: -9px;
+    padding: 36px 28px; text-align: center;
+  }
+  .marca { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--suave); }
+  h1 { font-size: 26px; margin: 14px 0 6px; text-wrap: balance; }
+  .selo { font-size: 15px; font-weight: bold; letter-spacing: .04em; }
+  .ok { color: var(--ok); } .ruim { color: var(--ruim); }
+  .nome { font-size: 24px; font-weight: bold; text-transform: uppercase; margin: 22px 0 4px; word-break: break-word; }
+  .linha { width: 70%; margin: 0 auto 18px; border-top: 1px solid var(--ouro); }
+  .dado { font-size: 16px; line-height: 1.55; margin: 4px 0; }
+  .codigo { margin-top: 26px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; color: var(--suave); word-break: break-all; }
+  .nota { margin-top: 18px; font-size: 12.5px; line-height: 1.5; color: var(--suave); }
+</style>
+</head>
+<body>
+<main class="folha">
+  <div class="marca">A Bíblica Palavra do Grande Ateu</div>
+  <h1 id="titulo">Conferindo o certificado…</h1>
+  <div id="selo" class="selo"></div>
+  <div id="corpo"></div>
+  <div id="codigo" class="codigo"></div>
+  <p class="nota">Esta página confere que o certificado foi emitido pelo app, com estes dados.
+    Os dados são preenchidos pela própria pessoa; é um comprovante de percurso pessoal,
+    não um diploma emitido por instituição de ensino.</p>
+</main>
+<script>
+  // O banco de dados do app (Realtime Database, só leitura daqui).
+  const BANCO = 'https://grandeateu-testes-default-rtdb.firebaseio.com';
+  const CAMINHO = 'escola_biblica/certificados';
+  const MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto',
+                 'setembro','outubro','novembro','dezembro'];
+
+  const $ = (id) => document.getElementById(id);
+  // Tudo entra por textContent: nada do banco vira HTML.
+  function linha(texto, classe) {
+    const p = document.createElement('p');
+    p.className = classe || 'dado';
+    p.textContent = texto;
+    $('corpo').appendChild(p);
+  }
+  function porExtenso(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    return m ? `${Number(m[3])} de ${MESES[Number(m[2]) - 1]} de ${m[1]}` : (iso || '');
+  }
+  function falhou(titulo, explicacao) {
+    $('titulo').textContent = titulo;
+    $('selo').textContent = '✗ NÃO CONFIRMADO';
+    $('selo').className = 'selo ruim';
+    linha(explicacao);
+  }
+
+  const codigo = (new URLSearchParams(location.search).get('c') || '').trim().toUpperCase();
+  $('codigo').textContent = codigo ? `código de conferência ${codigo}` : '';
+
+  if (!/^GA-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}$/.test(codigo)) {
+    falhou('Código inválido',
+      'O endereço não traz um código de certificado do Grande Ateu (GA-XXXX-XXXX-XXXX). '
+      + 'Aponte a câmera de novo para o QR Code do certificado.');
+  } else {
+    fetch(`${BANCO}/${CAMINHO}/${encodeURIComponent(codigo)}.json`)
+      .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then((c) => {
+        if (!c || typeof c !== 'object' || !c.nome) {
+          falhou('Certificado não encontrado',
+            'Nenhum certificado com este código foi registrado pelo app. Se ele acabou de ser '
+            + 'emitido sem internet, quem o emitiu precisa emitir de novo com conexão.');
+          return;
+        }
+        $('titulo').textContent = 'Certificado válido';
+        $('selo').textContent = '✓ CONFIRMADO';
+        $('selo').className = 'selo ok';
+        linha(String(c.nome), 'nome');
+        const traco = document.createElement('div');
+        traco.className = 'linha';
+        $('corpo').appendChild(traco);
+        linha(`concluiu o curso de ${String(c.curso || '')}`);
+        linha(`Emitido em ${porExtenso(String(c.emitido_em || ''))}`);
+        if (Number.isFinite(c.acertos) && Number.isFinite(c.de) && c.de > 0) {
+          linha(`Prova da Escola Bíblica: ${c.acertos} acertos em ${c.de}`);
+        }
+      })
+      .catch(() => falhou('Não consegui conferir agora',
+        'O servidor não respondeu. Confira a conexão e abra o QR Code de novo.'));
+  }
+</script>
+</body>
+</html>
