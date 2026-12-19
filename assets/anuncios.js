@@ -1,0 +1,172 @@
+// ═══════════════════════════════════════════════════════════════════════════
+//  SITE › O ANÚNCIO DA LATERAL ESQUERDA (19/12/2026)
+//
+//  Pedido dele: "quero que o site tenha ads... pra eu ganhar dinheiro... iria ser na parte lateral
+//  esquerda" — "a lateral direita do site ficou com os botões de redes sociais e a parte esquerda
+//  comportará os adsense... adsense vertical". E: "só vai aparecer adsense se a pessoa acessar via
+//  computador... se o formato da tela da pessoa for de celular... não permite visualização".
+//
+//  • Só aparece com espaço de verdade: à ESQUERDA da coluna do cabeçalho (header .max-w-6xl), onde a
+//    barra das redes fica do lado de lá. O maior que couber: 300 × 600, 160 × 600 ou 120 × 600; sem espaço, nem carrega o
+//    script do anúncio (celular, tablet, notebook estreito).
+//  • Fica parado abaixo do cabeçalho e sobe para não cobrir o rodapé.
+//  • A configuração vem de /assets/anuncios_config.json, feito por tool/site_anuncios.dart a partir da
+//    planilha de links do app (modo teste | adsense | desligado). Este arquivo é a FONTE: o gerador
+//    copia para o site (assets/anuncios.js).
+//      – teste: o bloco de EXEMPLO do Google (Google Publisher Tag), que mostra anúncio sem conta e
+//        não paga nada; pedido sem cookies (limitedAds), para não precisar de aviso de cookies;
+//      – adsense: o bloco vertical da conta dele (ca-pub-… e data-ad-slot).
+// ═══════════════════════════════════════════════════════════════════════════
+(function () {
+  'use strict';
+  if (window.__gaAnuncios) return; // a troca de página do site (SPA) não recarrega os scripts
+  window.__gaAnuncios = true;
+
+  var TOPO = 130;            // o mesmo topo da barra das redes, do outro lado
+  var ALTURA = 600;
+  var ROTULO = 18;           // a linha "Publicidade" em cima
+  var COLADO = 4;            // distância até a linha do conteúdo: a MESMA da barra das redes, do outro lado
+  var FOLGA = 8;             // respiro mínimo até a borda da tela
+  var aside = null, larguraEscolhida = 0, carregado = false, cfg = null;
+
+  function larguraQueCabe() {
+    if (window.innerWidth < 768 || !cabeNaAltura()) return 0; // sem altura para o anúncio inteiro: nem carrega
+    var cnt = document.querySelector('header .max-w-6xl') || document.querySelector('header > div');
+    if (!cnt) return 0;
+    var livre = cnt.getBoundingClientRect().left - COLADO - FOLGA;
+    if (livre >= 300) return 300;   // "half page" (300 × 600): o vertical que mais rende
+    if (livre >= 160) return 160;
+    if (livre >= 120) return 120;
+    return 0;
+  }
+
+  function criar(largura) {
+    aside = document.createElement('aside');
+    aside.id = 'ga-anuncio-esq';
+    aside.setAttribute('aria-label', 'Publicidade');
+    aside.style.cssText = 'position:fixed;z-index:48;display:none;width:' + largura + 'px;';
+    var rotulo = document.createElement('div');
+    rotulo.textContent = 'Publicidade';
+    rotulo.style.cssText = 'height:' + ROTULO + 'px;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;' +
+      'color:#8B8B8B;text-align:center;font-family:sans-serif;';
+    var vaga = document.createElement('div');
+    vaga.id = 'ga-anuncio-esq-vaga';
+    vaga.style.cssText = 'width:' + largura + 'px;height:' + ALTURA + 'px;text-align:center;';
+    aside.appendChild(rotulo);
+    aside.appendChild(vaga);
+    document.body.appendChild(aside);
+    return vaga;
+  }
+
+  function posicionar() {
+    if (!aside) return;
+    var cnt = document.querySelector('header .max-w-6xl') || document.querySelector('header > div');
+    var largura = larguraQueCabe();
+    if (!cnt || largura < larguraEscolhida) { aside.style.display = 'none'; return; }
+    var esquerda = cnt.getBoundingClientRect().left;
+    // 19/12/2026, pedido dele: a borda DIREITA do anúncio alinhada à linha do conteúdo, na mesma
+    // distância que as redes ficam da linha da direita (espelho da barra social)
+    aside.style.left = Math.round(esquerda - COLADO - larguraEscolhida) + 'px';
+    // sobe junto com o rodapé DO SITE (o último <footer> visível — há páginas com <footer> dentro do
+    // conteúdo, que deixavam o anúncio fora da tela, lá em cima), para não ficar por cima dele
+    var limite = window.innerHeight;
+    var rodapes = document.querySelectorAll('footer');
+    for (var i = rodapes.length - 1; i >= 0; i--) {
+      var rr = rodapes[i].getBoundingClientRect();
+      if (rr.height > 0) { limite = rr.top - 16; break; }
+    }
+    if (!cabeNaAltura()) { aside.style.display = 'none'; return; }
+    // tela baixa (notebook): sobe até logo abaixo do cabeçalho para caber INTEIRO (anúncio cortado
+    // não conta e fica feio)
+    var alto = ALTURA + ROTULO;
+    var topoBase = Math.max(topoMinimo(), Math.min(TOPO, window.innerHeight - 8 - alto));
+    var topo = Math.max(8 - alto, Math.min(topoBase, limite - alto));
+    aside.style.top = topo + 'px';
+    aside.style.display = 'block';
+  }
+
+  // O primeiro ponto livre embaixo do cabeçalho (quando ele fica preso no alto da tela).
+  function topoMinimo() {
+    var h = document.querySelector('header');
+    if (!h) return 8;
+    var pos = getComputedStyle(h).position;
+    return pos === 'fixed' || pos === 'sticky' ? Math.max(8, h.getBoundingClientRect().bottom + 8) : 8;
+  }
+
+  function cabeNaAltura() {
+    return window.innerHeight - 8 - topoMinimo() >= ALTURA + ROTULO;
+  }
+
+  function carregarScript(src, extra) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    if (extra) extra(s);
+    document.head.appendChild(s);
+  }
+
+  function anuncioDeTeste(vaga) {
+    carregarScript(cfg.testeScript);
+    window.googletag = window.googletag || { cmd: [] };
+    googletag.cmd.push(function () {
+      // o bloco de exemplo do Google tem só 160 × 600 e 120 × 600: pede o maior que couber (sem sorteio)
+      var tamanhos = larguraEscolhida >= 160 ? [[160, ALTURA]] : [[120, ALTURA]]; // o exemplo só tem 160 e 120 (sem 300 × 600)
+      googletag.defineSlot(cfg.testeBloco, tamanhos, vaga.id).addService(googletag.pubads());
+      // sem cookies (o script vem do endereço "limited ads" do Google — ver a planilha de links)
+      googletag.pubads().setPrivacySettings({ limitedAds: true });
+      googletag.pubads().addEventListener('slotRenderEnded', function (e) {
+        if (e.isEmpty) { aside.style.visibility = 'hidden'; return; } // sem anúncio: nem o rótulo
+        ajustarAoAnuncio(e.size && e.size[0]);
+      });
+      googletag.enableServices();
+      googletag.display(vaga.id);
+    });
+  }
+
+  // O anúncio que veio pode ser mais estreito que o espaço (160 num espaço de 300): a coluna encolhe
+  // para a largura dele e continua colada à linha do conteúdo, com o rótulo em cima dele.
+  function ajustarAoAnuncio(largura) {
+    if (!largura || largura >= larguraEscolhida) return;
+    larguraEscolhida = largura;
+    aside.style.width = largura + 'px';
+    document.getElementById('ga-anuncio-esq-vaga').style.width = largura + 'px';
+    posicionar();
+  }
+
+  function anuncioAdsense(vaga) {
+    carregarScript(cfg.adsenseScript + '?client=' + encodeURIComponent(cfg.adsenseCliente), function (s) {
+      s.crossOrigin = 'anonymous';
+    });
+    var ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.cssText = 'display:inline-block;width:' + larguraEscolhida + 'px;height:' + ALTURA + 'px;';
+    ins.setAttribute('data-ad-client', cfg.adsenseCliente);
+    ins.setAttribute('data-ad-slot', cfg.adsenseBloco);
+    vaga.appendChild(ins);
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  }
+
+  function talvezMostrar() {
+    if (!cfg || carregado) { posicionar(); return; }
+    var largura = larguraQueCabe();
+    if (!largura) return; // sem espaço: nada carrega
+    larguraEscolhida = largura;
+    carregado = true;
+    var vaga = criar(largura);
+    posicionar();
+    if (cfg.modo === 'adsense') anuncioAdsense(vaga); else anuncioDeTeste(vaga);
+  }
+
+  fetch('/assets/anuncios_config.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (c) {
+      if (!c || c.modo === 'desligado') return;
+      if (c.modo === 'adsense' && !(c.adsenseCliente && c.adsenseBloco)) return; // conta ainda não preenchida
+      cfg = c;
+      talvezMostrar();
+    })
+    .catch(function () { /* sem a configuração, o site segue sem anúncio */ });
+
+  window.addEventListener('resize', talvezMostrar, { passive: true });
+  window.addEventListener('scroll', posicionar, { passive: true });
+})();

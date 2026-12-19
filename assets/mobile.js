@@ -360,8 +360,7 @@
         <div>
           <p style="margin:0 0 8px;font-size:.7rem;color:#9B9B9B;font-weight:700;text-transform:uppercase;letter-spacing:.07em;">Fonte</p>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button data-leitura-fonte="playfair" style="background:#1A3A5C;color:#fff;border:1px solid #1A3A5C;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'PT Serif',serif;">Padrão</button>
-            <button data-leitura-fonte="pt-serif" style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'PT Serif',serif;">PT Serif</button>
+            <button data-leitura-fonte="pt-serif" style="background:#1A3A5C;color:#fff;border:1px solid #1A3A5C;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'PT Serif',serif;">PT Serif</button>
             <button data-leitura-fonte="spectral" style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Spectral',serif;">Spectral</button>
             <button data-leitura-fonte="neuton"   style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Neuton',serif;">Neuton</button>
             <button data-leitura-fonte="inter"    style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Inter',sans-serif;">Inter</button>
@@ -455,6 +454,7 @@
           <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1.5px;">
             <li><a href="/sobre/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Sobre</a></li>
             <li><a href="/faq/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">FAQ</a></li>
+            <li><a href="/politica/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Política</a></li>
             <li><a href="/sitemap.xml" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Sitemap</a></li>
             <li><a href="#" data-placeholder style="color:#bfdbfe;text-decoration:none;font-size:.73rem;display:flex;align-items:center;gap:5px;"><svg width="11" height="11" viewBox="0 0 24 24" fill="#FF6600" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="19" r="3"/><path d="M4 4a16 16 0 0116 16" stroke="#FF6600" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M4 11a9 9 0 019 9" stroke="#FF6600" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>RSS</a></li>
           </ul>
@@ -1083,6 +1083,56 @@
   });
 
 
+  // ── ITEM "EM BREVE": O MOUSE VIRA "indisponível" ──────────────────
+  // 19/12/2026, pedido dele: "quando o mouse passar em cima ao invés do mouse em si aparecer um
+  // 'indisponível'... só pra pessoa entender que aquela opção ainda está indisponível". O item
+  // continua sem clique (pointer-events:none no custom.css), então quem fica embaixo do mouse é o
+  // menu: a conta é pela posição de cada item "em breve" visível. Sobre um deles, a seta some e o
+  // rótulo anda junto com o mouse. No toque (celular), o rótulo aparece 1,2 s onde o dedo tocou.
+  (function () {
+    var rot = document.createElement('div');
+    rot.id = 'ga-indisponivel';
+    rot.textContent = 'indisponível';
+    rot.setAttribute('aria-hidden', 'true');
+    rot.style.cssText = 'position:fixed;z-index:10000;left:0;top:0;display:none;pointer-events:none;' +
+      'padding:3px 9px;border-radius:999px;background:#1C1C1E;color:#fff;border:1px solid rgba(255,255,255,.35);' +
+      'font-size:.72rem;font-weight:600;line-height:1.2;letter-spacing:.02em;white-space:nowrap;' +
+      'transform:translate(-50%,-50%);box-shadow:0 2px 8px rgba(0,0,0,.25);';
+    document.body.appendChild(rot);
+    var sobre = false, tempo = null;
+    function emBreveEm(x, y) {
+      var itens = document.querySelectorAll('[data-placeholder]');
+      for (var i = 0; i < itens.length; i++) {
+        var r = itens[i].getBoundingClientRect();
+        if (r.width && r.height && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return true;
+      }
+      return false;
+    }
+    function mostrar(x, y) { rot.style.left = x + 'px'; rot.style.top = y + 'px'; rot.style.display = 'block'; }
+    function esconder() {
+      rot.style.display = 'none';
+      if (sobre) { document.documentElement.style.cursor = ''; sobre = false; }
+    }
+    document.addEventListener('mousemove', function (e) {
+      if (emBreveEm(e.clientX, e.clientY)) {
+        mostrar(e.clientX, e.clientY);
+        if (!sobre) { document.documentElement.style.cursor = 'none'; sobre = true; }
+      } else if (sobre) {
+        esconder();
+      }
+    }, { passive: true });
+    document.addEventListener('mouseout', function (e) { if (!e.relatedTarget && !tempo) esconder(); });
+    window.addEventListener('scroll', function () { if (!tempo) esconder(); }, { passive: true });
+    document.addEventListener('touchstart', function (e) {
+      var t = e.touches && e.touches[0];
+      if (!t || !emBreveEm(t.clientX, t.clientY)) return;
+      mostrar(t.clientX, t.clientY - 30);
+      clearTimeout(tempo);
+      tempo = setTimeout(function () { tempo = null; esconder(); }, 1200);
+    }, { passive: true });
+  })();
+
+
   // ── NAVEGAÇÃO SPA ─────────────────────────────────────────────────
   // Ao clicar em qualquer link interno troca só o <main> + URL.
   // Header, footer, drawer e modais ficam intactos.
@@ -1116,7 +1166,7 @@
   // o mesmo valia para Votações, Compactador de PDF, Jornada etc. Página com
   // script PRÓPRIO abre carregando de verdade — e sair dela também, para não
   // sobrar timer, mapa ou ouvinte da página anterior. O resto continua SPA.
-  // Não contam: o mobile.js, o analytics.js, o JSON-LD, o tema e o botão do menu
+  // Não contam: o mobile.js, o analytics.js, o anuncios.js, o JSON-LD, o tema e o botão do menu
   // que toda página da Bíblia repete.
   function _temScriptProprio(d) {
     var ss = d.querySelectorAll('body script');
@@ -1124,7 +1174,7 @@
       var s = ss[i], src = s.getAttribute('src') || '', tipo = s.getAttribute('type') || '';
       var txt = s.textContent || '';
       if (tipo === 'application/ld+json') continue;
-      if (/\/assets\/(mobile|analytics)\.js$/.test(src)) continue;
+      if (/\/assets\/(mobile|analytics|anuncios)\.js$/.test(src)) continue; // o anúncio da lateral está em toda página
       if (!src && txt.length < 600 && /localStorage\.gaTheme|getElementById\('menu-btn'\)/.test(txt)) continue;
       return true;
     }
@@ -1719,11 +1769,12 @@
   // Persistido em localStorage como 'gaLeitura'.
   // Aplicado via <style id="ga-leitura-style"> injetado no <head>.
 
-  var _LEITURA_DEF = { fonte: 'playfair', tamanho: 'md', linha: 'med', letra: 'med' };
+  // 19/12/2026: não existe fonte "Padrão" (pedido dele): a de fábrica é a PT Serif, já marcada ao abrir o site.
+  var _LEITURA_DEF = { fonte: 'pt-serif', tamanho: 'md', linha: 'med', letra: 'med' };
   var _gaLeitura   = Object.assign({}, _LEITURA_DEF);
 
   var _FONTE_MAP   = {
-    'playfair': "'PT Serif', Georgia, serif",
+    'playfair': "'PT Serif', Georgia, serif", // nome antigo do "Padrão": quem tinha salvo vira PT Serif
     'pt-serif': "'PT Serif', Georgia, serif",
     'spectral': "'Spectral', Georgia, serif",
     'neuton':   "'Neuton', Georgia, serif",
@@ -1741,6 +1792,8 @@
       if (s) {
         var parsed = JSON.parse(s);
         _gaLeitura = Object.assign({}, _LEITURA_DEF, parsed);
+        // 19/12/2026: o "Padrão" (playfair) saiu — quem o tinha salvo fica com a PT Serif marcada.
+        if (_gaLeitura.fonte === 'playfair' || !_FONTE_MAP[_gaLeitura.fonte]) _gaLeitura.fonte = 'pt-serif';
       }
     } catch(e) {}
   }
@@ -1750,7 +1803,7 @@
   }
 
   function _gerarCSSLeitura(cfg) {
-    var font = _FONTE_MAP[cfg.fonte]   || _FONTE_MAP['playfair'];
+    var font = _FONTE_MAP[cfg.fonte]   || _FONTE_MAP['pt-serif'];
     var size = _SIZE_MAP[cfg.tamanho]  || '1rem';
     var lh   = _LH_MAP[cfg.linha]     || '1.7';
     var ls   = _LS_MAP[cfg.letra]     || '0em';
@@ -1775,7 +1828,7 @@
   function _atualizarPreviaLeitura(cfg) {
     var pp = document.getElementById('leitura-previa-p');
     if (!pp) return;
-    pp.style.fontFamily    = _FONTE_MAP[cfg.fonte]  || _FONTE_MAP['playfair'];
+    pp.style.fontFamily    = _FONTE_MAP[cfg.fonte]  || _FONTE_MAP['pt-serif'];
     pp.style.fontSize      = _SIZE_MAP[cfg.tamanho] || '1rem';
     pp.style.lineHeight    = _LH_MAP[cfg.linha]     || '1.7';
     pp.style.letterSpacing = _LS_MAP[cfg.letra]     || '0em';
@@ -1848,7 +1901,7 @@
 
   // Inicialização: carrega do localStorage e aplica
   _carregarLeitura();
-  if (_gaLeitura.fonte !== 'playfair' || _gaLeitura.tamanho !== 'md' || _gaLeitura.linha !== 'med' || _gaLeitura.letra !== 'med') {
+  if (_gaLeitura.fonte !== 'pt-serif' || _gaLeitura.tamanho !== 'md' || _gaLeitura.linha !== 'med' || _gaLeitura.letra !== 'med') {
     _aplicarLeitura(_gaLeitura);
   }
 

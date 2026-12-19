@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <script>try{if(localStorage.gaTheme==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="A Política de Privacidade do site e a do app Sagradas Escrituras. Grande Ateu."/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="googlebot" content="index, follow"/>
+  <meta name="GPTBot" content="index, follow"/>
+  <meta name="ClaudeBot" content="index, follow"/>
+  <meta name="bingbot" content="index, follow"/>
+  <meta property="og:title" content="Política | Grande Ateu"/>
+  <meta property="og:description" content="A Política de Privacidade do site e a do app Sagradas Escrituras."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://grandeateu.com/politica/"/>
+  <meta property="og:locale" content="pt_BR"/>
+  <link rel="canonical" href="https://grandeateu.com/politica/"/>
+  <title>Política | Grande Ateu</title>
+  <link rel="stylesheet" href="/assets/tailwind.min.css"/>
+  <link rel="stylesheet" href="/assets/custom.css"/>
+</head>
+<body class="font-sans antialiased bg-fundo text-texto">
+
+  <header class="bg-fundo border-b border-borda sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16" aria-label="Navegação principal">
+        <div class="flex items-center gap-3">
+          <button id="menu-btn" class="md:hidden p-2 -ml-2" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="text-texto-sec text-sm font-sans font-normal">| A Bíblia</span></a>
+        </div>
+                <!-- Desktop: nav + dropdowns -->
+        <ul class="hidden md:flex items-center gap-5 text-sm font-semibold text-texto">
+
+          <!-- BÍBLIA -->
+          <li style="position:relative;">
+            <button id="btn-biblia" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Bíblia Online <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-biblia" style="display:none;position:absolute;top:calc(100% + 10px);left:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:160px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="/biblia/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Conheça</a>
+              <a href="/t1/An/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Leia</a>
+              <a href="/escola-biblica/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Escola Bíblica</a>
+            </div>
+          </li>
+
+          <!-- LOJA -->
+          <li><a href="/loja/" style="font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;text-decoration:none;">Loja</a></li>
+
+          <!-- REDES -->
+          <li style="position:relative;">
+            <button id="btn-redes" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Redes <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-redes" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:150px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="#" data-externo="https://play.google.com/store/apps/details?id=com.google.android.apps.maps" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#01875F" style="flex-shrink:0;"><path d="M8 5v14l11-7z"/></svg>
+                Google Play
+              </a>
+              <a href="#" data-externo="https://apps.apple.com/app/id585027354" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#555" style="flex-shrink:0;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                App Store
+              </a>
+              <a href="#" data-externo="https://whatsapp.com/channel/0029VbBSupFAjPXGrgFRxG0V" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                Canal do WhatsApp
+              </a>
+              <a href="#" data-externo="https://www.instagram.com/px.cairao/" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#E1306C" style="flex-shrink:0;"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                Instagram
+              </a>
+              <a href="#" data-externo="https://www.tiktok.com/@tiktok" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#EE1D52" style="flex-shrink:0;"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                TikTok
+              </a>
+              <a href="#" data-externo="https://www.youtube.com/c/VlogdoCair%C3%A3oOficial" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#FF0000" style="flex-shrink:0;"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Canal do YouTube
+              </a>
+              <a href="#" data-externo="https://t.me/grandeAteu" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#229ED9" style="flex-shrink:0;"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                Canal Telegram
+              </a>
+              <a href="#" data-externo="https://open.spotify.com/show/3Syhvdb5dtjkxixtXnQ0G0" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#1DB954" style="flex-shrink:0;"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+                Podcast (Spotify)
+              </a>
+            </div>
+          </li>
+
+          <!-- DIA RUIM? -->
+          <li style="position:relative;">
+            <button id="btn-diaruim" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Dia Ruim? <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-diaruim" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);min-width:200px;">
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Aconselhamentos</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Reflexões Diárias</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Plano de Leitura</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Mensagens de Afirmação</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Descanse em Paz</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Depressão</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Perda do Emprego</a>
+            </div>
+          </li>
+
+          <!-- SE ENVOLVA -->
+          <li style="position:relative;">
+            <button id="btn-envolva" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Se Envolva <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-envolva" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);min-width:220px;">
+              <a href="/se-envolva/compactador-de-pdf/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Compactador de PDF</a>
+              <a href="/se-envolva/votacoes/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Votações e Questionário</a>
+              <a href="/se-envolva/leia-e-poste/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Leia e Poste!</a>
+              <a href="/se-envolva/conecateu/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">ConecAteu</a>
+              <a href="/se-envolva/classificados/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Classificados</a>
+              <a href="/se-envolva/postagens/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Postagens</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Listas de Distribuição</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Enviar Material</a>
+            </div>
+          </li>
+
+          <!-- COSMOVISÃO -->
+          <li style="position:relative;">
+            <button id="btn-cosmo" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Cosmovisão <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-cosmo" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:215px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="/jornada/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Jornada</a>
+              <a href="/piramide/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Pirâmide Ateia</a>
+              <a href="/dicionario/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Dicionário Bíblico</a>
+              <a href="/declaracao/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Declaração de Fé Genuína</a>
+              <a href="/afirmacoes/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Afirmações</a>
+              <a href="/condutas/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Condutas Esperadas</a>
+            </div>
+          </li>
+
+          <!-- Bandeiras -->
+          <li class="flex items-center gap-2">
+            <a href="/" title="Português"><img src="/assets/flags/br.svg" alt="PT" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=en&u=https%3A%2F%2Fidioluzes.github.io" title="English"><img src="/assets/flags/us.svg" alt="EN" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=es&u=https%3A%2F%2Fidioluzes.github.io" title="Español"><img src="/assets/flags/es.svg" alt="ES" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=de&u=https%3A%2F%2Fidioluzes.github.io" title="Deutsch"><img src="/assets/flags/de.svg" alt="DE" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=fr&u=https%3A%2F%2Fidioluzes.github.io" title="Français"><img src="/assets/flags/fr.svg" alt="FR" width="24" height="17" style="border-radius:2px;display:block;"></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="bg-acento text-white py-14 sm:py-20 px-4" aria-labelledby="politica-titulo">
+      <div class="max-w-3xl mx-auto text-center">
+        <p class="font-sans text-xs uppercase tracking-widest text-blue-200 mb-4">Projeto</p>
+        <h1 id="politica-titulo" class="font-serif text-4xl sm:text-5xl font-bold leading-tight mb-4">Política</h1>
+        <p class="font-sans text-base text-blue-100 max-w-xl mx-auto leading-relaxed">A Política de Privacidade do site e a do app Sagradas Escrituras.</p>
+      </div>
+    </section>
+
+    <!-- POLITICA DO APP: gerado por tool/site_politica.dart (projeto do app) a partir de o texto do próprio gerador — NÃO editar à mão: mude a planilha do app e rode o gerador de novo. -->
+    <section class="py-12 px-4">
+      <div class="max-w-3xl mx-auto">
+        <nav aria-label="As duas políticas" class="grid sm:grid-cols-2 gap-4 mb-12">
+          <a href="#do-site" class="block border border-borda rounded-lg p-5 hover:border-acento"><p class="font-sans text-xs uppercase tracking-widest text-texto-sec mb-1">Política de Privacidade</p><p class="font-serif text-xl font-bold text-acento">Do site</p></a>
+          <a href="#do-app" class="block border border-borda rounded-lg p-5 hover:border-acento"><p class="font-sans text-xs uppercase tracking-widest text-texto-sec mb-1">Política de Privacidade</p><p class="font-serif text-xl font-bold text-acento">Do app Sagradas Escrituras</p></a>
+        </nav>
+
+        <article id="do-site" class="mb-16">
+          <h2 class="font-serif text-3xl font-bold text-acento mb-2">Política de Privacidade do site</h2>
+          <p class="font-sans text-sm text-texto-sec mb-8">Atualizada em 19 de dezembro de 2026.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">A quem vale</h3>
+          <p class="mb-4 leading-relaxed">Esta política vale para o site do Grande Ateu, nos dois endereços em que ele é publicado (idioluzes.github.io e grandeateu-testes.web.app), que são cópias do mesmo site. O app Sagradas Escrituras tem a política dele, logo abaixo.</p>
+          <p class="mb-4 leading-relaxed">O site não tem cadastro nem login: ninguém precisa dizer o nome, o e-mail ou o telefone para ler, votar, publicar ou curtir.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">O que fica só no seu navegador</h3>
+          <p class="mb-4 leading-relaxed">Para lembrar as suas escolhas, o site guarda no próprio navegador (no &quot;armazenamento local&quot;, não em cookies):</p>
+          <ul class="list-disc pl-6 mb-4 space-y-1">
+            <li class="leading-relaxed">o tema claro ou escuro;</li>
+            <li class="leading-relaxed">a letra, o tamanho e os espaçamentos do &quot;Personalizar Leitura&quot;;</li>
+            <li class="leading-relaxed">a ordem escolhida no Leia e Poste!;</li>
+            <li class="leading-relaxed">quais Mini Artigos você curtiu;</li>
+            <li class="leading-relaxed">um código aleatório deste navegador (como &quot;aparelho_&quot; seguido de 12 letras e números), que assina o que você publica sem precisar de nome nem de conta.</li>
+          </ul>
+          <p class="mb-4 leading-relaxed">Isso não sai do seu aparelho por conta própria. Para apagar, limpe os dados deste site nas configurações do navegador (o código novo que nascer depois não terá ligação com o antigo).</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">O que você publica fica público</h3>
+          <p class="mb-4 leading-relaxed">Quando você publica no Leia e Poste! (postagens, comentários e curtidas), vota ou responde o censo em Votações e Questionário, propõe uma enquete, marca um ponto no ConecAteu, anuncia nos Classificados ou curte um Mini Artigo, isso vai para o banco de dados do projeto, no Firebase (Google) — o mesmo do app —, junto com o código do navegador e a data.</p>
+          <p class="mb-4 leading-relaxed">Tudo isso fica visível para todo mundo, no site e no app. Os textos passam por uma moderação automática. Não escreva o que não quer tornar público: nos Classificados, por exemplo, o contato que você escrever aparece aberto no anúncio.</p>
+          <p class="mb-4 leading-relaxed">Onde a tela oferece editar, pausar ou apagar, só o navegador que publicou consegue fazer isso.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">Localização</h3>
+          <p class="mb-4 leading-relaxed">O site só usa a sua localização quando você toca no botão de localização do ConecAteu ou dos Classificados, e o navegador pede a sua permissão antes. A posição serve para mostrar o mapa onde você está e só vai para o servidor se você salvar um ponto ou um anúncio naquele lugar.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">O que roda só no seu aparelho</h3>
+          <p class="mb-4 leading-relaxed">O Compactador de PDF trabalha dentro do navegador: o arquivo não sai do seu computador. As imagens das Postagens também são montadas no navegador.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">Serviços de fora que o site usa</h3>
+          <ul class="list-disc pl-6 mb-4 space-y-1">
+            <li class="leading-relaxed">Hospedagem: GitHub Pages (GitHub) e Firebase Hosting (Google). Como em qualquer site, quem entrega as páginas recebe o endereço IP e os dados do navegador de quem as abre.</li>
+            <li class="leading-relaxed">Mapas: as imagens dos mapas vêm de servidores do OpenStreetMap e da Esri, que recebem o endereço IP e a região mostrada.</li>
+            <li class="leading-relaxed">Áudios e arquivos: a narração e as amostras vêm do GitHub.</li>
+            <li class="leading-relaxed">Tradução: as bandeiras de idioma abrem o Google Tradutor com o endereço da página.</li>
+            <li class="leading-relaxed">Anúncios: em telas largas de computador, a lateral esquerda mostra um anúncio do Google. Hoje é um anúncio de TESTE, pedido no modo sem cookies do Google (&quot;anúncios limitados&quot;). Antes de os anúncios de verdade (Google AdSense) começarem, esta política será atualizada, explicando os cookies e as escolhas que você terá.</li>
+            <li class="leading-relaxed">Estatística de acesso: nenhuma ferramenta de estatística está ligada.</li>
+          </ul>
+          <p class="mb-4 leading-relaxed">Os links para redes sociais, lojas e outros sites abrem páginas que seguem as políticas de cada um.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">Cookies</h3>
+          <p class="mb-4 leading-relaxed">O site não grava cookies próprios, e o anúncio de teste é pedido sem cookies.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">Seus direitos</h3>
+          <p class="mb-4 leading-relaxed">Pela Lei Geral de Proteção de Dados (LGPD), você pode pedir para saber, corrigir ou apagar o que tem a ver com você. O que você publicou pode ser apagado no próprio site, pelo mesmo navegador, onde a tela oferece. Para os outros pedidos, use a tela de Contato do app Sagradas Escrituras.</p>
+          <h3 class="font-serif text-xl font-bold mt-8 mb-3">Mudanças nesta política</h3>
+          <p class="mb-4 leading-relaxed">Quando o site mudar o que faz com os seus dados, esta página muda junto, com a data nova no topo.</p>
+        </article>
+
+        <article id="do-app" class="border-t border-borda pt-12">
+          <h2 class="font-serif text-3xl font-bold text-acento mb-4">Política de Privacidade do app Sagradas Escrituras</h2>
+          <p class="text-texto-sec leading-relaxed" style="opacity:.6">Em breve: a política do app, a mesma que acompanha o Sagradas Escrituras, estará aqui.</p>
+        </article>
+      </div>
+    </section>
+    <!-- /POLITICA DO APP -->
+
+  </main>
+
+  <footer class="bg-acento text-white py-12 px-4" role="contentinfo">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm font-sans">
+      <div>
+        <p class="font-serif text-lg font-bold mb-2">Grande Ateu</p>
+        <p class="text-blue-200 leading-relaxed">A Bíblia Sagrada — 3 tomos · 37 livros originais.</p>
+      </div>
+      <nav aria-label="Cosmovisão">
+        <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Cosmovisão</p>
+        <ul class="space-y-2">
+          <li><a href="/declaracao/" class="text-blue-100 hover:text-white transition-colors">Declaração de Fé Genuína</a></li>
+          <li><a href="/afirmacoes/" class="text-blue-100 hover:text-white transition-colors">Afirmações</a></li>
+          <li><a href="/condutas/" class="text-blue-100 hover:text-white transition-colors">Condutas Esperadas</a></li>
+          <li><a href="/dicionario/" class="text-blue-100 hover:text-white transition-colors">Dicionário Bíblico</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Links">
+        <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Links</p>
+        <ul class="space-y-2">
+          <li><a href="/biblia/" class="text-blue-100 hover:text-white transition-colors">A Bíblia Sagrada</a></li>
+          <li><a href="/t1/" class="text-blue-100 hover:text-white transition-colors">Começar a Ler</a></li>
+          <li><a href="/" class="text-blue-100 hover:text-white transition-colors">Início</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-blue-800 text-center font-sans text-xs text-blue-300">
+      © 2025 Grande Ateu. Obra literária secular. Todos os textos originais.
+    </div>
+  </footer>
+
+  <script src="/assets/mobile.js"></script>
+  <script src="/assets/anuncios.js" defer></script>
+  <script src="/assets/analytics.js"></script>
+</body>
+</html>
