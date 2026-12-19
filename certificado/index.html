@@ -101,6 +101,12 @@
             + 'emitido sem internet, quem o emitiu precisa emitir de novo com conexão.');
           return;
         }
+        // 29/11/2026: o administrador pode revogar (pelo app de controle dele).
+        if (c.revogado === true) {
+          falhou('Certificado revogado',
+            'Este certificado foi emitido, mas depois foi revogado e não vale mais.');
+          return;
+        }
         $('titulo').textContent = 'Certificado válido';
         $('selo').textContent = '✓ CONFIRMADO';
         $('selo').className = 'selo ok';
