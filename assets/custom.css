@@ -129,3 +129,13 @@ html.dark .hover\:shadow-md:hover {
   transition: background-color 200ms ease, color 200ms ease,
               border-color 200ms ease, box-shadow 200ms ease !important;
 }
+
+/* 19/12/2026: item "em breve" (ainda sem página) — sem aviso ao tocar (pedido dele: "não quero essa
+   msg... é só deixar o texto desta opção com coloração menos tonalizada e fazer com que o mouse não
+   seja clicável naquela área"). Vale para o menu do computador, a gaveta do celular e qualquer outro
+   [data-placeholder]. O clique é segurado também no mobile.js (teclado). */
+[data-placeholder] {
+  opacity: .45;
+  pointer-events: none;
+  cursor: default;
+}

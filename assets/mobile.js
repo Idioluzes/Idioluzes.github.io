@@ -258,7 +258,6 @@
           <li><a href="/jornada/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Jornada</a></li>
           <li><a href="/piramide/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Pirâmide Ateia</a></li>
           <li><a href="/dicionario/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Dicionário Bíblico</a></li>
-          <li><a href="/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Grande Ateu</a></li>
           <li><a href="/declaracao/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Declaração de Fé Genuína</a></li>
           <li><a href="/afirmacoes/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Afirmações</a></li>
           <li><a href="/condutas/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Condutas Esperadas</a></li>
@@ -1073,7 +1072,9 @@
 
     // Itens "em breve"
     const ph = e.target.closest('[data-placeholder]');
-    if (ph) { e.preventDefault(); alert('Em breve.'); return; }
+    // 19/12/2026: sem o aviso "Em breve." (pedido dele) — o item fica apagado e sem clique pelo
+    // custom.css ([data-placeholder]); isto só segura quem chegar nele pelo teclado.
+    if (ph) { e.preventDefault(); return; }
 
     // Fechar modal ao clicar no overlay (fora do conteúdo interno)
     if (e.target.id === 'modal-externo' || e.target.id === 'modal-config' || e.target.id === 'modal-leitura') {
