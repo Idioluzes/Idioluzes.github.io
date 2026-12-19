@@ -1,0 +1,54 @@
+# Nomes dos livros da Bíblia tradicional — BLOQUEADOS como palavra (com ou sem
+# acento, qualquer capitalização). Ex.: "Levítico", "deuteronomio", "GÊNESIS".
+#
+# ⚠️ FICARAM DE FORA de propósito os nomes que também são NOME DE PESSOA ou
+# palavra comum (dariam falso positivo no fórum): joão, pedro, tiago, mateus,
+# marcos, lucas, rute, ester, daniel, samuel, joel, amós, ageu, naum, judas,
+# timóteo, tito, filemom, números, juízes, reis, atos. Se quiser algum desses
+# bloqueado mesmo assim, é só adicionar aqui.
+#
+# ⚠️ POTENCIAL FALSO POSITIVO (mantidos porque você pediu "nome dos livros",
+# mas avise se incomodar): romanos (também são gentílicos/povos).
+#
+# Um por linha, minúsculas e SEM acento.
+genesis
+exodo
+levitico
+deuteronomio
+josue
+cronicas
+esdras
+neemias
+salmos
+proverbios
+eclesiastes
+canticos
+cantares
+isaias
+jeremias
+lamentacoes
+ezequiel
+oseias
+abdias
+jonas
+miqueias
+habacuque
+sofonias
+zacarias
+malaquias
+romanos
+corintios
+galatas
+efesios
+filipenses
+colossenses
+tessalonicenses
+hebreus
+apocalipse
+baruc
+tobias
+judite
+sabedoria
+eclesiastico
+macabeus
+coríntios

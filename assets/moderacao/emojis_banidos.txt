@@ -1,0 +1,56 @@
+# Emojis BLOQUEADOS na moderação — um por linha.
+# Qualquer texto que CONTENHA um destes é barrado.
+# A variação com/sem seletor (U+FE0F) é tratada como igual pelo código,
+# então não precisa listar as duas formas.
+# O resto dos emojis é aceito normalmente.
+#
+# --- religiosos / símbolos de fé ---
+🛐
+🕉️
+✡️
+☸️
+☯️
+✝️
+☦️
+☪️
+🕎
+🔯
+🙌
+🙏
+💒
+⛪️
+🕌
+🇻🇦
+# --- identidade / bandeiras ---
+⚧️
+🌈
+🏳️‍🌈
+🏳️‍⚧️
+# --- bandeiras de países bloqueadas ---
+🇮🇱
+🇺🇸
+# --- afeto entre pessoas do mesmo sexo / casais / beijos ---
+👩‍❤️‍👩
+👨‍❤️‍👨
+👨‍❤️‍💋‍👨
+👩‍❤️‍💋‍👩
+💏
+👬
+👭
+❤️‍🔥
+# --- violência / morte / hostilidade ---
+🔪
+💀
+☠️
+🏴‍☠️
+🤬
+👹
+👺
+# --- nojo / repulsa ---
+🤮
+🤢
+# --- outros ---
+🚬
+# --- de mãos dadas, mesmo sexo (base ZWJ; cobre todos os tons de pele) ---
+👩‍🤝‍👩
+👨‍🤝‍👨

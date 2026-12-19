@@ -1,0 +1,292 @@
+{
+ "tags": [
+  {
+   "tag": "RELIGIÃO / FILOSOFIA",
+   "rotulo": "REL/FIL",
+   "cor": "#6A1B9A"
+  },
+  {
+   "tag": "POLÍTICA",
+   "rotulo": "POLÍTICA",
+   "cor": "#1565C0"
+  },
+  {
+   "tag": "SOCIAL",
+   "rotulo": "SOCIAL",
+   "cor": "#2E7D32"
+  }
+ ],
+ "enquetes": [
+  {
+   "tag": "RELIGIÃO / FILOSOFIA",
+   "titulo": "A ciência responde melhor às perguntas sobre a origem do universo do que a religião?",
+   "opcoes": [
+    "Sim, completamente",
+    "Em parte",
+    "Não",
+    "Depende da pergunta"
+   ],
+   "multipla": false,
+   "data": "01/06/2025",
+   "autor": "Grande Ateu"
+  },
+  {
+   "tag": "SOCIAL",
+   "titulo": "O ensino religioso deveria ser proibido em escolas públicas?",
+   "opcoes": [
+    "Sim, totalmente",
+    "Só se for opcional",
+    "Não, deve continuar",
+    "Sem opinião"
+   ],
+   "multipla": false,
+   "data": "03/06/2025",
+   "autor": "Anônimo"
+  },
+  {
+   "tag": "POLÍTICA",
+   "titulo": "Escolha até 2 pautas que você considera mais urgentes para o Brasil:",
+   "opcoes": [
+    "Saúde pública",
+    "Educação laica",
+    "Liberdade de expressão",
+    "Separação igreja-Estado",
+    "Ciência e tecnologia"
+   ],
+   "multipla": true,
+   "data": "05/06/2025",
+   "autor": "Grande Ateu"
+  }
+ ],
+ "censo": [
+  {
+   "pergunta": "Como você se identifica conforme a Bíblica Palavra do Grande Ateu?",
+   "opcoes": [
+    "Ateu",
+    "cético",
+    "agnóstico",
+    "xxx"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Qual sua faixa etária?",
+   "opcoes": [
+    "0 a 18 anos",
+    "19 a 28 anos",
+    "29 a 38 anos",
+    "39 a 48 anos",
+    "49 a 58 anos",
+    "59 a 68 anos",
+    "69 anos ou mais"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "De que UF você é?",
+   "opcoes": [
+    "AC",
+    "AL",
+    "AM",
+    "AP",
+    "BA",
+    "CE",
+    "DF",
+    "ES",
+    "GO",
+    "MA",
+    "MG",
+    "MS",
+    "MT",
+    "PA",
+    "PB",
+    "PE",
+    "PI",
+    "PR",
+    "RJ",
+    "RN",
+    "RO",
+    "RR",
+    "RS",
+    "SC",
+    "SE",
+    "SP",
+    "TO",
+    "Moro fora do Brasil"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Sexo?",
+   "opcoes": [
+    "Masculino",
+    "Feminino"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Renda familiar bruta de sua casa?",
+   "opcoes": [
+    "Até 2 salários mínimos",
+    "De 2 a 4 salários mínimos",
+    "De 4 a 10 salários mínimos",
+    "De 10 a 20 salários mínimos",
+    "Mais de 20 salários mínimos"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Instrução escolar?",
+   "opcoes": [
+    "Fundamental incompleto",
+    "Fundamental completo",
+    "Médio incompleto",
+    "Médio completo",
+    "Superior incompleto",
+    "Superior completo",
+    "Pós-graduação"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Ocupação?",
+   "opcoes": [
+    "Estudante",
+    "Empregado com carteira assinada",
+    "Servidor público",
+    "Autônomo",
+    "Empresário",
+    "Desempregado",
+    "Aposentado",
+    "Do lar",
+    "Outra"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Moradia?",
+   "opcoes": [
+    "Capital do Estado",
+    "Cidade do interior",
+    "Zona rural"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Residência?",
+   "opcoes": [
+    "Própria",
+    "Alugada",
+    "Dos pais ou de favor"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Estado civil?",
+   "opcoes": [
+    "Solteiro(a)",
+    "Casado(a)",
+    "Outro"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Condução?",
+   "opcoes": [
+    "Táxi/aplicativo",
+    "Carro",
+    "Moto",
+    "Ônibus",
+    "Metrô",
+    "Outro"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Desconvertido ou sempre se sentiu Ateu?",
+   "opcoes": [
+    "Desconvertido (já tive religião)",
+    "Sempre me senti Ateu"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Quais as 3 redes sociais que você mais usa?",
+   "opcoes": [
+    "YouTube",
+    "Pinterest",
+    "Facebook",
+    "Instagram",
+    "TikTok",
+    "X (Twitter)",
+    "Threads",
+    "Outro"
+   ],
+   "maximo": 3
+  },
+  {
+   "pergunta": "Hobbies (preferências no tempo livre)?",
+   "opcoes": [
+    "Leitura",
+    "Filmes e séries",
+    "Música",
+    "Esportes e academia",
+    "Games",
+    "Viagens",
+    "Culinária",
+    "Natureza e trilhas",
+    "Arte e artesanato",
+    "Ciência e tecnologia",
+    "Outro"
+   ],
+   "maximo": 3
+  },
+  {
+   "pergunta": "Espectro político?",
+   "opcoes": [
+    "Esquerda",
+    "Centro-esquerda",
+    "Centro",
+    "Centro-direita",
+    "Direita",
+    "Não me identifico com nenhum"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Espectro social?",
+   "opcoes": [
+    "Progressista",
+    "Moderado",
+    "Conservador",
+    "Não me identifico com nenhum"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Espectro econômico?",
+   "opcoes": [
+    "Estado forte (intervencionista)",
+    "Social-democrata (misto)",
+    "Liberal (mercado livre)",
+    "Libertário (Estado mínimo)",
+    "Não me identifico com nenhum"
+   ],
+   "maximo": 1
+  },
+  {
+   "pergunta": "Espectro filosófico?",
+   "opcoes": [
+    "Materialista / naturalista",
+    "humanista secular",
+    "cético / racionalista",
+    "Existencialista",
+    "Estoico",
+    "Niilista",
+    "Pragmático",
+    "Outro"
+   ],
+   "maximo": 1
+  }
+ ]
+}

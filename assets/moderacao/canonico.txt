@@ -1,0 +1,5 @@
+# Ajuste canônico de texto: o que ACHAR (esquerda) vira a FORMA da direita.
+# Um por linha, no formato:   padrão => forma
+# (junta os antigos canonico_padrao.txt + canonico_forma.txt num arquivo só)
+grande ateu => Grande Ateu
+jornada da ateização => Jornada da Ateização

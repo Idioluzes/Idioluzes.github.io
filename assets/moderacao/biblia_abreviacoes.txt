@@ -1,0 +1,87 @@
+# Abreviações de livros da Bíblia tradicional — BLOQUEADAS quando aparecem
+# como REFERÊNCIA, ou seja, seguidas de número. Ex.: Lv2:4, lv7:9, lV7,2,
+# Lv 9.36, lv9, Lv 8.  (a abreviação sozinha, sem número, NÃO é bloqueada)
+#
+# ⚠️ NÃO inclua aqui as abreviações que COLIDEM com as siglas dos livros do
+# app (An, Se, ... At, Ap, Gl, Ex, Pr, Jo, Co, Pd): bloqueá-las quebraria as
+# referências do próprio "Bíblia no app". Por isso Atos/Apocalipse/Gálatas/
+# Êxodo/Provérbios/João/Coríntios/Pedro ficam de fora (ou só com prefixo 1/2).
+#
+# Também ficam de fora "os" e "na" (artigos comuns antes de número: "os 3", "na 2").
+#
+# Um por linha, minúsculas. O código monta: \b(abrev)\.?\s*\d+([:.,]\d+)?\b
+gn
+lv
+nm
+dt
+js
+jz
+rt
+1sm
+2sm
+1rs
+2rs
+1cr
+2cr
+ed
+esd
+ne
+et
+est
+sl
+pv
+ec
+ecl
+ct
+is
+jr
+lm
+ez
+dn
+jl
+ab
+ob
+jn
+mq
+hc
+hab
+sf
+ag
+zc
+ml
+am
+mt
+mc
+lc
+rm
+1co
+2co
+1cor
+2cor
+ef
+fp
+fl
+cl
+1ts
+2ts
+1tm
+2tm
+tt
+fm
+hb
+tg
+1pe
+2pe
+1pd
+2pd
+1jo
+2jo
+3jo
+jd
+br
+tb
+jt
+sb
+eclo
+1mc
+2mc

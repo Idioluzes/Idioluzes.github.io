@@ -62,8 +62,8 @@ NOVOS_NAV = '''          <!-- DIA RUIM? -->
               Se Envolva ''' + CHEVRON + '''
             </button>
             <div id="drop-envolva" style="''' + DROP_BASE + '''min-width:220px;">
-              <a href="#" data-placeholder style="''' + BLOCK_STYLE + '''">Votações</a>
-              <a href="#" data-placeholder style="''' + BLOCK_STYLE + '''">Fórum</a>
+              <a href="/se-envolva/votacoes/" style="''' + BLOCK_STYLE + '''">Votações e Questionário</a>
+              <a href="/se-envolva/leia-e-poste/" style="''' + BLOCK_STYLE + '''">Leia e Poste!</a>
               <a href="#" data-placeholder style="''' + BLOCK_STYLE + '''">Listas de Distribuição</a>
               <a href="#" data-placeholder style="''' + BLOCK_STYLE + '''">Enviar Material</a>
             </div>
