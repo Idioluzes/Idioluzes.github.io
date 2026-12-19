@@ -1,0 +1,426 @@
+{
+ "categorias": [
+  {
+   "nome": "Passagens Bíblicas",
+   "assuntos": [
+    "Fé Genuína",
+    "Salvação",
+    "Grande Ateu",
+    "Perfeição"
+   ]
+  },
+  {
+   "nome": "Motivacional e Sentimentos",
+   "assuntos": [
+    "Alegria",
+    "Perseverança",
+    "Confiança"
+   ]
+  },
+  {
+   "nome": "Datas Comemorativas",
+   "assuntos": [
+    "Nascimento",
+    "Casamento",
+    "Aniversário",
+    "Natal",
+    "Ano Novo"
+   ]
+  },
+  {
+   "nome": "Eventos",
+   "assuntos": [
+    "Aniversário",
+    "Casamento",
+    "Formatura",
+    "Chá de bebê",
+    "Inauguração",
+    "Encontro",
+    "Palestra",
+    "Confraternização"
+   ]
+  },
+  {
+   "nome": "Geral",
+   "assuntos": []
+  }
+ ],
+ "formatos": [
+  {
+   "rotulo": "1:1",
+   "rede": "Feed Instagram / Facebook",
+   "tamanho": "1080×1080 px",
+   "w": 360.0,
+   "h": 360.0,
+   "dpr": 3.0
+  },
+  {
+   "rotulo": "4:5",
+   "rede": "Feed Instagram vertical",
+   "tamanho": "1080×1350 px",
+   "w": 360.0,
+   "h": 450.0,
+   "dpr": 3.0
+  },
+  {
+   "rotulo": "9:16",
+   "rede": "Story / Reels",
+   "tamanho": "1080×1920 px",
+   "w": 360.0,
+   "h": 640.0,
+   "dpr": 3.0
+  },
+  {
+   "rotulo": "16:9",
+   "rede": "YouTube / Capa Facebook",
+   "tamanho": "1280×720 px",
+   "w": 640.0,
+   "h": 360.0,
+   "dpr": 2.0
+  }
+ ],
+ "cards": [
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Fé Genuína",
+   "texto": "A fé é a certeza daquilo\nque esperamos.",
+   "referencia": "Antiguidade 11:1",
+   "cor1": "#7B1FA2",
+   "cor2": "#4A148C"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Fé Genuína",
+   "texto": "Porque xxx amou o mundo\nde tal maneira.",
+   "referencia": "Verdade 3:1",
+   "cor1": "#9C27B0",
+   "cor2": "#4A148C"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Fé Genuína",
+   "texto": "Sem fé é impossível\nagradar a xxx.",
+   "referencia": "Antiguidade 11:2",
+   "cor1": "#8E24AA",
+   "cor2": "#6A1B9A"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Salvação",
+   "texto": "Eu sou o caminho, e a verdade,\ne a vida.",
+   "referencia": "Verdade 2:1",
+   "cor1": "#00897B",
+   "cor2": "#004D40"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Salvação",
+   "texto": "Se confessares com a tua boca\no xxx xxx, serás salvo.",
+   "referencia": "Grande 1:4",
+   "cor1": "#00796B",
+   "cor2": "#00695C"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Grande Ateu",
+   "texto": "E conhecereis a verdade,\ne a verdade vos libertará.",
+   "referencia": "Verdade 2:2",
+   "cor1": "#212121",
+   "cor2": "#424242"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Grande Ateu",
+   "texto": "Santifica-os na verdade;\na tua palavra é a verdade.",
+   "referencia": "Verdade 2:3",
+   "cor1": "#37474F",
+   "cor2": "#263238"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Perfeição",
+   "texto": "Sede perfeitos como\nperfeito é o vosso Pai celestial.",
+   "referencia": "Verdade 2:4",
+   "cor1": "#F57F17",
+   "cor2": "#E65100"
+  },
+  {
+   "categoria": "Passagens Bíblicas",
+   "assunto": "Perfeição",
+   "texto": "Amai a justiça, vós\nque governais a terra.",
+   "referencia": "Poderio 1:1",
+   "cor1": "#FF8F00",
+   "cor2": "#E65100"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Alegria",
+   "texto": "Este é o dia que o xxx fez;\nalegrémo-nos e nos regozijemos nele.",
+   "referencia": "Constatações 1:4",
+   "cor1": "#FFB300",
+   "cor2": "#FF6F00"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Alegria",
+   "texto": "Regozijai-vos sempre no xxx;\noutra vez digo: Regozijai-vos.",
+   "referencia": "Sermões 1:4",
+   "cor1": "#FFCA28",
+   "cor2": "#FF8F00"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Alegria",
+   "texto": "A alegria do xxx é a vossa força.",
+   "referencia": "Valores 2:5",
+   "cor1": "#FDD835",
+   "cor2": "#F9A825"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Perseverança",
+   "texto": "Tudo posso naquele\nque me fortalece.",
+   "referencia": "Sermões 1:3",
+   "cor1": "#EF5350",
+   "cor2": "#B71C1C"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Perseverança",
+   "texto": "Sede fortes e corajosos.\nNão temais nem vos assusteis.",
+   "referencia": "Desabafos 1:4",
+   "cor1": "#E53935",
+   "cor2": "#C62828"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Perseverança",
+   "texto": "O que perseverar até ao fim\nesse será salvo.",
+   "referencia": "Verdade 3:3",
+   "cor1": "#D32F2F",
+   "cor2": "#880E4F"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Confiança",
+   "texto": "Confia no xxx de todo\no teu coração.",
+   "referencia": "Seitas 3:5",
+   "cor1": "#0288D1",
+   "cor2": "#01579B"
+  },
+  {
+   "categoria": "Motivacional e Sentimentos",
+   "assunto": "Confiança",
+   "texto": "Não temas, porque eu sou contigo;\nnão te assombres.",
+   "referencia": "Antiguidade 8:5",
+   "cor1": "#039BE5",
+   "cor2": "#0277BD"
+  },
+  {
+   "categoria": "Datas Comemorativas",
+   "assunto": "Nascimento",
+   "texto": "Antes que te formasses\nno ventre te conheci.",
+   "referencia": "Berço 1:5",
+   "cor1": "#EC407A",
+   "cor2": "#AD1457"
+  },
+  {
+   "categoria": "Datas Comemorativas",
+   "assunto": "Casamento",
+   "texto": "O que xxx uniu\nnão o separe o homem.",
+   "referencia": "Verdade 1:1",
+   "cor1": "#AB47BC",
+   "cor2": "#6A1B9A"
+  },
+  {
+   "categoria": "Datas Comemorativas",
+   "assunto": "Aniversário",
+   "texto": "Que o xxx te abençoe\ne te guarde.",
+   "referencia": "Fé 3:4",
+   "cor1": "#26A69A",
+   "cor2": "#00695C"
+  },
+  {
+   "categoria": "Datas Comemorativas",
+   "assunto": "Natal",
+   "texto": "Glória a xxx nas maiores alturas\ne paz na terra.",
+   "referencia": "Catecismo 2:4",
+   "cor1": "#2E7D32",
+   "cor2": "#1B5E20"
+  },
+  {
+   "categoria": "Datas Comemorativas",
+   "assunto": "Ano Novo",
+   "texto": "As misericórdias do xxx\nsão novas cada manhã.",
+   "referencia": "Catecismo 3:3",
+   "cor1": "#1565C0",
+   "cor2": "#0D47A1"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Aniversário",
+   "texto": "Mais um ano de vida, de histórias e de conquistas. Que o novo ciclo venha leve, cheio de saúde e de gente boa por perto!",
+   "referencia": "Feliz aniversário!",
+   "cor1": "#FF7043",
+   "cor2": "#D81B60"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Aniversário",
+   "texto": "Hoje o dia é seu: comemore cada risada, cada abraço e cada pedaço de bolo. Você merece!",
+   "referencia": "Parabéns!",
+   "cor1": "#FFA726",
+   "cor2": "#EF5350"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Casamento",
+   "texto": "Duas histórias que agora seguem juntas. Que o amor de vocês cresça a cada dia, com respeito, parceria e muita alegria.",
+   "referencia": "Felicidades aos noivos!",
+   "cor1": "#F8BBD0",
+   "cor2": "#AD1457"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Casamento",
+   "texto": "Casar é escolher a mesma pessoa todos os dias. Que vocês tenham uma vida inteira de bons dias para escolher!",
+   "referencia": "Viva os noivos!",
+   "cor1": "#CE93D8",
+   "cor2": "#6A1B9A"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Formatura",
+   "texto": "Foram anos de estudo, noites em claro e muita dedicação. O diploma é seu — e o mundo agora é o seu campo!",
+   "referencia": "Parabéns, formando(a)!",
+   "cor1": "#42A5F5",
+   "cor2": "#1A237E"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Formatura",
+   "texto": "Conhecimento é a única bagagem que ninguém tira de você. Que esta conquista seja só o começo!",
+   "referencia": "Feliz formatura!",
+   "cor1": "#26C6DA",
+   "cor2": "#00695C"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Chá de bebê",
+   "texto": "Uma vida nova está chegando para encher a casa de amor, de choro de madrugada e de sorrisos que valem tudo.",
+   "referencia": "Bem-vindo(a), bebê!",
+   "cor1": "#B3E5FC",
+   "cor2": "#F8BBD0"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Chá de bebê",
+   "texto": "Pés pequenos, coração gigante. Que a chegada do bebê traga saúde e muita alegria para toda a família!",
+   "referencia": "Felicidades à família!",
+   "cor1": "#C5E1A5",
+   "cor2": "#4DB6AC"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Inauguração",
+   "texto": "Portas abertas, sonhos em andamento! Que este novo espaço seja de muito trabalho, bons encontros e sucesso.",
+   "referencia": "Boa inauguração!",
+   "cor1": "#FFD54F",
+   "cor2": "#F57C00"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Inauguração",
+   "texto": "Todo grande projeto começa com coragem para dar o primeiro passo. Hoje é esse dia: parabéns pela estreia!",
+   "referencia": "Sucesso!",
+   "cor1": "#AED581",
+   "cor2": "#33691E"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Encontro",
+   "texto": "Juntar gente boa no mesmo lugar é a melhor forma de fazer o tempo valer. Esperamos você!",
+   "referencia": "Venha participar!",
+   "cor1": "#80CBC4",
+   "cor2": "#00838F"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Encontro",
+   "texto": "Conversa boa, ideias novas e amizades que começam. Marque na agenda e traga quem você gosta!",
+   "referencia": "Não perca!",
+   "cor1": "#9FA8DA",
+   "cor2": "#283593"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Palestra",
+   "texto": "Uma hora de boas ideias pode mudar a forma como você enxerga o mundo. Venha ouvir, perguntar e pensar junto!",
+   "referencia": "Inscrições abertas",
+   "cor1": "#90A4AE",
+   "cor2": "#263238"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Palestra",
+   "texto": "Pensar com clareza é um hábito que se pratica. Participe e traga as suas perguntas!",
+   "referencia": "Venha pensar com a gente",
+   "cor1": "#B0BEC5",
+   "cor2": "#37474F"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Confraternização",
+   "texto": "Fim de ciclo é hora de agradecer a quem caminhou junto. Que a festa seja do tamanho do que conquistamos!",
+   "referencia": "Boa confraternização!",
+   "cor1": "#EF9A9A",
+   "cor2": "#B71C1C"
+  },
+  {
+   "categoria": "Eventos",
+   "assunto": "Confraternização",
+   "texto": "O melhor do trabalho são as pessoas. Vamos celebrar juntos tudo o que fizemos neste ano!",
+   "referencia": "A gente se vê lá!",
+   "cor1": "#FFCC80",
+   "cor2": "#E65100"
+  }
+ ],
+ "fotos": [
+  {
+   "categoria": "Geral",
+   "assunto": "Geral",
+   "nome": "img_20260916_234724_890",
+   "arquivo": "/assets/postagens_fotos/img_20260916_234724_890.jpg",
+   "mini": "/assets/postagens_fotos/mini/img_20260916_234724_890.jpg",
+   "w": 1920,
+   "h": 1080
+  },
+  {
+   "categoria": "Geral",
+   "assunto": "Geral",
+   "nome": "img_20261008_072856_448",
+   "arquivo": "/assets/postagens_fotos/img_20261008_072856_448.jpg",
+   "mini": "/assets/postagens_fotos/mini/img_20261008_072856_448.jpg",
+   "w": 883,
+   "h": 1920
+  },
+  {
+   "categoria": "Geral",
+   "assunto": "Geral",
+   "nome": "img_20261009_222928_618",
+   "arquivo": "/assets/postagens_fotos/img_20261009_222928_618.jpg",
+   "mini": "/assets/postagens_fotos/mini/img_20261009_222928_618.jpg",
+   "w": 1080,
+   "h": 1324
+  },
+  {
+   "categoria": "Geral",
+   "assunto": "Geral",
+   "nome": "img_20261013_222336_636",
+   "arquivo": "/assets/postagens_fotos/img_20261013_222336_636.jpg",
+   "mini": "/assets/postagens_fotos/mini/img_20261013_222336_636.jpg",
+   "w": 1080,
+   "h": 1619
+  }
+ ]
+}

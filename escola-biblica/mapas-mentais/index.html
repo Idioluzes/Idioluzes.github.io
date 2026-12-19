@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <script>try{if(localStorage.gaTheme==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="A Órbita do Ateísmo, o Plano Filosófico-Religioso, a Jornada, a Nuvem de Palavras, os Grandes Números e a Curva do Poder. Grande Ateu."/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="googlebot" content="index, follow"/>
+  <meta name="GPTBot" content="index, follow"/>
+  <meta name="ClaudeBot" content="index, follow"/>
+  <meta name="bingbot" content="index, follow"/>
+  <meta property="og:title" content="Mapas Mentais | Grande Ateu"/>
+  <meta property="og:description" content="A Órbita do Ateísmo, o Plano Filosófico-Religioso, a Jornada, a Nuvem de Palavras, os Grandes Números e a Curva do Poder."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://grandeateu.com/escola-biblica/mapas-mentais/"/>
+  <meta property="og:locale" content="pt_BR"/>
+  <link rel="canonical" href="https://grandeateu.com/escola-biblica/mapas-mentais/"/>
+  <title>Mapas Mentais | Grande Ateu</title>
+  <link rel="stylesheet" href="/assets/tailwind.min.css"/>
+  <link rel="stylesheet" href="/assets/custom.css"/>
+</head>
+<body class="font-sans antialiased bg-fundo text-texto">
+
+  <header class="bg-fundo border-b border-borda sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16" aria-label="Navegação principal">
+        <div class="flex items-center gap-3">
+          <button id="menu-btn" class="md:hidden p-2 -ml-2" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="text-texto-sec text-sm font-sans font-normal">| A Bíblia</span></a>
+        </div>
+                <!-- Desktop: nav + dropdowns -->
+        <ul class="hidden md:flex items-center gap-5 text-sm font-semibold text-texto">
+
+          <!-- BÍBLIA -->
+          <li style="position:relative;">
+            <button id="btn-biblia" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Bíblia Online <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-biblia" style="display:none;position:absolute;top:calc(100% + 10px);left:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:160px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="/biblia/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Conheça</a>
+              <a href="/t1/An/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Leia</a>
+              <a href="/escola-biblica/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Escola Bíblica</a>
+            </div>
+          </li>
+
+          <!-- LOJA -->
+          <li><a href="/loja/" style="font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;text-decoration:none;">Loja</a></li>
+
+          <!-- REDES -->
+          <li style="position:relative;">
+            <button id="btn-redes" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Redes <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-redes" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:150px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="#" data-externo="https://play.google.com/store/apps/details?id=com.google.android.apps.maps" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#01875F" style="flex-shrink:0;"><path d="M8 5v14l11-7z"/></svg>
+                Google Play
+              </a>
+              <a href="#" data-externo="https://apps.apple.com/app/id585027354" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#555" style="flex-shrink:0;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                App Store
+              </a>
+              <a href="#" data-externo="https://whatsapp.com/channel/0029VbBSupFAjPXGrgFRxG0V" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                Canal do WhatsApp
+              </a>
+              <a href="#" data-externo="https://www.instagram.com/px.cairao/" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#E1306C" style="flex-shrink:0;"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                Instagram
+              </a>
+              <a href="#" data-externo="https://www.tiktok.com/@tiktok" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#EE1D52" style="flex-shrink:0;"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                TikTok
+              </a>
+              <a href="#" data-externo="https://www.youtube.com/c/VlogdoCair%C3%A3oOficial" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#FF0000" style="flex-shrink:0;"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Canal do YouTube
+              </a>
+              <a href="#" data-externo="https://t.me/grandeAteu" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#229ED9" style="flex-shrink:0;"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                Canal Telegram
+              </a>
+              <a href="#" data-externo="https://open.spotify.com/show/3Syhvdb5dtjkxixtXnQ0G0" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#1DB954" style="flex-shrink:0;"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+                Podcast (Spotify)
+              </a>
+            </div>
+          </li>
+
+          <!-- DIA RUIM? -->
+          <li style="position:relative;">
+            <button id="btn-diaruim" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Dia Ruim? <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-diaruim" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);min-width:200px;">
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Aconselhamentos</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Reflexões Diárias</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Plano de Leitura</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Mensagens de Afirmação</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Descanse em Paz</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Depressão</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Perda do Emprego</a>
+            </div>
+          </li>
+
+          <!-- SE ENVOLVA -->
+          <li style="position:relative;">
+            <button id="btn-envolva" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Se Envolva <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-envolva" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);min-width:220px;">
+              <a href="/se-envolva/compactador-de-pdf/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Compactador de PDF</a>
+              <a href="/se-envolva/votacoes/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Votações e Questionário</a>
+              <a href="/se-envolva/leia-e-poste/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Leia e Poste!</a>
+              <a href="/se-envolva/conecateu/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">ConecAteu</a>
+              <a href="/se-envolva/classificados/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Classificados</a>
+              <a href="/se-envolva/postagens/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Postagens</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Listas de Distribuição</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Enviar Material</a>
+            </div>
+          </li>
+
+          <!-- COSMOVISÃO -->
+          <li style="position:relative;">
+            <button id="btn-cosmo" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Cosmovisão <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-cosmo" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:215px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="/jornada/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Jornada</a>
+              <a href="/piramide/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Pirâmide Ateia</a>
+              <a href="/dicionario/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Dicionário Bíblico</a>
+              <a href="/declaracao/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Declaração de Fé Genuína</a>
+              <a href="/afirmacoes/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Afirmações</a>
+              <a href="/condutas/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Condutas Esperadas</a>
+            </div>
+          </li>
+
+          <!-- Bandeiras -->
+          <li class="flex items-center gap-2">
+            <a href="/" title="Português"><img src="/assets/flags/br.svg" alt="PT" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=en&u=https%3A%2F%2Fidioluzes.github.io" title="English"><img src="/assets/flags/us.svg" alt="EN" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=es&u=https%3A%2F%2Fidioluzes.github.io" title="Español"><img src="/assets/flags/es.svg" alt="ES" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=de&u=https%3A%2F%2Fidioluzes.github.io" title="Deutsch"><img src="/assets/flags/de.svg" alt="DE" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=fr&u=https%3A%2F%2Fidioluzes.github.io" title="Français"><img src="/assets/flags/fr.svg" alt="FR" width="24" height="17" style="border-radius:2px;display:block;"></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="bg-acento text-white py-14 sm:py-20 px-4" aria-labelledby="escola-biblica/mapas-mentais-titulo">
+      <div class="max-w-3xl mx-auto text-center">
+        <p class="font-sans text-xs uppercase tracking-widest text-blue-200 mb-4">Mapas Mentais</p>
+        <h1 id="escola-biblica/mapas-mentais-titulo" class="font-serif text-4xl sm:text-5xl font-bold leading-tight mb-4">Mapas Mentais</h1>
+        <p class="font-sans text-base text-blue-100 max-w-xl mx-auto leading-relaxed">A Órbita do Ateísmo, o Plano Filosófico-Religioso, a Jornada, a Nuvem de Palavras, os Grandes Números e a Curva do Poder.</p>
+      </div>
+    </section>
+
+    <!-- MAPAS_MENTAIS DO APP: gerado por tool/site_mapas_mentais.dart (projeto do app) a partir de as planilhas e o motor do app (assets/escola_biblica/mapas_mentais) — NÃO editar à mão: mude a planilha do app e rode o gerador de novo. -->
+    <section class="py-12 px-4">
+      <div class="max-w-3xl mx-auto">
+        <div class="grid grid-cols-1 gap-3">
+          <a href="/escola-biblica/mapas-mentais/orbita-do-ateismo-na-filosofia/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.328 5.672C17.953 6.047 17.953 6.609 18.234 6.984C19.688 8.813 20.438 11.297 19.781 13.922C18.984 16.969 16.594 19.266 13.547 19.875C8.484 20.859 3.984 16.922 3.984 12C3.984 7.922 7.031 4.547 11.016 4.078L11.016 6.094C7.875 6.609 5.578 9.563 6.047 12.938C6.469 15.516 8.625 17.625 11.25 17.953C14.906 18.422 18 15.563 18 12C18 10.734 17.625 9.609 16.969 8.625C16.641 8.156 15.891 8.109 15.469 8.531C15.141 8.859 15.094 9.422 15.328 9.797C15.938 10.734 16.172 11.906 15.844 13.125C15.469 14.484 14.297 15.609 12.891 15.891C10.313 16.453 8.016 14.531 8.016 12C8.016 10.125 9.281 8.578 11.016 8.156L11.016 10.266C10.406 10.641 9.984 11.25 9.984 12C9.984 13.078 10.922 14.016 12 14.016C13.078 14.016 14.016 13.078 14.016 12C14.016 11.25 13.594 10.641 12.984 10.266L12.984 2.719C12.984 2.297 12.703 2.016 12.281 2.016C6.938 1.781 2.297 6.047 2.016 11.391C1.641 17.953 7.453 23.203 14.016 21.797C17.906 20.953 20.906 18 21.797 14.109C22.5 10.969 21.563 7.969 19.828 5.766C19.453 5.297 18.75 5.25 18.328 5.672Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Órbita do Ateísmo na Filosofia</span><span class="block font-sans text-sm text-texto-sec leading-snug">O Ateísmo no centro, as correntes que giram em volta e o Teísmo por fora</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/plano-filosofico-religioso/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.984 6C21.984 5.438 21.563 5.016 21 5.016L18.984 5.016L18.984 3C18.984 2.438 18.563 2.016 18 2.016C17.438 2.016 17.016 2.438 17.016 3L17.016 5.016L12.984 5.016L12.984 3C12.984 2.438 12.563 2.016 12 2.016C11.438 2.016 11.016 2.438 11.016 3L11.016 5.016L6.984 5.016L6.984 3C6.984 2.438 6.563 2.016 6 2.016C5.438 2.016 5.016 2.438 5.016 3L5.016 5.016L3 5.016C2.438 5.016 2.016 5.438 2.016 6C2.016 6.563 2.438 6.984 3 6.984L5.016 6.984L5.016 11.016L3 11.016C2.438 11.016 2.016 11.438 2.016 12C2.016 12.563 2.438 12.984 3 12.984L5.016 12.984L5.016 17.016L3 17.016C2.438 17.016 2.016 17.438 2.016 18C2.016 18.563 2.438 18.984 3 18.984L5.016 18.984L5.016 21C5.016 21.563 5.438 21.984 6 21.984C6.563 21.984 6.984 21.563 6.984 21L6.984 18.984L11.016 18.984L11.016 21C11.016 21.563 11.438 21.984 12 21.984C12.563 21.984 12.984 21.563 12.984 21L12.984 18.984L17.016 18.984L17.016 21C17.016 21.563 17.438 21.984 18 21.984C18.563 21.984 18.984 21.563 18.984 21L18.984 18.984L21 18.984C21.563 18.984 21.984 18.563 21.984 18C21.984 17.438 21.563 17.016 21 17.016L18.984 17.016L18.984 12.984L21 12.984C21.563 12.984 21.984 12.563 21.984 12C21.984 11.438 21.563 11.016 21 11.016L18.984 11.016L18.984 6.984L21 6.984C21.563 6.984 21.984 6.563 21.984 6ZM6.984 6.984L11.016 6.984L11.016 11.016L6.984 11.016L6.984 6.984ZM6.984 17.016L6.984 12.984L11.016 12.984L11.016 17.016L6.984 17.016ZM17.016 17.016L12.984 17.016L12.984 12.984L17.016 12.984L17.016 17.016ZM17.016 11.016L12.984 11.016L12.984 6.984L17.016 6.984L17.016 11.016Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Plano Filosófico-Religioso</span><span class="block font-sans text-sm text-texto-sec leading-snug">Plano cartesiano: Mal × Ateísmo, Religioso × Filosófico</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/jornada-ateista/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.984 3L5.016 3C3.891 3 3 3.891 3 5.016L3 18.984C3 20.109 3.891 21 5.016 21L18.984 21C20.109 21 21 20.109 21 18.984L21 5.016C21 3.891 20.109 3 18.984 3ZM17.016 8.016L15.563 8.016L15.563 11.344L12.984 11.344L12.984 14.672L10.406 14.672L10.453 18L6.984 18C6.469 18 6 17.531 6 17.016C6 16.453 6.469 15.984 6.984 15.984L8.438 15.984L8.438 12.656L11.016 12.656L11.016 9.328L13.594 9.328L13.594 6L17.016 6C17.531 6 18 6.469 18 6.984C18 7.547 17.531 8.016 17.016 8.016Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Jornada Ateísta</span><span class="block font-sans text-sm text-texto-sec leading-snug">Do nascimento Ateu ao Grande Ateu: as passagens entre os cinco estágios</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/triunfos/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.984 5.016L17.016 5.016L17.016 3.984C17.016 3.469 16.547 3 15.984 3L8.016 3C7.453 3 6.984 3.469 6.984 3.984L6.984 5.016L5.016 5.016C3.891 5.016 3 5.906 3 6.984L3 8.016C3 10.547 4.922 12.609 7.406 12.938C8.016 14.438 9.375 15.563 11.016 15.891L11.016 18.984L8.016 18.984C7.453 18.984 6.984 19.453 6.984 20.016C6.984 20.531 7.453 21 8.016 21L15.984 21C16.547 21 17.016 20.531 17.016 20.016C17.016 19.453 16.547 18.984 15.984 18.984L12.984 18.984L12.984 15.891C14.625 15.563 15.984 14.438 16.594 12.938C19.078 12.609 21 10.547 21 8.016L21 6.984C21 5.906 20.109 5.016 18.984 5.016ZM5.016 8.016L5.016 6.984L6.984 6.984L6.984 10.828C5.859 10.406 5.016 9.281 5.016 8.016ZM18.984 8.016C18.984 9.281 18.141 10.406 17.016 10.828L17.016 6.984L18.984 6.984L18.984 8.016Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Triunfos: o que se ganha</span><span class="block font-sans text-sm text-texto-sec leading-snug">Despertar, Lucidez, Graça, Glória — o que cada passo da Jornada traz</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/trilha-da-jornada/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.016 8.016C23.016 9.094 22.078 9.984 21 9.984C20.813 9.984 20.672 9.984 20.484 9.938L16.922 13.5C16.969 13.641 17.016 13.828 17.016 14.016C17.016 15.094 16.078 15.984 15 15.984C13.922 15.984 12.984 15.094 12.984 14.016C12.984 13.828 13.031 13.641 13.078 13.5L10.5 10.922C10.359 10.969 10.172 11.016 9.984 11.016C9.797 11.016 9.656 10.969 9.469 10.922L4.922 15.469C4.969 15.656 5.016 15.797 5.016 15.984C5.016 17.109 4.078 18 3 18C1.922 18 .984 17.109 .984 15.984C.984 14.906 1.922 14.016 3 14.016C3.188 14.016 3.328 14.016 3.516 14.063L8.063 9.516C8.016 9.375 8.016 9.188 8.016 9C8.016 7.922 8.906 6.984 9.984 6.984C11.109 6.984 12 7.922 12 9C12 9.188 12 9.375 11.953 9.516L14.484 12.047C14.625 12 14.813 12 15 12C15.188 12 15.375 12 15.516 12.047L19.078 8.531C19.031 8.344 18.984 8.203 18.984 8.016C18.984 6.891 19.922 6 21 6C22.078 6 23.016 6.891 23.016 8.016ZM23.016 8.016C23.016 9.094 22.078 9.984 21 9.984C20.813 9.984 20.672 9.984 20.484 9.938L16.922 13.5C16.969 13.641 17.016 13.828 17.016 14.016C17.016 15.094 16.078 15.984 15 15.984C13.922 15.984 12.984 15.094 12.984 14.016C12.984 13.828 13.031 13.641 13.078 13.5L10.5 10.922C10.359 10.969 10.172 11.016 9.984 11.016C9.797 11.016 9.656 10.969 9.469 10.922L4.922 15.469C4.969 15.656 5.016 15.797 5.016 15.984C5.016 17.109 4.078 18 3 18C1.922 18 .984 17.109 .984 15.984C.984 14.906 1.922 14.016 3 14.016C3.188 14.016 3.328 14.016 3.516 14.063L8.063 9.516C8.016 9.375 8.016 9.188 8.016 9C8.016 7.922 8.906 6.984 9.984 6.984C11.109 6.984 12 7.922 12 9C12 9.188 12 9.375 11.953 9.516L14.484 12.047C14.625 12 14.813 12 15 12C15.188 12 15.375 12 15.516 12.047L19.078 8.531C19.031 8.344 18.984 8.203 18.984 8.016C18.984 6.891 19.922 6 21 6C22.078 6 23.016 6.891 23.016 8.016Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Trilha da Jornada</span><span class="block font-sans text-sm text-texto-sec leading-snug">Os cinco estágios até o Grande Ateu: passagens, triunfos e os termos de cada um</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/nuvem-de-palavras/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.359 10.031C18.656 6.609 15.656 3.984 12 3.984C9.094 3.984 6.609 5.625 5.344 8.063C2.344 8.344 0 10.922 0 14.016C0 17.297 2.672 20.016 6 20.016L18.984 20.016C21.75 20.016 24 17.766 24 15C24 12.375 21.938 10.219 19.359 10.031Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Nuvem de Palavras</span><span class="block font-sans text-sm text-texto-sec leading-snug">Ateu e Ateísmo: sinônimos, termos-chave e o que lembram — Clássica e Cruzada</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/grandes-numeros/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6 20.016C7.078 20.016 8.016 19.078 8.016 18L8.016 11.016C8.016 9.891 7.078 9 6 9C4.922 9 3.984 9.891 3.984 11.016L3.984 18C3.984 19.078 4.922 20.016 6 20.016ZM15.984 15L15.984 18C15.984 19.078 16.922 20.016 18 20.016C19.078 20.016 20.016 19.078 20.016 18L20.016 15C20.016 13.922 19.078 12.984 18 12.984C16.922 12.984 15.984 13.922 15.984 15ZM12 20.016C13.078 20.016 14.016 19.078 14.016 18L14.016 6C14.016 4.922 13.078 3.984 12 3.984C10.922 3.984 9.984 4.922 9.984 6L9.984 18C9.984 19.078 10.922 20.016 12 20.016Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Grandes Números</span><span class="block font-sans text-sm text-texto-sec leading-snug">O tamanho dos sem religião no mundo e no Brasil, em 5 números com fonte</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/mapas-mentais/curva-do-poder/" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.219 17.766L9.516 12.469L12.75 15.75C13.172 16.125 13.828 16.125 14.203 15.703L21.375 7.641C21.703 7.219 21.703 6.609 21.328 6.234C20.953 5.859 20.25 5.859 19.875 6.281L13.5 13.453L10.219 10.172C9.797 9.797 9.188 9.797 8.813 10.172L2.719 16.266C2.297 16.688 2.297 17.297 2.719 17.672L2.813 17.766C3.188 18.188 3.797 18.188 4.219 17.766Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">A Curva do Poder</span><span class="block font-sans text-sm text-texto-sec leading-snug">y = -0,00005x³ — Esquerda e Justiça no alto, Direita e Injustiça no fundo</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/confronto/#credos" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14.672 6L14.672 18C14.672 18.563 14.203 18.984 13.688 18.984L10.359 18.984C9.797 18.984 9.328 18.563 9.328 18L9.328 6C9.328 5.438 9.797 5.016 10.359 5.016L13.688 5.016C14.203 5.016 14.672 5.438 14.672 6ZM16.688 18.984L20.016 18.984C20.531 18.984 21 18.563 21 18L21 6C21 5.438 20.531 5.016 20.016 5.016L16.688 5.016C16.125 5.016 15.656 5.438 15.656 6L15.656 18C15.656 18.563 16.125 18.984 16.688 18.984ZM8.344 18L8.344 6C8.344 5.438 7.875 5.016 7.313 5.016L3.984 5.016C3.469 5.016 3 5.438 3 6L3 18C3 18.563 3.469 18.984 3.984 18.984L7.313 18.984C7.875 18.984 8.344 18.563 8.344 18Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Ateísmo × Credos</span><span class="block font-sans text-sm text-texto-sec leading-snug">Os pontos de atrito lado a lado — em confronto ou em tabela comparativa</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+          <a href="/escola-biblica/confronto/#seitas" class="bg-white border border-borda rounded-lg p-4 hover:shadow-md transition-shadow flex items-center gap-4" style="text-decoration:none;">
+            <span class="text-acento" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18 11.016C18.703 11.016 19.359 11.109 20.016 11.297L20.016 9.984C20.016 8.906 19.078 8.016 18 8.016L17.016 8.016L17.016 6C17.016 3.234 14.766 .984 12 .984C9.234 .984 6.984 3.234 6.984 6L6.984 8.016L6 8.016C4.922 8.016 3.984 8.906 3.984 9.984L3.984 20.016C3.984 21.094 4.922 21.984 6 21.984L12.281 21.984C11.484 20.859 11.016 19.5 11.016 18C11.016 14.109 14.109 11.016 18 11.016ZM8.906 6C8.906 4.313 10.313 2.906 12 2.906C13.688 2.906 15.094 4.313 15.094 6L15.094 8.016L8.906 8.016L8.906 6ZM18 12.984C15.234 12.984 12.984 15.234 12.984 18C12.984 20.766 15.234 23.016 18 23.016C20.766 23.016 23.016 20.766 23.016 18C23.016 15.234 20.766 12.984 18 12.984ZM18 15C18.844 15 19.5 15.656 19.5 16.5C19.5 17.344 18.844 18 18 18C17.156 18 16.5 17.344 16.5 16.5C16.5 15.656 17.156 15 18 15ZM18 21C16.969 21 16.078 20.484 15.516 19.688C16.266 19.266 17.109 18.984 18 18.984C18.891 18.984 19.734 19.266 20.484 19.688C19.922 20.484 19.031 21 18 21Z"/></svg></span>
+            <span style="flex:1 1 auto;min-width:0;"><span class="block font-serif text-lg font-bold text-texto">Ateísmo × Seitas</span><span class="block font-sans text-sm text-texto-sec leading-snug">Finitude, graça, glória, salvação — e o que muda quando a fé tem porteiro</span></span>
+            <span class="text-texto-sec" style="flex:0 0 auto;"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.984 6L8.578 7.406L13.172 12L8.578 16.594L9.984 18L15.984 12L9.984 6Z"/></svg></span>
+          </a>
+        </div>
+        <p class="font-sans text-sm mt-12"><a href="/escola-biblica/" class="text-link hover:underline">← Escola Bíblica</a></p>
+      </div>
+    </section>
+    <!-- /MAPAS_MENTAIS DO APP -->
+
+  </main>
+
+  <footer class="bg-acento text-white py-12 px-4" role="contentinfo">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm font-sans">
+      <div>
+        <p class="font-serif text-lg font-bold mb-2">Grande Ateu</p>
+        <p class="text-blue-200 leading-relaxed">A Bíblia Sagrada — 3 tomos · 37 livros originais.</p>
+      </div>
+      <nav aria-label="Cosmovisão">
+        <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Cosmovisão</p>
+        <ul class="space-y-2">
+          <li><a href="/declaracao/" class="text-blue-100 hover:text-white transition-colors">Declaração de Fé Genuína</a></li>
+          <li><a href="/afirmacoes/" class="text-blue-100 hover:text-white transition-colors">Afirmações</a></li>
+          <li><a href="/condutas/" class="text-blue-100 hover:text-white transition-colors">Condutas Esperadas</a></li>
+          <li><a href="/dicionario/" class="text-blue-100 hover:text-white transition-colors">Dicionário Bíblico</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Links">
+        <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Links</p>
+        <ul class="space-y-2">
+          <li><a href="/biblia/" class="text-blue-100 hover:text-white transition-colors">A Bíblia Sagrada</a></li>
+          <li><a href="/t1/" class="text-blue-100 hover:text-white transition-colors">Começar a Ler</a></li>
+          <li><a href="/" class="text-blue-100 hover:text-white transition-colors">Início</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-blue-800 text-center font-sans text-xs text-blue-300">
+      © 2025 Grande Ateu. Obra literária secular. Todos os textos originais.
+    </div>
+  </footer>
+
+  <script src="/assets/mobile.js"></script>
+  <script src="/assets/analytics.js"></script>
+</body>
+</html>
