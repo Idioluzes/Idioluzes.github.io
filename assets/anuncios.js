@@ -9,7 +9,8 @@
 //  • Só aparece com espaço de verdade: à ESQUERDA da coluna do cabeçalho (header .max-w-6xl), onde a
 //    barra das redes fica do lado de lá. O maior que couber: 300 × 600, 160 × 600 ou 120 × 600; sem espaço, nem carrega o
 //    script do anúncio (celular, tablet, notebook estreito).
-//  • Fica parado abaixo do cabeçalho e sobe para não cobrir o rodapé.
+//  • Fica parado abaixo do cabeçalho, sempre no mesmo lugar (pode ficar sobre a parte esquerda do
+//    rodapé, que ali está vazia — pedido dele).
 //  • A configuração vem de /assets/anuncios_config.json, feito por tool/site_anuncios.dart a partir da
 //    planilha de links do app (modo teste | adsense | desligado). Este arquivo é a FONTE: o gerador
 //    copia para o site (assets/anuncios.js).
@@ -27,7 +28,11 @@
   var ROTULO = 18;           // a linha "Publicidade" em cima
   var COLADO = 4;            // distância até a linha do conteúdo: a MESMA da barra das redes, do outro lado
   var FOLGA = 8;             // respiro mínimo até a borda da tela
-  var aside = null, larguraEscolhida = 0, carregado = false, cfg = null;
+  var aside = null, larguraEscolhida = 0, carregado = false, cfg = null, chegou = false;
+
+  // Sem anúncio (bloqueador de anúncios, proteção contra rastreamento do navegador, script que não
+  // carregou ou nada para mostrar): some TAMBÉM o rótulo "Publicidade" — nada de caixa vazia.
+  function semAnuncio() { if (aside && !chegou) aside.style.visibility = 'hidden'; }
 
   function larguraQueCabe() {
     if (window.innerWidth < 768 || !cabeNaAltura()) return 0; // sem altura para o anúncio inteiro: nem carrega
@@ -67,20 +72,13 @@
     // 19/12/2026, pedido dele: a borda DIREITA do anúncio alinhada à linha do conteúdo, na mesma
     // distância que as redes ficam da linha da direita (espelho da barra social)
     aside.style.left = Math.round(esquerda - COLADO - larguraEscolhida) + 'px';
-    // sobe junto com o rodapé DO SITE (o último <footer> visível — há páginas com <footer> dentro do
-    // conteúdo, que deixavam o anúncio fora da tela, lá em cima), para não ficar por cima dele
-    var limite = window.innerHeight;
-    var rodapes = document.querySelectorAll('footer');
-    for (var i = rodapes.length - 1; i >= 0; i--) {
-      var rr = rodapes[i].getBoundingClientRect();
-      if (rr.height > 0) { limite = rr.top - 16; break; }
-    }
+    // 19/12/2026, pedido dele: NÃO sobe no fim da página — "não vejo problema do adsense mostrar em
+    // cima da parte esquerda do rodapé pois lá não atrapalha em nada". Fica sempre no mesmo lugar.
     if (!cabeNaAltura()) { aside.style.display = 'none'; return; }
     // tela baixa (notebook): sobe até logo abaixo do cabeçalho para caber INTEIRO (anúncio cortado
     // não conta e fica feio)
     var alto = ALTURA + ROTULO;
-    var topoBase = Math.max(topoMinimo(), Math.min(TOPO, window.innerHeight - 8 - alto));
-    var topo = Math.max(8 - alto, Math.min(topoBase, limite - alto));
+    var topo = Math.max(topoMinimo(), Math.min(TOPO, window.innerHeight - 8 - alto));
     aside.style.top = topo + 'px';
     aside.style.display = 'block';
   }
@@ -101,6 +99,7 @@
     var s = document.createElement('script');
     s.async = true;
     s.src = src;
+    s.onerror = semAnuncio;   // bloqueado ou fora do ar
     if (extra) extra(s);
     document.head.appendChild(s);
   }
@@ -115,7 +114,8 @@
       // sem cookies (o script vem do endereço "limited ads" do Google — ver a planilha de links)
       googletag.pubads().setPrivacySettings({ limitedAds: true });
       googletag.pubads().addEventListener('slotRenderEnded', function (e) {
-        if (e.isEmpty) { aside.style.visibility = 'hidden'; return; } // sem anúncio: nem o rótulo
+        if (e.isEmpty) { semAnuncio(); return; } // sem anúncio: nem o rótulo
+        chegou = true;
         ajustarAoAnuncio(e.size && e.size[0]);
       });
       googletag.enableServices();
@@ -155,6 +155,12 @@
     var vaga = criar(largura);
     posicionar();
     if (cfg.modo === 'adsense') anuncioAdsense(vaga); else anuncioDeTeste(vaga);
+    // se em 10 s nada chegou, o rótulo sai; no AdSense, o próprio Google marca data-ad-status="filled"
+    setTimeout(function () {
+      var ins = vaga.querySelector('ins.adsbygoogle');
+      if (ins && ins.getAttribute('data-ad-status') === 'filled') chegou = true;
+      semAnuncio();
+    }, 10000);
   }
 
   fetch('/assets/anuncios_config.json', { cache: 'no-cache' })
@@ -168,5 +174,4 @@
     .catch(function () { /* sem a configuração, o site segue sem anúncio */ });
 
   window.addEventListener('resize', talvezMostrar, { passive: true });
-  window.addEventListener('scroll', posicionar, { passive: true });
 })();
