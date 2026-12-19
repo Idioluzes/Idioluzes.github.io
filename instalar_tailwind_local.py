@@ -55,8 +55,8 @@ CUSTOM_CSS = """\
 .hover\\:border-acento:hover { border-color: #1A3A5C }
 
 /* Fontes — sobrescreve os padrões do Tailwind */
-.font-serif { font-family: 'Playfair Display', Georgia, serif }
-.font-sans  { font-family: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif }
+.font-serif { font-family: 'PT Serif', Georgia, serif }
+.font-sans  { font-family: 'PT Serif', Georgia, serif }
 
 /* Transição padrão de cores */
 .transition-colors {

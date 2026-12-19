@@ -30,35 +30,18 @@
 
 /* ── @font-face — todas as fontes são locais (sem Google Fonts CDN) ── */
 
+/* 18/12/2026: a Playfair Display e a Source Sans 3 saíram — os arquivos baixados em 27/05/2026 vieram
+   incompletos (só as letras A, B, Á e Ã), e cada palavra misturava duas fontes. No lugar, as fontes
+   do app: PT Serif (títulos e texto com serifa) e Inter, com a Roboto de reserva (menus, rótulos). */
 @font-face {
-  font-family: 'Playfair Display';
-  src: url('/assets/fontes/PlayfairDisplay-Regular.woff2') format('woff2');
+  font-family: 'Inter';
+  src: url('/assets/fontes/Inter-Regular.ttf') format('truetype');
   font-weight: 400; font-style: normal; font-display: swap;
 }
 @font-face {
-  font-family: 'Playfair Display';
-  src: url('/assets/fontes/PlayfairDisplay-Bold.woff2') format('woff2');
-  font-weight: 700; font-style: normal; font-display: swap;
-}
-@font-face {
-  font-family: 'Playfair Display';
-  src: url('/assets/fontes/PlayfairDisplay-Italic.woff2') format('woff2');
-  font-weight: 400; font-style: italic; font-display: swap;
-}
-@font-face {
-  font-family: 'Source Sans 3';
-  src: url('/assets/fontes/SourceSans3-Light.woff2') format('woff2');
-  font-weight: 300; font-style: normal; font-display: swap;
-}
-@font-face {
-  font-family: 'Source Sans 3';
-  src: url('/assets/fontes/SourceSans3-Regular.woff2') format('woff2');
+  font-family: 'Roboto';
+  src: url('/assets/fontes/Roboto-Regular.ttf') format('truetype');
   font-weight: 400; font-style: normal; font-display: swap;
-}
-@font-face {
-  font-family: 'Source Sans 3';
-  src: url('/assets/fontes/SourceSans3-SemiBold.woff2') format('woff2');
-  font-weight: 600; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: 'Spectral';
@@ -76,12 +59,27 @@
   font-weight: 400; font-style: normal; font-display: swap;
 }
 
-/* Fontes — sobrescreve os padrões do Tailwind v2 */
-.font-serif    { font-family: 'Playfair Display', Georgia, serif }
-.font-sans     { font-family: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif }
-.font-spectral { font-family: 'Spectral', Georgia, serif }
-.font-neuton   { font-family: 'Neuton', Georgia, serif }
-.font-pt-serif { font-family: 'PT Serif', Georgia, serif }
+/* ── UMA LETRA SÓ PARA O SITE INTEIRO (18/12/2026) ──────────────────────
+   Pedido dele: "tudo é pra usar a mesma letra.... se eu selecionei pt serif é pro site todo ser
+   assim, se for roboto o site todo será roboto". Títulos, menus, botões e texto usam a fonte da
+   variável --ga-fonte: PT Serif de fábrica; o seletor de leitura (mobile.js) troca a variável.
+   O !important vence também os estilos escritos dentro das páginas (os menus têm font-family:sans-serif). */
+:root { --ga-fonte: 'PT Serif', Georgia, serif; }
+html body, html body * { font-family: var(--ga-fonte) !important; }
+/* os botões do seletor mostram cada um a SUA fonte, para a pessoa ver antes de escolher */
+[data-leitura-fonte="playfair"], [data-leitura-fonte="pt-serif"] { font-family: 'PT Serif', Georgia, serif !important }
+[data-leitura-fonte="spectral"] { font-family: 'Spectral', Georgia, serif !important }
+[data-leitura-fonte="neuton"]   { font-family: 'Neuton', Georgia, serif !important }
+[data-leitura-fonte="inter"]    { font-family: 'Inter', 'Roboto', ui-sans-serif, system-ui, sans-serif !important }
+[data-leitura-fonte="roboto"]   { font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif !important }
+
+/* 18/12/2026: `shrink-0` é do Tailwind 3; o tailwind.min.css do site é o 2 (lá o nome é flex-shrink-0).
+   Sem esta linha, as 178 páginas que usam shrink-0 deixavam a coluna encolher — era o que desalinhava
+   os títulos da Declaração conforme o tamanho do número romano. */
+.shrink-0 { flex-shrink: 0 }
+
+/* As classes de fonte das páginas continuam existindo, todas na letra escolhida */
+.font-serif, .font-sans, .font-spectral, .font-neuton, .font-pt-serif { font-family: var(--ga-fonte) }
 
 /* Transição */
 .transition-colors {

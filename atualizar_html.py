@@ -42,8 +42,8 @@ CUSTOM_CSS = """\
 .border-blue-800 { border-color: #1e40af }
 
 /* Fontes — sobrescreve os padrões do Tailwind v2 */
-.font-serif { font-family: 'Playfair Display', Georgia, serif }
-.font-sans  { font-family: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif }
+.font-serif { font-family: 'PT Serif', Georgia, serif }
+.font-sans  { font-family: 'PT Serif', Georgia, serif }
 
 /* Transição */
 .transition-colors {

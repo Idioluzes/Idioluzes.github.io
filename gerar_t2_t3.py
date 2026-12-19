@@ -153,7 +153,7 @@ FOOTER = """  <footer class="bg-acento text-white py-12 px-4 mt-16" role="conten
     <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm font-sans">
       <div>
         <p class="font-serif text-lg font-bold mb-2">Grande Ateu</p>
-        <p class="text-blue-200 leading-relaxed">A Bíblia Ateia — 3 tomos · 38 livros originais.</p>
+        <p class="text-blue-200 leading-relaxed">A Bíblia Sagrada — 3 tomos · 38 livros originais.</p>
       </div>
       <nav aria-label="Tomos">
         <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Tomos</p>
@@ -190,7 +190,7 @@ def make_header(tkey):
     return f"""  <header class="bg-fundo border-b border-borda sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center justify-between h-16" aria-label="Navegação principal">
-        <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="hidden sm:inline text-texto-sec text-sm font-sans font-normal">| A Bíblia Ateia</span></a>
+        <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="hidden sm:inline text-texto-sec text-sm font-sans font-normal">| A Bíblia Sagrada</span></a>
         <ul class="hidden md:flex items-center gap-6 text-sm font-semibold text-texto">
           <li><a href="/t1/" class="{t1_class}">Tomo I</a></li>
           <li><a href="/t2/" class="{t2_class}">Tomo II</a></li>
@@ -278,7 +278,7 @@ def make_book_index(tkey, tnum, tnome, sigla, nome, book_idx, books, chapters_me
     ld = {
         "@context": "https://schema.org", "@type": "Book",
         "name": f"{nome} — Grande Ateu", "inLanguage": "pt-BR",
-        "isPartOf": {"@type": "Book", "name": "Grande Ateu — A Bíblia Ateia", "url": "https://grandeateu.com/"},
+        "isPartOf": {"@type": "Book", "name": "Grande Ateu — A Bíblia Sagrada", "url": "https://grandeateu.com/"},
         "url": f"https://grandeateu.com{canonical}",
         "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://grandeateu.com/"},
@@ -287,7 +287,7 @@ def make_book_index(tkey, tnum, tnome, sigla, nome, book_idx, books, chapters_me
         ]},
     }
 
-    html = head(f"{sigla} · {nome} | Grande Ateu", f"{nome} — Tomo {tnum} de A Bíblia Ateia. {len(chapters_meta)} capítulos.", canonical, ld)
+    html = head(f"{sigla} · {nome} | Grande Ateu", f"{nome} — Tomo {tnum} de A Bíblia Sagrada. {len(chapters_meta)} capítulos.", canonical, ld)
     html += f"""
 {header}
   <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
@@ -438,7 +438,7 @@ def make_passage(tkey, tnum, sigla, nome, book_idx, books, cap_num, cap_title, p
         ]},
     }
 
-    html = head(f"Grande Ateu, {sigla} {cap_num}-{p_num} | A Bíblia Ateia", f"Grande Ateu, {sigla} {cap_num}-{p_num} — {p_text[:120]}...", canonical, ld)
+    html = head(f"Grande Ateu, {sigla} {cap_num}-{p_num} | A Bíblia Sagrada", f"Grande Ateu, {sigla} {cap_num}-{p_num} — {p_text[:120]}...", canonical, ld)
     html += f"""
 {header}
   <main class="max-w-2xl mx-auto px-4 sm:px-6 py-12">

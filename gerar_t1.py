@@ -128,7 +128,7 @@ CSS_LINKS = '  <link rel="stylesheet" href="/assets/tailwind.min.css"/>\n  <link
 HEADER = """  <header class="bg-fundo border-b border-borda sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <nav class="flex items-center justify-between h-16" aria-label="Navegação principal">
-        <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="hidden sm:inline text-texto-sec text-sm font-sans font-normal">| A Bíblia Ateia</span></a>
+        <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="hidden sm:inline text-texto-sec text-sm font-sans font-normal">| A Bíblia Sagrada</span></a>
         <ul class="hidden md:flex items-center gap-6 text-sm font-semibold text-texto">
           <li><a href="/t1/" class="text-acento border-b-2 border-acento pb-1">Tomo I</a></li>
           <li><a href="/t2/" class="hover:text-acento transition-colors">Tomo II</a></li>
@@ -156,7 +156,7 @@ FOOTER = """  <footer class="bg-acento text-white py-12 px-4 mt-16" role="conten
     <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm font-sans">
       <div>
         <p class="font-serif text-lg font-bold mb-2">Grande Ateu</p>
-        <p class="text-blue-200 leading-relaxed">A Bíblia Ateia — 3 tomos · 38 livros originais.</p>
+        <p class="text-blue-200 leading-relaxed">A Bíblia Sagrada — 3 tomos · 38 livros originais.</p>
       </div>
       <nav aria-label="Tomos">
         <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Tomos</p>
@@ -235,7 +235,7 @@ def make_book_index(sigla, nome, book_idx, chapters):
         "@type": "Book",
         "name": f"{nome} — Grande Ateu",
         "inLanguage": "pt-BR",
-        "isPartOf": {"@type": "Book", "name": "Grande Ateu — A Bíblia Ateia", "url": "https://grandeateu.com/"},
+        "isPartOf": {"@type": "Book", "name": "Grande Ateu — A Bíblia Sagrada", "url": "https://grandeateu.com/"},
         "url": f"https://grandeateu.com{canonical}",
         "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": "https://grandeateu.com/"},
@@ -256,7 +256,7 @@ def make_book_index(sigla, nome, book_idx, chapters):
     prev_link = f'<a href="/t1/{prev_book[0]}/" class="text-sm font-semibold text-link hover:underline">← {prev_book[1]}</a>' if prev_book else '<span></span>'
     next_link = f'<a href="/t1/{next_book[0]}/" class="text-sm font-semibold text-link hover:underline">{next_book[1]} →</a>' if next_book else '<span></span>'
 
-    desc = f"{nome} — Livro {book_idx+1} do Tomo I de A Bíblia Ateia. {len(chapters)} capítulos. Grande Ateu."
+    desc = f"{nome} — Livro {book_idx+1} do Tomo I de A Bíblia Sagrada. {len(chapters)} capítulos. Grande Ateu."
     html = head(f"{sigla} · {nome} | Grande Ateu", desc, canonical, ld)
     html += f"""
 {HEADER}
@@ -418,7 +418,7 @@ def make_passage(sigla, nome, book_idx, cap_num, cap_title, p_num, p_text, total
     }
 
     desc = f"Grande Ateu, {sigla} {cap_num}-{p_num} — {p_text[:120]}..."
-    html = head(f"Grande Ateu, {sigla} {cap_num}-{p_num} | A Bíblia Ateia", desc, canonical, ld)
+    html = head(f"Grande Ateu, {sigla} {cap_num}-{p_num} | A Bíblia Sagrada", desc, canonical, ld)
     html += f"""
 {HEADER}
   <main class="max-w-2xl mx-auto px-4 sm:px-6 py-12">

@@ -179,7 +179,7 @@
   <!-- DRAWER LATERAL ESQUERDO -->
   <nav id="m-drawer" aria-label="Menu lateral" style="position:fixed;top:0;left:0;bottom:0;width:75%;background:#fff;z-index:201;transform:translateX(-100%);transition:transform .28s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;overflow-y:auto;">
     <div style="display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #DCDCDC;">
-      <a href="/" style="font-family:'Playfair Display',Georgia,serif;font-weight:700;color:#1A3A5C;font-size:1.1rem;text-decoration:none;">Grande Ateu</a>
+      <a href="/" style="font-family:'PT Serif',Georgia,serif;font-weight:700;color:#1A3A5C;font-size:1.1rem;text-decoration:none;">Grande Ateu</a>
       <button id="m-drawer-close" aria-label="Fechar menu" style="background:none;border:none;cursor:pointer;padding:4px;color:#6B6B6B;">
         <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
       </button>
@@ -254,6 +254,8 @@
           <li><a href="/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Grande Ateu</a></li>
           <li><a href="#" data-placeholder class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Salvação</a></li>
           <li><a href="/declaracao/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Declaração de Fé Genuína</a></li>
+          <li><a href="/afirmacoes/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Afirmações</a></li>
+          <li><a href="/condutas/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Condutas Esperadas</a></li>
         </ul>
       </li>
 
@@ -306,7 +308,7 @@
   <div id="modal-config" style="display:none;position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.5);align-items:center;justify-content:center;padding:20px;">
     <div style="background:#fff;border-radius:12px;width:100%;max-width:420px;max-height:85vh;overflow-y:auto;font-family:sans-serif;">
       <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 20px 16px;border-bottom:1px solid #DCDCDC;">
-        <span style="font-family:'Playfair Display',Georgia,serif;font-weight:700;color:#1A3A5C;font-size:1.2rem;">Configurações</span>
+        <span style="font-family:'PT Serif',Georgia,serif;font-weight:700;color:#1A3A5C;font-size:1.2rem;">Configurações</span>
         <button data-fechar="modal-config" style="background:none;border:none;cursor:pointer;color:#6B6B6B;font-size:1.4rem;line-height:1;">✕</button>
       </div>
       <ul style="list-style:none;margin:0;padding:8px 0;">
@@ -345,7 +347,7 @@
   <div id="modal-leitura" style="display:none;position:fixed;inset:0;z-index:400;background:rgba(0,0,0,.65);padding:16px;align-items:flex-start;justify-content:center;">
     <div style="background:#fff;border-radius:12px;width:100%;max-width:400px;margin-top:56px;max-height:85vh;overflow-y:auto;font-family:sans-serif;">
       <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 20px 14px;border-bottom:1px solid #DCDCDC;">
-        <span style="font-family:'Playfair Display',Georgia,serif;font-weight:700;color:#1A3A5C;font-size:1.1rem;">Personalizar Leitura</span>
+        <span style="font-family:'PT Serif',Georgia,serif;font-weight:700;color:#1A3A5C;font-size:1.1rem;">Personalizar Leitura</span>
         <button data-fechar="modal-leitura" style="background:none;border:none;cursor:pointer;color:#6B6B6B;font-size:1.4rem;line-height:1;">✕</button>
       </div>
       <div style="padding:16px 20px 22px;display:flex;flex-direction:column;gap:18px;">
@@ -353,10 +355,12 @@
         <div>
           <p style="margin:0 0 8px;font-size:.7rem;color:#9B9B9B;font-weight:700;text-transform:uppercase;letter-spacing:.07em;">Fonte</p>
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button data-leitura-fonte="playfair" style="background:#1A3A5C;color:#fff;border:1px solid #1A3A5C;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Playfair Display',serif;">Padrão</button>
+            <button data-leitura-fonte="playfair" style="background:#1A3A5C;color:#fff;border:1px solid #1A3A5C;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'PT Serif',serif;">Padrão</button>
             <button data-leitura-fonte="pt-serif" style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'PT Serif',serif;">PT Serif</button>
             <button data-leitura-fonte="spectral" style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Spectral',serif;">Spectral</button>
             <button data-leitura-fonte="neuton"   style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Neuton',serif;">Neuton</button>
+            <button data-leitura-fonte="inter"    style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Inter',sans-serif;">Inter</button>
+            <button data-leitura-fonte="roboto"   style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Roboto',sans-serif;">Roboto</button>
           </div>
         </div>
 
@@ -391,7 +395,7 @@
         <div>
           <p style="margin:0 0 8px;font-size:.7rem;color:#9B9B9B;font-weight:700;text-transform:uppercase;letter-spacing:.07em;">Prévia</p>
           <div id="leitura-previa" style="background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:14px 16px;">
-            <p id="leitura-previa-p" style="margin:0;color:#1C1C1E;font-family:'Playfair Display',Georgia,serif;font-size:1rem;line-height:1.7;letter-spacing:0em;">A razão é o único farol verdadeiro.<br>Sem ela, apenas a névoa do dogma permanece.</p>
+            <p id="leitura-previa-p" style="margin:0;color:#1C1C1E;font-family:'PT Serif',Georgia,serif;font-size:1rem;line-height:1.7;letter-spacing:0em;">A razão é o único farol verdadeiro.<br>Sem ela, apenas a névoa do dogma permanece.</p>
           </div>
         </div>
 
@@ -411,8 +415,8 @@
 
         <!-- Marca -->
         <div>
-          <a href="/" style="font-family:'Playfair Display',Georgia,serif;font-size:.97rem;font-weight:700;color:#fff;text-decoration:none;display:block;margin-bottom:3px;">Grande Ateu</a>
-          <p style="font-size:.7rem;color:#93c5fd;line-height:1.1;margin:0;">A Bíblia Ateia — 3 tomos, 38 livros, 873 passagens.<br>Uma cosmovisão fundamentada na razão e na Legítima Verdade.</p>
+          <a href="/" style="font-family:'PT Serif',Georgia,serif;font-size:.97rem;font-weight:700;color:#fff;text-decoration:none;display:block;margin-bottom:3px;">Grande Ateu</a>
+          <p style="font-size:.7rem;color:#93c5fd;line-height:1.1;margin:0;">A Bíblia Sagrada — 3 tomos, 38 livros, 873 passagens.<br>Uma cosmovisão fundamentada na razão e na Legítima Verdade.</p>
         </div>
 
         <!-- A Bíblia -->
@@ -434,6 +438,8 @@
             <li><a href="/piramide/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Pirâmide Ateia</a></li>
             <li><a href="/dicionario/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Dicionário Bíblico</a></li>
             <li><a href="/declaracao/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Declaração de Fé</a></li>
+            <li><a href="/afirmacoes/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Afirmações</a></li>
+            <li><a href="/condutas/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Condutas Esperadas</a></li>
           </ul>
         </nav>
 
@@ -1673,10 +1679,13 @@
   var _gaLeitura   = Object.assign({}, _LEITURA_DEF);
 
   var _FONTE_MAP   = {
-    'playfair': "'Playfair Display', Georgia, serif",
+    'playfair': "'PT Serif', Georgia, serif",
     'pt-serif': "'PT Serif', Georgia, serif",
     'spectral': "'Spectral', Georgia, serif",
-    'neuton':   "'Neuton', Georgia, serif"
+    'neuton':   "'Neuton', Georgia, serif",
+    // 18/12/2026: as duas sem serifa do app (a Inter e a Roboto)
+    'inter':    "'Inter', 'Roboto', ui-sans-serif, system-ui, sans-serif",
+    'roboto':   "'Roboto', ui-sans-serif, system-ui, sans-serif"
   };
   var _SIZE_MAP  = { 'pq': '0.87rem', 'md': '1rem',   'gr': '1.14rem', 'ex': '1.3rem' };
   var _LH_MAP    = { 'min': '1.5',    'med': '1.7',    'max': '2.1' };
@@ -1701,9 +1710,10 @@
     var size = _SIZE_MAP[cfg.tamanho]  || '1rem';
     var lh   = _LH_MAP[cfg.linha]     || '1.7';
     var ls   = _LS_MAP[cfg.letra]     || '0em';
-    // .font-serif: aplica fonte a todos os elementos serif (títulos e passagens)
+    // 18/12/2026: a fonte vale para o SITE INTEIRO ("se for roboto o site todo será roboto") — troca a
+    // variável --ga-fonte, que o custom.css aplica em tudo (títulos, menus, botões e texto).
     // main p.font-serif: aplica tamanho/espaçamento só ao texto das passagens
-    return '.font-serif{font-family:' + font + '!important;}' +
+    return ':root{--ga-fonte:' + font + ';}' +
       'main p.font-serif,main blockquote p{font-size:' + size + '!important;line-height:' + lh + '!important;letter-spacing:' + ls + '!important;}';
   }
 
@@ -1749,7 +1759,7 @@
   // Limpa gaTheme + gaLeitura do localStorage e volta ao padrão visual.
 
   function _resetarTudo() {
-    if (!confirm('Redefinir todas as preferências para o padrão?\n(Tema claro, fonte Playfair, tamanho e espaçamento médios)')) return;
+    if (!confirm('Redefinir todas as preferências para o padrão?\n(Tema claro, fonte padrão (PT Serif), tamanho e espaçamento médios)')) return;
     // 1. Limpa localStorage
     try {
       localStorage.removeItem('gaTheme');
