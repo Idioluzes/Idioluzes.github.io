@@ -193,6 +193,7 @@
         <ul id="m-dl-biblia" style="display:none;list-style:none;padding:0;margin:0;">
           <li><a href="/biblia/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f5f5f5;background:#F9F7F4;">Conheça</a></li>
           <li><a href="/t1/An/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Leia</a></li>
+          <li><a href="/escola-biblica/" class="_drawer-sub" style="display:block;padding:11px 20px 11px 32px;color:#6B6B6B;font-family:sans-serif;font-size:.85rem;font-weight:600;text-decoration:none;border-bottom:1px solid #f0f0f0;background:#F9F7F4;">Escola Bíblica</a></li>
         </ul>
       </li>
 
@@ -416,7 +417,7 @@
         <!-- Marca -->
         <div>
           <a href="/" style="font-family:'PT Serif',Georgia,serif;font-size:.97rem;font-weight:700;color:#fff;text-decoration:none;display:block;margin-bottom:3px;">Grande Ateu</a>
-          <p style="font-size:.7rem;color:#93c5fd;line-height:1.1;margin:0;">A Bíblia Sagrada — 3 tomos, 38 livros, 873 passagens.<br>Uma cosmovisão fundamentada na razão e na Legítima Verdade.</p>
+          <p style="font-size:.7rem;color:#93c5fd;line-height:1.1;margin:0;">A Bíblia Sagrada — 3 tomos, 37 livros, 843 passagens.<br>Uma cosmovisão fundamentada na razão e na Legítima Verdade.</p>
         </div>
 
         <!-- A Bíblia -->
@@ -427,6 +428,7 @@
             <li><a href="/t1/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Tomo I — Ruptura</a></li>
             <li><a href="/t2/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Tomo II — Edificação</a></li>
             <li><a href="/t3/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Tomo III — Consolidação</a></li>
+            <li><a href="/escola-biblica/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Escola Bíblica</a></li>
           </ul>
         </nav>
 

@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <script>try{if(localStorage.gaTheme==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="28 temas em ordem alfabética, de Aconselhamento a Vida, com as passagens de cada um. Grande Ateu."/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="googlebot" content="index, follow"/>
+  <meta name="GPTBot" content="index, follow"/>
+  <meta name="ClaudeBot" content="index, follow"/>
+  <meta name="bingbot" content="index, follow"/>
+  <meta property="og:title" content="Temas | Grande Ateu"/>
+  <meta property="og:description" content="28 temas em ordem alfabética, de Aconselhamento a Vida, com as passagens de cada um."/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="https://grandeateu.com/escola-biblica/temas/"/>
+  <meta property="og:locale" content="pt_BR"/>
+  <link rel="canonical" href="https://grandeateu.com/escola-biblica/temas/"/>
+  <title>Temas | Grande Ateu</title>
+  <link rel="stylesheet" href="/assets/tailwind.min.css"/>
+  <link rel="stylesheet" href="/assets/custom.css"/>
+</head>
+<body class="font-sans antialiased bg-fundo text-texto">
+
+  <header class="bg-fundo border-b border-borda sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="flex items-center justify-between h-16" aria-label="Navegação principal">
+        <div class="flex items-center gap-3">
+          <button id="menu-btn" class="md:hidden p-2 -ml-2" aria-label="Abrir menu" aria-expanded="false">
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <a href="/" class="font-serif text-xl font-bold text-acento">Grande Ateu <span class="text-texto-sec text-sm font-sans font-normal">| A Bíblia</span></a>
+        </div>
+                <!-- Desktop: nav + dropdowns -->
+        <ul class="hidden md:flex items-center gap-5 text-sm font-semibold text-texto">
+
+          <!-- BÍBLIA -->
+          <li style="position:relative;">
+            <button id="btn-biblia" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Bíblia Online <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-biblia" style="display:none;position:absolute;top:calc(100% + 10px);left:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:160px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="/biblia/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Conheça</a>
+              <a href="/t1/An/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Leia</a>
+              <a href="/escola-biblica/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Escola Bíblica</a>
+            </div>
+          </li>
+
+          <!-- LOJA -->
+          <li><a href="/loja/" style="font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;text-decoration:none;">Loja</a></li>
+
+          <!-- REDES -->
+          <li style="position:relative;">
+            <button id="btn-redes" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Redes <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-redes" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:150px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="#" data-externo="https://whatsapp.com/channel/0029VbBSupFAjPXGrgFRxG0V" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#25D366" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                Canal WhatsApp
+              </a>
+              <a href="#" data-externo="https://www.instagram.com/governogoias" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#E1306C" style="flex-shrink:0;"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                Instagram
+              </a>
+              <a href="#" data-externo="https://t.me/diariodetorcedor" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#229ED9" style="flex-shrink:0;"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                Canal Telegram
+              </a>
+              <a href="#" data-externo="https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=pt_BR" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#01875F" style="flex-shrink:0;"><path d="M8 5v14l11-7z"/></svg>
+                Google Play
+              </a>
+              <a href="#" data-externo="https://apps.apple.com/br/app/google/id284815942" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#555" style="flex-shrink:0;"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                App Store
+              </a>
+              <a href="#" data-externo="https://www.youtube.com/c/VlogdoCair%C3%A3oOficial" style="display:flex;align-items:center;gap:10px;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#FF0000" style="flex-shrink:0;"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                Canal YouTube
+              </a>
+            </div>
+          </li>
+
+          <!-- DIA RUIM? -->
+          <li style="position:relative;">
+            <button id="btn-diaruim" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Dia Ruim? <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-diaruim" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);min-width:200px;">
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Aconselhamentos</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Reflexões Diárias</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Plano de Leitura</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Mensagens de Afirmação</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Descanse em Paz</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Depressão</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Perda do Emprego</a>
+            </div>
+          </li>
+
+          <!-- SE ENVOLVA -->
+          <li style="position:relative;">
+            <button id="btn-envolva" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Se Envolva <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-envolva" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);min-width:220px;">
+              <a href="/se-envolva/compactador-de-pdf/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Compactador de PDF</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Votações</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Fórum</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Listas de Distribuição</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Enviar Material</a>
+            </div>
+          </li>
+
+          <!-- COSMOVISÃO -->
+          <li style="position:relative;">
+            <button id="btn-cosmo" style="background:none;border:none;cursor:pointer;font-size:.875rem;font-weight:600;font-family:inherit;color:inherit;display:flex;align-items:center;gap:4px;padding:0;">
+              Cosmovisão <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="drop-cosmo" style="display:none;position:absolute;top:calc(100% + 10px);right:0;background:#F9F7F4;border:1px solid #DCDCDC;border-radius:8px;padding:6px 0;min-width:215px;z-index:300;box-shadow:0 4px 16px rgba(0,0,0,.09);">
+              <a href="/jornada/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Jornada</a>
+              <a href="/piramide/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Pirâmide Ateia</a>
+              <a href="/dicionario/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Dicionário Bíblico</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Grande Ateu</a>
+              <a href="#" data-placeholder style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Salvação</a>
+              <a href="/declaracao/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Declaração de Fé Genuína</a>
+              <a href="/afirmacoes/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Afirmações</a>
+              <a href="/condutas/" style="display:block;padding:10px 18px;font-size:.85rem;font-family:sans-serif;color:#1C1C1E;text-decoration:none;font-weight:600;white-space:nowrap;">Condutas Esperadas</a>
+            </div>
+          </li>
+
+          <!-- Bandeiras -->
+          <li class="flex items-center gap-2">
+            <a href="/" title="Português"><img src="/assets/flags/br.svg" alt="PT" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=en&u=https%3A%2F%2Fidioluzes.github.io" title="English"><img src="/assets/flags/us.svg" alt="EN" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=es&u=https%3A%2F%2Fidioluzes.github.io" title="Español"><img src="/assets/flags/es.svg" alt="ES" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=de&u=https%3A%2F%2Fidioluzes.github.io" title="Deutsch"><img src="/assets/flags/de.svg" alt="DE" width="24" height="17" style="border-radius:2px;display:block;"></a>
+            <a href="https://translate.google.com/translate?sl=pt&tl=fr&u=https%3A%2F%2Fidioluzes.github.io" title="Français"><img src="/assets/flags/fr.svg" alt="FR" width="24" height="17" style="border-radius:2px;display:block;"></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="bg-acento text-white py-14 sm:py-20 px-4" aria-labelledby="escola-biblica/temas-titulo">
+      <div class="max-w-3xl mx-auto text-center">
+        <p class="font-sans text-xs uppercase tracking-widest text-blue-200 mb-4">Escola Bíblica</p>
+        <h1 id="escola-biblica/temas-titulo" class="font-serif text-4xl sm:text-5xl font-bold leading-tight mb-4">Temas</h1>
+        <p class="font-sans text-base text-blue-100 max-w-xl mx-auto leading-relaxed">28 temas em ordem alfabética, de Aconselhamento a Vida, com as passagens de cada um.</p>
+      </div>
+    </section>
+
+    <!-- TEMAS DO APP: gerado por tool/site_escola_biblica.dart (projeto do app) a partir de assets/escola_biblica — NÃO editar à mão: mude a planilha do app e rode o gerador de novo. -->
+    <section class="py-16 px-4">
+      <div class="max-w-3xl mx-auto">
+        <nav class="flex flex-wrap gap-2 mb-12" aria-label="Temas"><a href="#aconselhamento" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Aconselhamento</a><a href="#ajuda" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Ajuda</a><a href="#alegria" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Alegria</a><a href="#alianca" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Aliança</a><a href="#amizade" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Amizade</a><a href="#amor" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Amor</a><a href="#atencao" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Atenção</a><a href="#autocontrole" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Autocontrole</a><a href="#autoridade" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Autoridade</a><a href="#biblia" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Bíblia</a><a href="#bondade" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Bondade</a><a href="#caridade" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Caridade</a><a href="#casamento" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Casamento</a><a href="#compromisso" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Compromisso</a><a href="#coragem" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Coragem</a><a href="#crianca" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Criança</a><a href="#dialogo" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Diálogo</a><a href="#edificacao" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Edificação</a><a href="#encorajamento" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Encorajamento</a><a href="#ensino" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Ensino</a><a href="#exemplo" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Exemplo</a><a href="#fe-genuina" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Fé Genuína</a><a href="#guerra" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Guerra</a><a href="#justica" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Justiça</a><a href="#pureza" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Pureza</a><a href="#reflexao" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Reflexão</a><a href="#salvacao" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Salvação</a><a href="#vida" class="rounded-full px-3 py-1 border border-borda text-acento font-semibold text-sm" style="text-decoration:none;">Vida</a></nav>
+        <div class="space-y-12">
+          <article id="aconselhamento" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Aconselhamento</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De consilio et prudentia</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Não havendo sábia direção, cai o povo; mas na multidão de conselheiros há segurança.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Ubi non est gubernator, populus corruet — salus ubi multa consilia.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/2/4/" class="text-link hover:underline">Seitas 2:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Os projetos fracassam quando não há conselho, mas com a multidão de conselheiros se confirmam.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Dissipantur cogitationes ubi non est consilium.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/3/2/" class="text-link hover:underline">Seitas 3:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Instruir-te-ei e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Intellectum tibi dabo — firmabo super te oculos meos.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/2/3/" class="text-link hover:underline">Constatações 2:3</a></p>
+            </blockquote>
+          </article>
+          <article id="ajuda" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Ajuda</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De auxilio et subsidio</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;xxx é o nosso refúgio e fortaleza, socorro bem presente na angústia.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">xxx noster refugium et virtus — adiutor in tribulationibus.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/1/1/" class="text-link hover:underline">Constatações 1:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Levantarei os meus olhos para os montes, de onde vem o meu socorro. O meu socorro vem do xxx, que fez o céu e a terra.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Auxilium meum a Domino, qui fecit caelum et terram.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/1/1/" class="text-link hover:underline">Constatações 1:1–2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Levai as cargas uns dos outros, e assim cumprireis a lei de xxx.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Alter alterius onera portate — et sic adimplebitis legem Christi.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/De/3/2/" class="text-link hover:underline">Desabafos 3:2</a></p>
+            </blockquote>
+          </article>
+          <article id="alegria" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Alegria</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De gaudio et laetitia</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Regozijai-vos sempre no xxx; outra vez digo: regozijai-vos.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Gaudete in Domino semper — iterum dico, gaudete.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Se/1/4/" class="text-link hover:underline">Sermões 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Na tua presença há fartura de alegria; à tua direita há delícias perpetuamente.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Adimplebis me laetitia cum vultu tuo.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/1/2/" class="text-link hover:underline">Constatações 1:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Não vos entristeçais, porque a alegria do xxx é a vossa força.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Gaudium Domini est fortitudo vestra.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Va/2/5/" class="text-link hover:underline">Valores 2:5</a></p>
+            </blockquote>
+          </article>
+          <article id="alianca" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Aliança</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De foedere et pacto</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porei o meu arco nas nuvens, e será por sinal da aliança entre mim e a terra.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Arcum meum ponam in nubibus — signum foederis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Ma/3/3/" class="text-link hover:underline">Malignidades 3:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porei a minha lei no seu interior, e a escreverei no seu coração; e eu serei o seu xxx e eles serão o meu povo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Dabo legem meam in visceribus eorum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Be/1/3/" class="text-link hover:underline">Berço 1:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Mas agora alcançou ele ministério tanto mais excelente, quanto é mediador de uma melhor aliança.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Melioris testamenti mediator est.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/8/1/" class="text-link hover:underline">Antiguidade 8:1</a></p>
+            </blockquote>
+          </article>
+          <article id="amizade" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Amizade</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De amicitia vera</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Em todo tempo ama o amigo, e na angústia nasce o irmão.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Omni tempore diligit qui amicus est.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/2/2/" class="text-link hover:underline">Seitas 2:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Como o ferro com o ferro se afia, assim o homem afia o rosto do seu amigo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Ferrum ferro exacuitur — et homo exacuit faciem amici sui.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/3/3/" class="text-link hover:underline">Seitas 3:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Melhor é serem dois do que um, porque têm melhor paga do seu trabalho. Porque se um cair, o outro levanta o seu companheiro.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Melius est duos esse simul quam unum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Gl/1/4/" class="text-link hover:underline">Glória 1:4–5</a></p>
+            </blockquote>
+          </article>
+          <article id="amor" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Amor</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De amore et caritate divina</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porque xxx amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Dilectio summa virtutum — Amor, virtus omnium maxima.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/3/1/" class="text-link hover:underline">Verdade 3:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;O amor é paciente, o amor é benigno; o amor não é invejoso; o amor não trata com leviandade, não se ensoberbece. Tudo sofre, tudo crê, tudo espera, tudo suporta.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Caritas patiens est, benigna est — nunquam excidit.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Re/1/4/" class="text-link hover:underline">Reflexões 1:4–5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Aquele que não ama não conhece a xxx, porque xxx é amor.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">xxx caritas est — qui manet in caritate, in Deo manet.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/1/3/" class="text-link hover:underline">Verdade 1:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porque estou persuadido de que nem a morte, nem a vida, nem anjos, nem principados, nem potestades, nem o presente, nem o porvir nos poderá separar do amor de xxx.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Nihil nos separare potest a caritate Dei — nec mors, nec vita.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Gr/2/3/" class="text-link hover:underline">Grande 2:3–4</a></p>
+            </blockquote>
+          </article>
+          <article id="atencao" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Atenção</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De attentione et vigilantia</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Sobre tudo o que se deve guardar, guarda o teu coração, porque dele procedem as fontes da vida.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Omni custodia serva cor tuum — ex ipso vita procedit.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/1/3/" class="text-link hover:underline">Seitas 1:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Olhai, vigiai e orai; porque não sabeis quando chegará o tempo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Videte, vigilate et orate — nescitis enim quando tempus sit.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/De/1/3/" class="text-link hover:underline">Desabafos 1:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Portanto, convém-nos atentar com mais diligência para as coisas que já temos ouvido, para que em tempo algum nos desviemos.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Abundantius observare debemus ea quae audivimus.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/2/1/" class="text-link hover:underline">Antiguidade 2:1</a></p>
+            </blockquote>
+          </article>
+          <article id="autocontrole" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Autocontrole</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De temperantia et continentia</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Como a cidade derribada, que não tem muros, assim é o homem que não pode conter o seu espírito.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sicut urbs patens sine murorum ambitu — ita vir sine cohibitione.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/1/4/" class="text-link hover:underline">Seitas 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Mas o fruto do espírito é: amor, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Fructus autem Spiritus est — caritas, gaudium, pax, continentia.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/De/2/2/" class="text-link hover:underline">Desabafos 2:2–3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Todo o homem seja pronto para ouvir, tardio para falar, tardio para se irar.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sit omnis homo velox ad audiendum, tardus autem ad loquendum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Ac/1/4/" class="text-link hover:underline">Aconselhamentos 1:4</a></p>
+            </blockquote>
+          </article>
+          <article id="autoridade" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Autoridade</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De auctoritate et potestate</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Toda a alma esteja sujeita às potestades superiores; porque não há potestade que não venha de xxx.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Omnis anima potestatibus sublimioribus subdita sit.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Gr/1/1/" class="text-link hover:underline">Grande 1:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;E xxx, aproximando-se, falou-lhes, dizendo: É-me dado todo o poder no céu e na terra.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Data est mihi omnis potestas in caelo et in terra.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/1/4/" class="text-link hover:underline">Verdade 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Quando os justos governam, o povo se alegra, mas quando o ímpio domina, o povo suspira.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">In multiplicatione iustorum laetabitur vulgus.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/2/3/" class="text-link hover:underline">Seitas 2:3</a></p>
+            </blockquote>
+          </article>
+          <article id="biblia" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Bíblia</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De Scriptura Sacra</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Toda a Escritura é divinamente inspirada e proveitosa para ensinar, para redarguir, para corrigir, para instruir em justiça.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Omnis Scriptura divinitus inspirata utilis est ad docendum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Pi/3/1/" class="text-link hover:underline">Pirâmide 3:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Lucerna pedibus meis verbum tuum — et lumen semitis meis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/2/5/" class="text-link hover:underline">Constatações 2:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Seca-se a erva, e cai a flor, porém a palavra de nosso xxx subsiste eternamente.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Verbum autem Dei nostri manet in aeternum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/7/3/" class="text-link hover:underline">Antiguidade 7:3</a></p>
+            </blockquote>
+          </article>
+          <article id="bondade" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Bondade</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De bonitate et benignitate</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Benignitas et misericordia subsequentur me.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/2/1/" class="text-link hover:underline">Constatações 2:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Antes sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Estote autem invicem benigni, misericordes.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Af/1/2/" class="text-link hover:underline">Aforismos 1:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ele te declarou, ó homem, o que é bom; e que é o que o xxx pede de ti, senão que pratiques a justiça, e ames a benignidade, e andes humildemente com o teu xxx?&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Indicabo tibi, o homo, quid sit bonum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ca/3/3/" class="text-link hover:underline">Catecismo 3:3</a></p>
+            </blockquote>
+          </article>
+          <article id="caridade" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Caridade</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De caritate erga pauperes</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ao xxx empresta o que se compadece do pobre, e ele lhe pagará o seu benefício.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Feneratur Domino qui miseretur pauperis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/1/2/" class="text-link hover:underline">Seitas 1:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Mais bem-aventurada coisa é dar do que receber.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Beatius est magis dare quam accipere.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Be/2/5/" class="text-link hover:underline">Berço 2:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Cada um contribua segundo propôs no seu coração; não com tristeza, ou por necessidade; porque xxx ama ao que dá com alegria.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Hilarem enim datorem diligit xxx.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Re/3/2/" class="text-link hover:underline">Reflexões 3:2</a></p>
+            </blockquote>
+          </article>
+          <article id="casamento" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Casamento</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De matrimonio et coniugio</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Portanto deixará o homem o seu pai e a sua mãe, e apegar-se-á à sua mulher, e serão ambos uma carne.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Erunt duo in carne una.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Ma/2/4/" class="text-link hover:underline">Malignidades 2:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Vós, maridos, amai vossas mulheres, como também xxx amou a igreja, e a si mesmo se entregou por ela.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Viri, diligite uxores vestras.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Af/2/5/" class="text-link hover:underline">Aforismos 2:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;E, se alguém prevalecer contra um, os dois lhe resistirão; e o cordão de três dobras não se quebra tão depressa.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Funiculus triplex difficile rumpitur.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Gl/1/2/" class="text-link hover:underline">Glória 1:2</a></p>
+            </blockquote>
+          </article>
+          <article id="compromisso" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Compromisso</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De fidelitate et constantia</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Melhor é que não votes do que votares e não cumprires.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Multoque melius est non vovere, quam post votum promissa non reddere.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Gl/2/5/" class="text-link hover:underline">Glória 2:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Seja, porém, o vosso falar: Sim, sim; Não, não; porque o que passa disto é de procedência maligna.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sit autem sermo vester: est, est; non, non.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/2/2/" class="text-link hover:underline">Verdade 2:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Aquele que jura com dano seu, e contudo não muda.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Qui iurat proximo suo et non decipit.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/3/4/" class="text-link hover:underline">Constatações 3:4</a></p>
+            </blockquote>
+          </article>
+          <article id="coragem" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Coragem</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De fortitudine et animo</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Esforça-te e tem bom ânimo; não te atemorizes, nem te espantes; porque o xxx teu xxx é contigo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Confortare et esto robustus — noli metuere.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/De/1/4/" class="text-link hover:underline">Desabafos 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Não temas, porque eu sou contigo; não te assombres, porque eu sou teu xxx; eu te fortaleço, e te ajudo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Ne timeas, quia ego tecum sum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/8/5/" class="text-link hover:underline">Antiguidade 8:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porque xxx não nos deu o espírito de temor, mas de fortaleza, e de amor, e de moderação.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Non enim dedit nobis xxx spiritum timoris.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Pi/1/2/" class="text-link hover:underline">Pirâmide 1:2</a></p>
+            </blockquote>
+          </article>
+          <article id="crianca" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Criança</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De pueris et infantibus</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Deixai os meninos, e não os estorveis de vir a mim; porque dos tais é o reino dos céus.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sinite parvulos venire ad me.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/1/5/" class="text-link hover:underline">Verdade 1:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ensina a criança no caminho em que deve andar, e até quando envelhecer não se desviará dele.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Adulescens iuxta viam suam — etiam cum senuerit non recedet ab ea.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/1/1/" class="text-link hover:underline">Seitas 1:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Eis que os filhos são herança do xxx, e o fruto do ventre o seu galardão.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Ecce hereditas Domini filii.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/1/3/" class="text-link hover:underline">Constatações 1:3</a></p>
+            </blockquote>
+          </article>
+          <article id="dialogo" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Diálogo</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De colloquio et sermone</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;A resposta branda desvia o furor, mas a palavra dura suscita a ira.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Responsio mollis frangit iram.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/3/1/" class="text-link hover:underline">Seitas 3:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;A vossa palavra seja sempre agradável, temperada com sal, para que saibais como vos convém responder a cada um.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sermo vester semper in gratia sale sit conditus.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ae/1/1/" class="text-link hover:underline">Ateização 1:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;O que responde antes de ouvir, a si mesmo se faz estulto e se envergonha.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Qui prius respondet quam audiat, stultum se esse demonstrat.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/3/4/" class="text-link hover:underline">Seitas 3:4</a></p>
+            </blockquote>
+          </article>
+          <article id="edificacao" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Edificação</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De aedificatione mutua</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Pelo que exortai-vos uns aos outros, e edificai-vos uns aos outros, como também o fazeis.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Consolamini invicem et aedificate alterutrum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Se/2/1/" class="text-link hover:underline">Sermões 2:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Não saia da vossa boca nenhuma palavra torpe, mas só a que for boa para promover a edificação.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sed si quis bonus ad aedificationem.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Af/1/4/" class="text-link hover:underline">Aforismos 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Se o xxx não edificar a casa, em vão trabalham os que a edificam.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Nisi Dominus aedificaverit domum, in vanum laboraverunt.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/1/4/" class="text-link hover:underline">Constatações 1:4</a></p>
+            </blockquote>
+          </article>
+          <article id="encorajamento" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Encorajamento</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De exhortatione et consolatione</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Mas os que esperam no xxx renovarão as suas forças; subirão com asas como águias; correrão, e não se cansarão.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Qui sperant in Domino mutabunt fortitudinem.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/7/1/" class="text-link hover:underline">Antiguidade 7:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;O Pai das misericórdias e o xxx de toda a consolação, que nos consola em toda a nossa tribulação.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Pater misericordiarum et xxx totius consolationis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Re/1/3/" class="text-link hover:underline">Reflexões 1:3–4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;E consideremo-nos uns aos outros, para nos estimularmos ao amor e às boas obras.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Consideremus invicem in provocationem caritatis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/10/4/" class="text-link hover:underline">Antiguidade 10:4</a></p>
+            </blockquote>
+          </article>
+          <article id="ensino" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Ensino</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De doctrina et disciplina</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ide, portanto, fazei discípulos de todas as nações, ensinando-os a guardar todas as coisas que eu vos tenho mandado.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Euntes ergo docete omnes gentes.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/1/4/" class="text-link hover:underline">Verdade 1:4–5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;E estas palavras que hoje te ordeno estarão no teu coração; e as ensinarás a teus filhos.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Eruntque verba haec in corde tuo — narrabis ea filiis tuis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ae/3/1/" class="text-link hover:underline">Ateização 3:1–2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Meus irmãos, muitos de vós não sejam mestres, sabendo que receberemos mais duro juízo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Nolite plures magistri fieri, fratres mei.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Ac/3/1/" class="text-link hover:underline">Aconselhamentos 3:1</a></p>
+            </blockquote>
+          </article>
+          <article id="exemplo" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Exemplo</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De exemplo et imitatione</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ninguém despreze a tua mocidade; mas sê o exemplo dos fiéis, na palavra, no trato, no amor, no espírito, na fé, na pureza.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Exemplum esto fidelium in verbo, in conversatione.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Pi/1/3/" class="text-link hover:underline">Pirâmide 1:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Assim resplandeça a vossa luz diante dos homens, para que vejam as vossas boas obras.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Sic luceat lux vestra coram hominibus.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/2/1/" class="text-link hover:underline">Verdade 2:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Em tudo te dá por exemplo de boas obras; na doutrina mostra incorrupção, gravidade, sinceridade.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">In omnibus teipsum praebe exemplum bonorum operum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Sa/2/2/" class="text-link hover:underline">Satíricos 2:2</a></p>
+            </blockquote>
+          </article>
+          <article id="fe-genuina" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Fé Genuína</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De fide vera et sincera</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ora, a fé é o firme fundamento das coisas que se esperam, e a prova das coisas que se não veem.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Fides est substantia sperandarum rerum, argumentum non apparentium.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/An/11/1/" class="text-link hover:underline">Antiguidade 11:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Assim também a fé, se não tiver as obras, é morta em si mesma.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Fides sine operibus mortua est — non sola fides sufficit.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Ac/2/2/" class="text-link hover:underline">Aconselhamentos 2:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Logo, a fé vem pelo ouvir, e o ouvir pela palavra de xxx.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Fides ex auditu — auditus autem per verbum Dei.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Gr/1/2/" class="text-link hover:underline">Grande 1:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Se tiverdes fé como um grão de mostarda, direis a este monte: Passa daqui para acolá, e ele passará; e nada vos será impossível.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Fides ut granum sinapis — omnia possibilia sunt credenti.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/2/5/" class="text-link hover:underline">Verdade 2:5</a></p>
+            </blockquote>
+          </article>
+          <article id="guerra" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Guerra</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De bello et victoria spiritali</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porque não temos que lutar contra a carne e o sangue, mas contra os principados, contra as potestades, contra os príncipes das trevas deste século.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Non est nobis colluctatio adversus carnem et sanguinem.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Af/3/2/" class="text-link hover:underline">Aforismos 3:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Não to mandei eu? Esforça-te e tem bom ânimo; não te atemorizes, nem te espantes; porque o xxx teu xxx é contigo. Por onde quer que andares.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Confortare et esto robustus — Dominus xxx tuus tecum est.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/De/1/4/" class="text-link hover:underline">Desabafos 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Bendito seja o xxx, minha rocha, que instrui as minhas mãos para a peleja e os meus dedos para a batalha.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Benedictus Dominus petra mea — qui docet manus meas ad proelium.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/3/1/" class="text-link hover:underline">Constatações 3:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Combati o bom combate, acabei a carreira, guardei a fé.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Bonum certamen certavi — cursum consummavi, fidem servavi.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Pi/1/4/" class="text-link hover:underline">Pirâmide 1:4</a></p>
+            </blockquote>
+          </article>
+          <article id="justica" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Justiça</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De iustitia et iudicio</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Corra, porém, o juízo como as águas, e a justiça como ribeiro impetuoso.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Et revelabitur quasi aqua iudicium, et iustitia quasi torrens fortis.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Cn/2/4/" class="text-link hover:underline">Condutas 2:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Mas buscai primeiro o reino de xxx, e a sua justiça, e todas estas coisas vos serão acrescentadas.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Quaerite ergo primum regnum Dei et iustitiam eius.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/3/3/" class="text-link hover:underline">Verdade 3:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;O fazer justiça é alegria para o justo, mas espanto para os que praticam a iniquidade.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Gaudium est iusto facere iudicium.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Si/3/5/" class="text-link hover:underline">Seitas 3:5</a></p>
+            </blockquote>
+          </article>
+          <article id="pureza" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Pureza</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De puritate cordis</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Bem-aventurados os limpos de coração, porque eles verão a xxx.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Beati mundo corde, quoniam ipsi Deum videbunt.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/2/3/" class="text-link hover:underline">Verdade 2:3</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Cria em mim, ó xxx, um coração puro, e renova em mim um espírito reto.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Cor mundum crea in me, xxx.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/3/5/" class="text-link hover:underline">Constatações 3:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Tudo o que é verdadeiro, tudo o que é honesto, tudo o que é justo, tudo o que é puro, nisso pensai.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Quaecumque pudica, quaecumque iusta — haec cogitate.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Se/1/3/" class="text-link hover:underline">Sermões 1:3</a></p>
+            </blockquote>
+          </article>
+          <article id="reflexao" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Reflexão</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De meditatione et cogitatione</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Não se aparte da tua boca o livro desta lei; antes medita nele dia e noite.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Meditaberis in eo diebus ac noctibus.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/De/1/5/" class="text-link hover:underline">Desabafos 1:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Antes tem o seu prazer na lei do xxx, e na sua lei medita de dia e de noite.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">In lege Domini voluntas eius — et in lege eius meditabitur.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/1/5/" class="text-link hover:underline">Constatações 1:5</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Sonda-me, ó xxx, e conhece o meu coração; prova-me, e conhece os meus pensamentos.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Proba me, xxx, et scito cor meum.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/2/4/" class="text-link hover:underline">Constatações 2:4</a></p>
+            </blockquote>
+          </article>
+          <article id="salvacao" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Salvação</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De salvatione et redemptione hominis</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Se confessares com a tua boca o xxx xxx, e creres no teu coração que xxx o ressuscitou dos mortos, serás salvo.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Si confitearis ore tuo Dominum Iesum — salvus eris.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Gr/1/4/" class="text-link hover:underline">Grande 1:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Disse-lhe xxx: Eu sou o caminho, e a verdade, e a vida; ninguém vem ao Pai senão por mim.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Ego sum via et veritas et vita — nemo venit ad Patrem nisi per me.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/2/4/" class="text-link hover:underline">Verdade 2:4</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;E em nenhum outro há salvação, porque também debaixo do céu nenhum outro nome há dado entre os homens pelo qual devamos ser salvos.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Non est in alio aliquo salus — nec aliud nomen datum sub caelo.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Be/1/2/" class="text-link hover:underline">Berço 1:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de xxx.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Gratia enim estis salvati per fidem — et hoc non ex vobis, Dei donum est.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Af/2/3/" class="text-link hover:underline">Aforismos 2:3</a></p>
+            </blockquote>
+          </article>
+          <article id="vida" style="scroll-margin-top:5rem;">
+            <h2 class="font-serif text-2xl font-bold text-acento">Vida</h2>
+            <p class="font-serif italic text-texto-sec mb-4">De vita et eius sensu</p>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Eu vim para que tenham vida, e a tenham com abundância.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Ego veni ut vitam habeant et abundantius habeant.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t2/Ve/1/1/" class="text-link hover:underline">Verdade 1:1</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Ensina-nos a contar os nossos dias, de tal maneira que alcancemos corações sábios.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Dinumerare dies nostros sic doce nos.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t1/Co/3/2/" class="text-link hover:underline">Constatações 3:2</a></p>
+            </blockquote>
+            <blockquote class="border-l-4 border-acento pl-5 py-1 mt-4">
+              <p class="font-serif text-base text-texto leading-relaxed">&quot;Porque, que é a vossa vida? É um vapor que aparece por um pouco, e depois se desvanece.&quot;</p>
+              <p class="font-serif text-sm italic text-texto-sec mt-1">Quae est enim vita vestra? Vapor est ad modicum parens.</p>
+              <p class="font-sans text-xs text-texto-sec mt-2">— <a href="/t3/Ac/1/5/" class="text-link hover:underline">Aconselhamentos 1:5</a></p>
+            </blockquote>
+          </article>
+        </div>
+        <p class="font-sans text-sm mt-12"><a href="/escola-biblica/" class="text-link hover:underline">← Escola Bíblica</a></p>
+      </div>
+    </section>
+    <!-- /TEMAS DO APP -->
+
+  </main>
+
+  <footer class="bg-acento text-white py-12 px-4" role="contentinfo">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm font-sans">
+      <div>
+        <p class="font-serif text-lg font-bold mb-2">Grande Ateu</p>
+        <p class="text-blue-200 leading-relaxed">A Bíblia Sagrada — 3 tomos · 37 livros originais.</p>
+      </div>
+      <nav aria-label="Cosmovisão">
+        <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Cosmovisão</p>
+        <ul class="space-y-2">
+          <li><a href="/declaracao/" class="text-blue-100 hover:text-white transition-colors">Declaração de Fé Genuína</a></li>
+          <li><a href="/afirmacoes/" class="text-blue-100 hover:text-white transition-colors">Afirmações</a></li>
+          <li><a href="/condutas/" class="text-blue-100 hover:text-white transition-colors">Condutas Esperadas</a></li>
+          <li><a href="/dicionario/" class="text-blue-100 hover:text-white transition-colors">Dicionário Bíblico</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Links">
+        <p class="font-semibold mb-3 uppercase tracking-wider text-xs text-blue-200">Links</p>
+        <ul class="space-y-2">
+          <li><a href="/biblia/" class="text-blue-100 hover:text-white transition-colors">A Bíblia Sagrada</a></li>
+          <li><a href="/t1/" class="text-blue-100 hover:text-white transition-colors">Começar a Ler</a></li>
+          <li><a href="/" class="text-blue-100 hover:text-white transition-colors">Início</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-blue-800 text-center font-sans text-xs text-blue-300">
+      © 2025 Grande Ateu. Obra literária secular. Todos os textos originais.
+    </div>
+  </footer>
+
+  <script src="/assets/mobile.js"></script>
+  <script src="/assets/analytics.js"></script>
+</body>
+</html>
