@@ -39,7 +39,7 @@
   font-weight: 400; font-style: normal; font-display: swap;
 }
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Roboto GA'; /* 19/12/2026: nome só nosso — o player de áudio do navegador desenha os números em "Roboto" e, com o mesmo nome aqui, baixava a nossa sem ninguém escolher */
   src: url('/assets/fontes/Roboto-Regular.ttf') format('truetype');
   font-weight: 400; font-style: normal; font-display: swap;
 }
@@ -66,12 +66,11 @@
    O !important vence também os estilos escritos dentro das páginas (os menus têm font-family:sans-serif). */
 :root { --ga-fonte: 'PT Serif', Georgia, serif; }
 html body, html body * { font-family: var(--ga-fonte) !important; }
-/* os botões do seletor mostram cada um a SUA fonte, para a pessoa ver antes de escolher */
+/* o botão da PT Serif (a de fábrica) */
 [data-leitura-fonte="playfair"], [data-leitura-fonte="pt-serif"] { font-family: 'PT Serif', Georgia, serif !important }
-[data-leitura-fonte="spectral"] { font-family: 'Spectral', Georgia, serif !important }
-[data-leitura-fonte="neuton"]   { font-family: 'Neuton', Georgia, serif !important }
-[data-leitura-fonte="inter"]    { font-family: 'Inter', 'Roboto', ui-sans-serif, system-ui, sans-serif !important }
-[data-leitura-fonte="roboto"]   { font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif !important }
+/* 19/12/2026, regra dele: "baixa só a fonte que é padrão no primeiro carregamento e a outra só é baixada se o
+   usuário clicar nela". Os botões Spectral/Neuton/Inter/Roboto mostravam o nome na própria fonte — abrir o
+   Personalizar Leitura baixava as 4. Agora usam a fonte atual do site; a escolhida desce só no clique. */
 
 /* 18/12/2026: `shrink-0` é do Tailwind 3; o tailwind.min.css do site é o 2 (lá o nome é flex-shrink-0).
    Sem esta linha, as 178 páginas que usam shrink-0 deixavam a coluna encolher — era o que desalinhava
@@ -138,4 +137,24 @@ html.dark .hover\:shadow-md:hover {
   opacity: .45;
   pointer-events: none;
   cursor: default;
+}
+
+/* 19/12/2026: o rodapé (#ga-footer) agora está no HTML de cada página (tool/site_rodape.dart, no projeto do
+   app). As colunas no celular vivem aqui também — antes só o mobile.js as aplicava, e sem JavaScript o rodapé
+   ficava espremido em 4 colunas. */
+@media (max-width: 767px) {
+  #ga-ft-grid { grid-template-columns: 1fr 1fr !important; }
+  #ga-ft-grid > div:first-child { grid-column: 1 / -1 !important; }
+}
+@media (max-width: 380px) {
+  #ga-ft-grid { grid-template-columns: 1fr !important; }
+}
+
+/* 19/12/2026, decisão dele ("Faixas só na coluna central... SIM!!"): em tela mais larga que a coluna do site
+   (1152 px, a mesma do cabeçalho e das linhas divisórias), as faixas de fundo das páginas (o topo azul, as
+   faixas cinzas) e o rodapé ocupam SÓ a coluna central; as laterais ficam com o fundo da página, vazias de
+   verdade em toda a altura — o anúncio da lateral esquerda não encosta em conteúdo nenhum (regra do Google
+   para anúncio que fica preso na tela). No celular nada muda. */
+@media (min-width: 1152px) {
+  main > section, #ga-footer { max-width: 1152px; margin-left: auto !important; margin-right: auto !important; }
 }

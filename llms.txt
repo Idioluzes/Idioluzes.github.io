@@ -1,0 +1,51 @@
+# Grande Ateu — A Bíblia Sagrada
+
+> A Bíblia Sagrada — obra literária secular em 3 tomos e 37 livros originais. Conheça a estrutura completa e comece a ler.
+
+Site do projeto Grande Ateu: a Bíblia Sagrada (obra literária secular, ateísta e humanista, em português do Brasil), a cosmovisão que a acompanha, a Escola Bíblica e a comunidade. Tudo o que está aqui também está no app Sagradas Escrituras. O termo oficial para as unidades do texto é "passagens".
+Para citar: "Grande Ateu, [Sigla do livro] [Capítulo]:[Passagem]" — por exemplo, Grande Ateu, An 1:3 (o endereço segue o mesmo caminho: /t1/An/1/3/).
+
+## A Bíblia Sagrada
+
+- [A Bíblia Sagrada](/biblia/): A Bíblia Sagrada — obra literária secular em 3 tomos e 37 livros originais. Conheça a estrutura completa e comece a ler.
+- [Tomo I — Ruptura](/t1/): Tomo I — Ruptura. Doze livros de desconstrução, crítica e despertar. Do diagnóstico do dogma à desconversão. Grande Ateu, A Bíblia Sagrada.
+- [Tomo II — Edificação](/t2/): Tomo II — Edificação. Quatorze livros de cosmovisão ateísta: princípios, valores e o caminho da lucidez. Grande Ateu, A Bíblia Sagrada.
+- [Tomo III — Consolidação](/t3/): Tomo III — Consolidação. Onze livros de multiplicação e vida prática. Como viver e transmitir a cosmovisão ateísta. Grande Ateu, A Bíblia Sagrada.
+- Livros do Tomo I: [Antiguidade](/t1/An/), [Sermões](/t1/Se/), [Malignidades](/t1/Ma/), [Desabafos](/t1/De/), [Testemunhos](/t1/Te/), [Debates](/t1/Db/), [Satíricos](/t1/Sa/), [Aforismos](/t1/Af/), [Despertar](/t1/Ds/), [Desconversão](/t1/Dc/), [Constatações](/t1/Co/), [Ruptura](/t1/Ru/)
+- Livros do Tomo II: [Ateísmo](/t2/At/), [Pirâmide](/t2/Pi/), [Verdade](/t2/Ve/), [Grande](/t2/Gr/), [Princípios](/t2/Pr/), [Valores](/t2/Va/), [Condutas](/t2/Cn/), [Fé](/t2/Fe/), [Jornada](/t2/Jo/), [Ateização](/t2/Ae/), [Catecismo](/t2/Ca/), [Existencial](/t2/Ex/), [Máximas](/t2/Mx/), [Conceituações](/t2/Cc/)
+- Livros do Tomo III: [Berço](/t3/Be/), [Apologética](/t3/Ap/), [Poemas](/t3/Po/), [Glória](/t3/Gl/), [Poderio](/t3/Pd/), [Aconselhamentos](/t3/Ac/), [Reflexões](/t3/Re/), [Seitas](/t3/Si/), [Enfermos](/t3/En/), [Descanso](/t3/Da/), [Armagedon](/t3/Ar/)
+
+## Cosmovisão
+
+- [Jornada Ateia](/jornada/): Jornada Ateia — as 5 etapas da evolução filosófica: Crente, Agnóstico, Cético, Ateu e Grande Ateu.
+- [Pirâmide Ateia](/piramide/): Pirâmide Ateia — estrutura hierárquica da cosmovisão ateísta: Legítima Verdade, 11 Princípios e 111 Valores.
+- [Dicionário Bíblico](/dicionario/): Dicionário Bíblico Ateu — termos e conceitos fundamentais da cosmovisão ateísta, definidos em latim.
+- [Declaração de Fé Genuína](/declaracao/): Declaração de Fé Genuína — os 20 artigos que fundamentam a cosmovisão ateísta da Bíblia Sagrada.
+- [Afirmações](/afirmacoes/): Declarações fundamentais da cosmovisão Ateia.
+- [Condutas Esperadas](/condutas/): Princípios de comportamento desta cosmovisão.
+
+## Escola Bíblica
+
+- [Escola Bíblica](/escola-biblica/): Temas, Fato ou Fake, Curiosidades, Comemorações, Lista de Feitos, Mini Artigos, Mapas Mentais e o Confronto — o que o app ensina, também no site.
+- [Mini Artigos](/escola-biblica/mini-artigos/): Artigos curtos sobre ciência, filosofia e Ateísmo.
+- [Mapas Mentais](/escola-biblica/mapas-mentais/): A Órbita do Ateísmo, o Plano Filosófico-Religioso, a Jornada, a Nuvem de Palavras, os Grandes Números e a Curva do Poder.
+
+## Comunidade
+
+- [Leia e Poste!](/se-envolva/leia-e-poste/): Feed da comunidade — leia, filtre e publique.
+- [Votações e Questionário](/se-envolva/votacoes/): Participe das enquetes e do Censo do Grande Ateu.
+- [ConecAteu](/se-envolva/conecateu/): Pontos de perigo, neutros e seguros marcados pela comunidade, no mapa.
+- [Classificados](/se-envolva/classificados/): Ofereço e preciso — serviços entre pessoas da comunidade.
+
+## Ferramentas
+
+- [Postagens](/se-envolva/postagens/): Monte imagens com frases para compartilhar.
+- [Compactador de PDF](/se-envolva/compactador-de-pdf/): Compactador de PDF gratuito e privado. Seu arquivo nunca sai do seu computador — tudo processado localmente no browser.
+
+## Projeto
+
+- [Sobre](/sobre/): Sobre A Bíblia Sagrada e seu autor — Grande Ateu. Obra literária secular original em 3 tomos e 37 livros, fundada na razão, na ética e no humanismo.
+- [FAQ — Perguntas Frequentes](/faq/): Perguntas frequentes sobre A Bíblia Sagrada — Grande Ateu. O que é, quantos livros tem, como ler, autoria e muito mais.
+- [Política](/politica/): A Política de Privacidade do site e a do app Sagradas Escrituras.
+- [Loja](/loja/): Adquira a Bíblia Sagrada em formato impresso ou acesse o curso completo. Obra literária secular original de Grande Ateu — 3 tomos, 38 livros.
+- [Apoiar](/apoiar/): Apoie a Bíblia Sagrada e o projeto Grande Ateu. Uma obra gratuita, sem anúncios, mantida pelo apoio de leitores como você.

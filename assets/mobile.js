@@ -364,7 +364,7 @@
             <button data-leitura-fonte="spectral" style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Spectral',serif;">Spectral</button>
             <button data-leitura-fonte="neuton"   style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Neuton',serif;">Neuton</button>
             <button data-leitura-fonte="inter"    style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Inter',sans-serif;">Inter</button>
-            <button data-leitura-fonte="roboto"   style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Roboto',sans-serif;">Roboto</button>
+            <button data-leitura-fonte="roboto"   style="background:#F9F7F4;color:#1A3A5C;border:1px solid #DCDCDC;border-radius:8px;padding:6px 11px;font-size:.76rem;cursor:pointer;font-weight:600;font-family:'Roboto GA',sans-serif;">Roboto</button>
           </div>
         </div>
 
@@ -411,65 +411,7 @@
     </div>
   </div>
 
-  <!-- FOOTER RICO — visível no mobile E desktop (SEO: links internos para o Googlebot) -->
-  <footer id="ga-footer" style="background:#1A3A5C;color:#fff;font-family:sans-serif;">
-    <div style="max-width:1152px;margin:0 auto;padding:14px 24px 10px;">
-
-      <div id="ga-ft-grid" style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px 20px;align-items:start;">
-
-        <!-- Marca -->
-        <div>
-          <a href="/" style="font-family:'PT Serif',Georgia,serif;font-size:.97rem;font-weight:700;color:#fff;text-decoration:none;display:block;margin-bottom:3px;">Grande Ateu</a>
-          <p style="font-size:.7rem;color:#93c5fd;line-height:1.1;margin:0;">A Bíblia Sagrada — 3 tomos, 37 livros, 843 passagens.<br>Uma cosmovisão fundamentada na razão e na Legítima Verdade.</p>
-        </div>
-
-        <!-- A Bíblia -->
-        <nav aria-label="A Bíblia">
-          <p style="font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#93c5fd;margin:0 0 5px;">A Bíblia</p>
-          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1.5px;">
-            <li><a href="/biblia/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Conheça a Bíblia</a></li>
-            <li><a href="/t1/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Tomo I — Ruptura</a></li>
-            <li><a href="/t2/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Tomo II — Edificação</a></li>
-            <li><a href="/t3/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Tomo III — Consolidação</a></li>
-            <li><a href="/escola-biblica/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Escola Bíblica</a></li>
-          </ul>
-        </nav>
-
-        <!-- Cosmovisão -->
-        <nav aria-label="Cosmovisão">
-          <p style="font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#93c5fd;margin:0 0 5px;">Cosmovisão</p>
-          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1.5px;">
-            <li><a href="/jornada/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Jornada Ateia</a></li>
-            <li><a href="/piramide/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Pirâmide Ateia</a></li>
-            <li><a href="/dicionario/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Dicionário Bíblico</a></li>
-            <li><a href="/declaracao/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Declaração de Fé</a></li>
-            <li><a href="/afirmacoes/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Afirmações</a></li>
-            <li><a href="/condutas/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Condutas Esperadas</a></li>
-          </ul>
-        </nav>
-
-        <!-- Projeto -->
-        <nav aria-label="Projeto">
-          <p style="font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#93c5fd;margin:0 0 5px;">Projeto</p>
-          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:1.5px;">
-            <li><a href="/sobre/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Sobre</a></li>
-            <li><a href="/faq/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">FAQ</a></li>
-            <li><a href="/politica/" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Política</a></li>
-            <li><a href="/sitemap.xml" style="color:#bfdbfe;text-decoration:none;font-size:.73rem;">Sitemap</a></li>
-            <li><a href="#" data-placeholder style="color:#bfdbfe;text-decoration:none;font-size:.73rem;display:flex;align-items:center;gap:5px;"><svg width="11" height="11" viewBox="0 0 24 24" fill="#FF6600" xmlns="http://www.w3.org/2000/svg"><circle cx="5" cy="19" r="3"/><path d="M4 4a16 16 0 0116 16" stroke="#FF6600" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M4 11a9 9 0 019 9" stroke="#FF6600" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>RSS</a></li>
-          </ul>
-        </nav>
-
-      </div>
-
-      <!-- Rodapé do footer -->
-      <div style="margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;">
-        <span style="font-size:.64rem;color:#93c5fd;">© 2026 Grande Ateu — Todos os direitos reservados.</span>
-        <span style="font-size:.64rem;color:#93c5fd;">grandeateu.com</span>
-      </div>
-
-    </div>
-  </footer>
+  <!-- 19/12/2026: o rodapé (#ga-footer) saiu daqui: está no HTML de cada página (tool/site_rodape.dart). -->
 
   <!-- LINHAS DE BORDA DE CONTEÚDO — desktop only, posicionadas via JS -->
   <div id="ga-borda-l" style="position:fixed;top:0;bottom:0;width:1px;z-index:40;pointer-events:none;display:none;"></div>
@@ -530,8 +472,6 @@
   mobileStyle.textContent = [
     // Wrapper de botões do header: escondido por padrão, visível só no mobile
     '#m-hdr-btns{display:none;}',
-    // Footer antigo (estático) sempre oculto — o novo #ga-footer é o canônico
-    'footer[role="contentinfo"]{display:none!important;}',
     // Footer responsivo: 2 colunas no mobile (marca ocupa linha inteira)
     '@media(max-width:767px){',
     '#m-hdr-btns{display:flex!important;align-items:center;}',
@@ -1174,7 +1114,7 @@
       var s = ss[i], src = s.getAttribute('src') || '', tipo = s.getAttribute('type') || '';
       var txt = s.textContent || '';
       if (tipo === 'application/ld+json') continue;
-      if (/\/assets\/(mobile|analytics|anuncios)\.js$/.test(src)) continue; // o anúncio da lateral está em toda página
+      if (/\/assets\/(mobile|analytics|anuncios)\.js(\?[^/]*)?$/.test(src)) continue; // o anúncio da lateral está em toda página; "?v=" = a versão do arquivo
       if (!src && txt.length < 600 && /localStorage\.gaTheme|getElementById\('menu-btn'\)/.test(txt)) continue;
       return true;
     }
@@ -1779,8 +1719,8 @@
     'spectral': "'Spectral', Georgia, serif",
     'neuton':   "'Neuton', Georgia, serif",
     // 18/12/2026: as duas sem serifa do app (a Inter e a Roboto)
-    'inter':    "'Inter', 'Roboto', ui-sans-serif, system-ui, sans-serif",
-    'roboto':   "'Roboto', ui-sans-serif, system-ui, sans-serif"
+    'inter':    "'Inter', ui-sans-serif, system-ui, sans-serif", // sem a Roboto de reserva: escolher a Inter baixa SÓ a Inter
+    'roboto':   "'Roboto GA', ui-sans-serif, system-ui, sans-serif" // nome só nosso (ver o custom.css)
   };
   var _SIZE_MAP  = { 'pq': '0.87rem', 'md': '1rem',   'gr': '1.14rem', 'ex': '1.3rem' };
   var _LH_MAP    = { 'min': '1.5',    'med': '1.7',    'max': '2.1' };

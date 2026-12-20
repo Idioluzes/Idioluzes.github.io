@@ -163,15 +163,26 @@
     }, 10000);
   }
 
-  fetch('/assets/anuncios_config.json', { cache: 'no-cache' })
-    .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (c) {
-      if (!c || c.modo === 'desligado') return;
-      if (c.modo === 'adsense' && !(c.adsenseCliente && c.adsenseBloco)) return; // conta ainda não preenchida
-      cfg = c;
-      talvezMostrar();
-    })
-    .catch(function () { /* sem a configuração, o site segue sem anúncio */ });
+  function iniciar() {
+    fetch('/assets/anuncios_config.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (c) {
+        if (!c || c.modo === 'desligado') return;
+        if (c.modo === 'adsense' && !(c.adsenseCliente && c.adsenseBloco)) return; // conta ainda não preenchida
+        cfg = c;
+        talvezMostrar();
+      })
+      .catch(function () { /* sem a configuração, o site segue sem anúncio */ });
+    window.addEventListener('resize', talvezMostrar, { passive: true });
+  }
 
-  window.addEventListener('resize', talvezMostrar, { passive: true });
+  // 19/12/2026, pergunta dele: "a publicidade só roda por último né? pra não atrapalhar os crawlers e
+  // robôs?" — sim: o anúncio só começa DEPOIS que a página terminou de carregar (texto, letras,
+  // imagens) e o navegador ficou livre. Nada do anúncio disputa com o conteúdo.
+  function quandoLivre() {
+    if (window.requestIdleCallback) window.requestIdleCallback(iniciar, { timeout: 3000 });
+    else setTimeout(iniciar, 1);
+  }
+  if (document.readyState === 'complete') quandoLivre();
+  else window.addEventListener('load', quandoLivre, { once: true });
 })();
