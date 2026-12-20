@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gerado por tool/site_rss.dart (projeto do app) a partir da página dos Mini Artigos — NÃO editar à mão. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Grande Ateu — Mini Artigos</title>
+    <link>https://idioluzes.github.io/escola-biblica/mini-artigos/</link>
+    <atom:link href="https://idioluzes.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Artigos curtos sobre ciência, filosofia e Ateísmo, da Escola Bíblica do Grande Ateu.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Wed, 05 Aug 2026 12:00:00 -0300</lastBuildDate>
+    <item>
+      <title>O Ateísmo é a religião natural</title>
+      <link>https://idioluzes.github.io/escola-biblica/mini-artigos/#artigo-miniartigo-1</link>
+      <guid isPermaLink="true">https://idioluzes.github.io/escola-biblica/mini-artigos/#artigo-miniartigo-1</guid>
+      <category>ATEÍSMO</category>
+      <dc:creator>GRANDE ATEU</dc:creator>
+      <pubDate>Wed, 05 Aug 2026 12:00:00 -0300</pubDate>
+      <description>O Ateísmo é a religião natural porque acompanha o ser humano desde o nascimento. Antes de receber ensinamentos sobre divindades, ritos, culpas ou promessas sobrenaturais, a criança contempla o mundo com pureza, aprende pela experiência e responde à realidade que a cerca. Sua condição primordial é Ateia. Essa naturalidade surge da própria vida. O Ateísmo encontra fundamento no universo, nas leis da…</description>
+    </item>
+    <item>
+      <title>A ORIGEM DO UNIVERSO SEM UM CRIADOR</title>
+      <link>https://idioluzes.github.io/escola-biblica/mini-artigos/#artigo-miniartigo-2</link>
+      <guid isPermaLink="true">https://idioluzes.github.io/escola-biblica/mini-artigos/#artigo-miniartigo-2</guid>
+      <category>FILOSOFIA</category>
+      <dc:creator>GRANDE ATEU</dc:creator>
+      <pubDate>Tue, 04 Aug 2026 12:00:00 -0300</pubDate>
+      <description>O Ateísmo é filosofia porque oferece uma compreensão racional da existência, do universo e da condição humana. Por meio da observação, do questionamento e do pensamento crítico, ele conduz o indivíduo à busca constante pela Legítima Verdade e ao amadurecimento de suas convicções. Como filosofia, o Ateísmo examina as grandes questões da vida. Reflete sobre a origem do universo, a finitude humana, a…</description>
+    </item>
+    <item>
+      <title>A ciência orbita o Ateísmo</title>
+      <link>https://idioluzes.github.io/escola-biblica/mini-artigos/#artigo-miniartigo-3</link>
+      <guid isPermaLink="true">https://idioluzes.github.io/escola-biblica/mini-artigos/#artigo-miniartigo-3</guid>
+      <category>CIÊNCIA</category>
+      <dc:creator>GRANDE ATEU</dc:creator>
+      <pubDate>Thu, 12 Mar 2026 12:00:00 -0300</pubDate>
+      <description>AA ciência orbita o Ateísmo porque ambos se movem em torno da realidade observável. Enquanto a investigação científica examina o universo por meio de evidências, experiências e demonstrações, o Ateísmo acolhe suas descobertas como parte essencial da compreensão humana. Cada avanço científico amplia os horizontes da razão. O estudo da matéria, da vida, do cosmo e da mente revela um universo regido…</description>
+    </item>
+  </channel>
+</rss>

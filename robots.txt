@@ -1,2 +1,267 @@
+# robots.txt — Grande Ateu
+# Gerado por tool/site_robots.dart (projeto do app). NÃO editar à mão: mude o gerador e rode de novo.
+# Fase de testes: TODOS os robôs estão barrados — os de todo tipo (*) e cada um nomeado abaixo.
+
 User-agent: *
+Disallow: /
+
+# ── Buscadores
+
+User-agent: Googlebot
+Disallow: /
+User-agent: Googlebot-Image
+Disallow: /
+User-agent: Googlebot-News
+Disallow: /
+User-agent: Googlebot-Video
+Disallow: /
+User-agent: Storebot-Google
+Disallow: /
+User-agent: GoogleOther
+Disallow: /
+User-agent: Bingbot
+Disallow: /
+User-agent: BingPreview
+Disallow: /
+User-agent: MSNBot
+Disallow: /
+User-agent: Slurp
+Disallow: /
+User-agent: DuckDuckBot
+Disallow: /
+User-agent: Baiduspider
+Disallow: /
+User-agent: YandexBot
+Disallow: /
+User-agent: Applebot
+Disallow: /
+User-agent: Qwantify
+Disallow: /
+User-agent: SeznamBot
+Disallow: /
+User-agent: Sogou web spider
+Disallow: /
+User-agent: Exabot
+Disallow: /
+User-agent: Mojeekbot
+Disallow: /
+User-agent: Yeti
+Disallow: /
+User-agent: PetalBot
+Disallow: /
+
+# ── Inteligências artificiais (treino, busca e agentes)
+
+User-agent: GPTBot
+Disallow: /
+User-agent: ChatGPT-User
+Disallow: /
+User-agent: OAI-SearchBot
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+User-agent: Claude-User
+Disallow: /
+User-agent: Claude-SearchBot
+Disallow: /
+User-agent: Claude-Web
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+User-agent: Google-Extended
+Disallow: /
+User-agent: Gemini-Deep-Research
+Disallow: /
+User-agent: GoogleAgent-Mariner
+Disallow: /
+User-agent: Applebot-Extended
+Disallow: /
+User-agent: PerplexityBot
+Disallow: /
+User-agent: Perplexity-User
+Disallow: /
+User-agent: CCBot
+Disallow: /
+User-agent: Bytespider
+Disallow: /
+User-agent: Amazonbot
+Disallow: /
+User-agent: Meta-ExternalAgent
+Disallow: /
+User-agent: Meta-ExternalFetcher
+Disallow: /
+User-agent: FacebookBot
+Disallow: /
+User-agent: cohere-ai
+Disallow: /
+User-agent: cohere-training-data-crawler
+Disallow: /
+User-agent: DeepSeek
+Disallow: /
+User-agent: MistralAI-User
+Disallow: /
+User-agent: DuckAssistBot
+Disallow: /
+User-agent: YouBot
+Disallow: /
+User-agent: Diffbot
+Disallow: /
+User-agent: AI2Bot
+Disallow: /
+User-agent: Ai2Bot-Dolma
+Disallow: /
+User-agent: Timpibot
+Disallow: /
+User-agent: Webzio-Extended
+Disallow: /
+User-agent: omgili
+Disallow: /
+User-agent: Omgilibot
+Disallow: /
+User-agent: ImagesiftBot
+Disallow: /
+User-agent: Kangaroo Bot
+Disallow: /
+User-agent: PanguBot
+Disallow: /
+User-agent: Qwen
+Disallow: /
+User-agent: Devin
+Disallow: /
+User-agent: Operator
+Disallow: /
+User-agent: NovaAct
+Disallow: /
+User-agent: ICC-Crawler
+Disallow: /
+User-agent: Cotoyogi
+Disallow: /
+User-agent: Datenbank Crawler
+Disallow: /
+User-agent: netEstate Imprint Crawler
+Disallow: /
+User-agent: Factset_spyderbot
+Disallow: /
+User-agent: Peer39_crawler/1.0
+Disallow: /
+User-agent: iaskspider/2.0
+Disallow: /
+User-agent: Brightbot 1.0
+Disallow: /
+User-agent: Crawlspace
+Disallow: /
+User-agent: Sidetrade indexer bot
+Disallow: /
+User-agent: VelenPublicWebCrawler
+Disallow: /
+User-agent: img2dataset
+Disallow: /
+User-agent: Scrapy
+Disallow: /
+
+# ── Ferramentas de SEO e monitoramento
+
+User-agent: AhrefsBot
+Disallow: /
+User-agent: SemrushBot
+Disallow: /
+User-agent: SemrushBot-OCOB
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: DotBot
+Disallow: /
+User-agent: DataForSeoBot
+Disallow: /
+User-agent: BLEXBot
+Disallow: /
+User-agent: SerpstatBot
+Disallow: /
+User-agent: AwarioRssBot
+Disallow: /
+User-agent: AwarioSmartBot
+Disallow: /
+User-agent: Barkrowler
+Disallow: /
+User-agent: SEOkicks
+Disallow: /
+User-agent: rogerbot
+Disallow: /
+
+# ── Prévias de link em redes sociais e mensageiros
+
+User-agent: Twitterbot
+Disallow: /
+User-agent: facebookexternalhit
+Disallow: /
+User-agent: LinkedInBot
+Disallow: /
+User-agent: WhatsApp
+Disallow: /
+User-agent: TelegramBot
+Disallow: /
+User-agent: Discordbot
+Disallow: /
+User-agent: Slackbot
+Disallow: /
+User-agent: Pinterestbot
+Disallow: /
+
+# ── Copiadores de site e robôs abusivos (barrados sempre)
+
+User-agent: HTTrack
+Disallow: /
+User-agent: WebCopier
+Disallow: /
+User-agent: WebStripper
+Disallow: /
+User-agent: Offline Explorer
+Disallow: /
+User-agent: Teleport
+Disallow: /
+User-agent: TeleportPro
+Disallow: /
+User-agent: WebZIP
+Disallow: /
+User-agent: SiteSnagger
+Disallow: /
+User-agent: Download Ninja
+Disallow: /
+User-agent: WebReaper
+Disallow: /
+User-agent: wget
+Disallow: /
+User-agent: libwww
+Disallow: /
+User-agent: larbin
+Disallow: /
+User-agent: Microsoft.URL.Control
+Disallow: /
+User-agent: Xenu
+Disallow: /
+User-agent: ZyBORG
+Disallow: /
+User-agent: linko
+Disallow: /
+User-agent: Fetch
+Disallow: /
+User-agent: MSIECrawler
+Disallow: /
+User-agent: Zealbot
+Disallow: /
+User-agent: sitecheck.internetseer.com
+Disallow: /
+User-agent: grub-client
+Disallow: /
+User-agent: k2spider
+Disallow: /
+User-agent: NPBot
+Disallow: /
+User-agent: fast
+Disallow: /
+User-agent: UbiCrawler
+Disallow: /
+User-agent: DOC
+Disallow: /
+User-agent: Zao
 Disallow: /

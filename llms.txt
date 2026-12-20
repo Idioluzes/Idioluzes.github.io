@@ -1,19 +1,78 @@
 # Grande Ateu — A Bíblia Sagrada
 
-> A Bíblia Sagrada — obra literária secular em 3 tomos e 37 livros originais. Conheça a estrutura completa e comece a ler.
+> A Bíblia Sagrada: obra literária secular, ateísta e humanista, em português do Brasil, em 3 tomos e 37 livros (843 passagens), para ler de graça no site. Cosmovisão: Jornada Ateia (5 etapas), Pirâmide Ateia, Dicionário Bíblico, Declaração de Fé Genuína, Afirmações e Condutas Esperadas. Escola Bíblica: temas, fato ou fake, curiosidades, comemorações, lista de feitos, mini artigos e mapas mentais. Comunidade: fórum, votações, mapa ConecAteu e classificados. Tudo também no app Sagradas Escrituras.
 
-Site do projeto Grande Ateu: a Bíblia Sagrada (obra literária secular, ateísta e humanista, em português do Brasil), a cosmovisão que a acompanha, a Escola Bíblica e a comunidade. Tudo o que está aqui também está no app Sagradas Escrituras. O termo oficial para as unidades do texto é "passagens".
-Para citar: "Grande Ateu, [Sigla do livro] [Capítulo]:[Passagem]" — por exemplo, Grande Ateu, An 1:3 (o endereço segue o mesmo caminho: /t1/An/1/3/).
+Este arquivo dá uma visão geral do site do projeto Grande Ateu para assistentes e mecanismos de inteligência artificial: o que é cada parte, onde está e como citar.
+
+## Endereço
+
+https://idioluzes.github.io (cópia idêntica: https://grandeateu-testes.web.app). Os links abaixo são relativos a esse endereço.
+
+- [Página inicial](/): Grande Ateu — A Bíblia Sagrada. Obra literária secular em 3 tomos e 37 livros. Cosmovisão ateísta fundada na razão, na ética e na lucidez.
+
+## Como citar e convenções do texto
+
+- Citação: "Grande Ateu, [sigla do livro] [capítulo]:[passagem]" — por exemplo, Grande Ateu, An 1:3.
+- Endereço de uma passagem: /[tomo]/[sigla]/[capítulo]/[passagem]/ — por exemplo, /t1/An/1/3/ (Tomo I, Antiguidade, capítulo 1, passagem 3). O capítulo inteiro: /t1/An/1/.
+- As unidades do texto chamam-se "passagens" (não "versículos").
+- O nome da obra é "Bíblia Sagrada" (ou "Sagradas Escrituras").
+- "Ateu", "Ateísmo" e "Grande Ateu" são escritos com inicial maiúscula.
 
 ## A Bíblia Sagrada
 
 - [A Bíblia Sagrada](/biblia/): A Bíblia Sagrada — obra literária secular em 3 tomos e 37 livros originais. Conheça a estrutura completa e comece a ler.
-- [Tomo I — Ruptura](/t1/): Tomo I — Ruptura. Doze livros de desconstrução, crítica e despertar. Do diagnóstico do dogma à desconversão. Grande Ateu, A Bíblia Sagrada.
-- [Tomo II — Edificação](/t2/): Tomo II — Edificação. Quatorze livros de cosmovisão ateísta: princípios, valores e o caminho da lucidez. Grande Ateu, A Bíblia Sagrada.
-- [Tomo III — Consolidação](/t3/): Tomo III — Consolidação. Onze livros de multiplicação e vida prática. Como viver e transmitir a cosmovisão ateísta. Grande Ateu, A Bíblia Sagrada.
-- Livros do Tomo I: [Antiguidade](/t1/An/), [Sermões](/t1/Se/), [Malignidades](/t1/Ma/), [Desabafos](/t1/De/), [Testemunhos](/t1/Te/), [Debates](/t1/Db/), [Satíricos](/t1/Sa/), [Aforismos](/t1/Af/), [Despertar](/t1/Ds/), [Desconversão](/t1/Dc/), [Constatações](/t1/Co/), [Ruptura](/t1/Ru/)
-- Livros do Tomo II: [Ateísmo](/t2/At/), [Pirâmide](/t2/Pi/), [Verdade](/t2/Ve/), [Grande](/t2/Gr/), [Princípios](/t2/Pr/), [Valores](/t2/Va/), [Condutas](/t2/Cn/), [Fé](/t2/Fe/), [Jornada](/t2/Jo/), [Ateização](/t2/Ae/), [Catecismo](/t2/Ca/), [Existencial](/t2/Ex/), [Máximas](/t2/Mx/), [Conceituações](/t2/Cc/)
-- Livros do Tomo III: [Berço](/t3/Be/), [Apologética](/t3/Ap/), [Poemas](/t3/Po/), [Glória](/t3/Gl/), [Poderio](/t3/Pd/), [Aconselhamentos](/t3/Ac/), [Reflexões](/t3/Re/), [Seitas](/t3/Si/), [Enfermos](/t3/En/), [Descanso](/t3/Da/), [Armagedon](/t3/Ar/)
+
+### [Tomo I — Ruptura](/t1/)
+
+Tomo I — Ruptura. Doze livros de desconstrução, crítica e despertar. Do diagnóstico do dogma à desconversão.
+
+- [An · Antiguidade](/t1/An/): Antiguidade — Tomo I da Bíblia Sagrada. 11 capítulos, 55 passagens.
+- [Se · Sermões](/t1/Se/): Sermões — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ma · Malignidades](/t1/Ma/): Malignidades — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [De · Desabafos](/t1/De/): Desabafos — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Te · Testemunhos](/t1/Te/): Testemunhos — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Db · Debates](/t1/Db/): Debates — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Sa · Satíricos](/t1/Sa/): Satíricos — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Af · Aforismos](/t1/Af/): Aforismos — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ds · Despertar](/t1/Ds/): Despertar — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Dc · Desconversão](/t1/Dc/): Desconversão — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Co · Constatações](/t1/Co/): Constatações — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ru · Ruptura](/t1/Ru/): Ruptura — Tomo I da Bíblia Sagrada. 3 capítulos, 15 passagens.
+
+### [Tomo II — Edificação](/t2/)
+
+Tomo II — Edificação. Quatorze livros de cosmovisão ateísta: princípios, valores e o caminho da lucidez.
+
+- [At · Ateísmo](/t2/At/): Ateísmo — Tomo II da Bíblia Sagrada. 3 capítulos, 263 passagens.
+- [Pi · Pirâmide](/t2/Pi/): Pirâmide — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ve · Verdade](/t2/Ve/): Verdade — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Gr · Grande](/t2/Gr/): Grande — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Pr · Princípios](/t2/Pr/): Princípios — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Va · Valores](/t2/Va/): Valores — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Cn · Condutas](/t2/Cn/): Condutas — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Fe · Fé](/t2/Fe/): Fé — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Jo · Jornada](/t2/Jo/): Jornada — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ae · Ateização](/t2/Ae/): Ateização — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ca · Catecismo](/t2/Ca/): Catecismo — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ex · Existencial](/t2/Ex/): Existencial — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Mx · Máximas](/t2/Mx/): Máximas — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Cc · Conceituações](/t2/Cc/): Conceituações — Tomo II da Bíblia Sagrada. 3 capítulos, 15 passagens.
+
+### [Tomo III — Consolidação](/t3/)
+
+Tomo III — Consolidação. Onze livros de multiplicação e vida prática. Como viver e transmitir a cosmovisão ateísta.
+
+- [Be · Berço](/t3/Be/): Berço — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ap · Apologética](/t3/Ap/): Apologética — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Po · Poemas](/t3/Po/): Poemas — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Gl · Glória](/t3/Gl/): Glória — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Pd · Poderio](/t3/Pd/): Poderio — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ac · Aconselhamentos](/t3/Ac/): Aconselhamentos — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Re · Reflexões](/t3/Re/): Reflexões — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Si · Seitas](/t3/Si/): Seitas — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [En · Enfermos](/t3/En/): Enfermos — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Da · Descanso](/t3/Da/): Descanso — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
+- [Ar · Armagedon](/t3/Ar/): Armagedon — Tomo III da Bíblia Sagrada. 3 capítulos, 15 passagens.
 
 ## Cosmovisão
 
@@ -27,10 +86,29 @@ Para citar: "Grande Ateu, [Sigla do livro] [Capítulo]:[Passagem]" — por exemp
 ## Escola Bíblica
 
 - [Escola Bíblica](/escola-biblica/): Temas, Fato ou Fake, Curiosidades, Comemorações, Lista de Feitos, Mini Artigos, Mapas Mentais e o Confronto — o que o app ensina, também no site.
+- [Temas](/escola-biblica/temas/): 28 temas em ordem alfabética, de Aconselhamento a Vida, com as passagens de cada um.
+- [Fato ou Fake](/escola-biblica/fato-ou-fake/): Aposte antes de ver a resposta — e descubra o que esta obra afirma de verdade.
+- [Curiosidades Bíblicas](/escola-biblica/curiosidades/): Você sabia? Fatos curtos sobre a Bíblia Sagrada.
+- [Comemorações e Consagrações](/escola-biblica/comemoracoes/): Dia da Bíblia, do Ateísmo, do Ateu e do Grande Ateu.
+- [Lista de Feitos](/escola-biblica/lista-de-feitos/): Condutas, tarefas e ações que te aproximam do Ateísmo.
 - [Mini Artigos](/escola-biblica/mini-artigos/): Artigos curtos sobre ciência, filosofia e Ateísmo.
+- [Confronto](/escola-biblica/confronto/): O que os credos e as seitas dizem, e o que o Ateísmo responde.
+
+### Mapas Mentais
+
 - [Mapas Mentais](/escola-biblica/mapas-mentais/): A Órbita do Ateísmo, o Plano Filosófico-Religioso, a Jornada, a Nuvem de Palavras, os Grandes Números e a Curva do Poder.
+- [Órbita do Ateísmo na Filosofia](/escola-biblica/mapas-mentais/orbita-do-ateismo-na-filosofia/): O Ateísmo no centro, as correntes que giram em volta e o Teísmo por fora.
+- [Plano Filosófico-Religioso](/escola-biblica/mapas-mentais/plano-filosofico-religioso/): Plano cartesiano: Mal × Ateísmo, Religioso × Filosófico.
+- [Jornada Ateísta](/escola-biblica/mapas-mentais/jornada-ateista/): Do nascimento Ateu ao Grande Ateu: as passagens entre os cinco estágios.
+- [Triunfos: o que se ganha](/escola-biblica/mapas-mentais/triunfos/): Despertar, Lucidez, Graça, Glória — o que cada passo da Jornada traz.
+- [Trilha da Jornada](/escola-biblica/mapas-mentais/trilha-da-jornada/): Os cinco estágios até o Grande Ateu: passagens, triunfos e os termos de cada um.
+- [Nuvem de Palavras](/escola-biblica/mapas-mentais/nuvem-de-palavras/): Ateu e Ateísmo: sinônimos, termos-chave e o que lembram — Clássica e Cruzada.
+- [Grandes Números](/escola-biblica/mapas-mentais/grandes-numeros/): O tamanho dos sem religião no mundo e no Brasil, em 5 números com fonte.
+- [A Curva do Poder](/escola-biblica/mapas-mentais/curva-do-poder/): y = -0,00005x³ — Esquerda e Justiça no alto, Direita e Injustiça no fundo.
 
 ## Comunidade
+
+O que os visitantes publicam é carregado na hora, do mesmo banco do app; as páginas abaixo explicam cada espaço.
 
 - [Leia e Poste!](/se-envolva/leia-e-poste/): Feed da comunidade — leia, filtre e publique.
 - [Votações e Questionário](/se-envolva/votacoes/): Participe das enquetes e do Censo do Grande Ateu.
@@ -42,7 +120,7 @@ Para citar: "Grande Ateu, [Sigla do livro] [Capítulo]:[Passagem]" — por exemp
 - [Postagens](/se-envolva/postagens/): Monte imagens com frases para compartilhar.
 - [Compactador de PDF](/se-envolva/compactador-de-pdf/): Compactador de PDF gratuito e privado. Seu arquivo nunca sai do seu computador — tudo processado localmente no browser.
 
-## Projeto
+## Opcional
 
 - [Sobre](/sobre/): Sobre A Bíblia Sagrada e seu autor — Grande Ateu. Obra literária secular original em 3 tomos e 37 livros, fundada na razão, na ética e no humanismo.
 - [FAQ — Perguntas Frequentes](/faq/): Perguntas frequentes sobre A Bíblia Sagrada — Grande Ateu. O que é, quantos livros tem, como ler, autoria e muito mais.
