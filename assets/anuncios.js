@@ -33,12 +33,17 @@
   var ALTURA_BAIXA = 250;    // o formato menor, quando a janela é baixa para o vertical (21/12/2026)
   var ROTULO = 18;           // a linha "Publicidade" em cima
   var COLADO = 4;            // distância até a linha do conteúdo: a MESMA da barra das redes, do outro lado
-  var FOLGA = 8;             // respiro mínimo até a borda da tela
+  var FOLGA = 4;             // respiro mínimo até a borda da tela (21/12/2026: era 8 — com 4, a janela dele em 110% ganha o 160 de largura)
   var aside = null, larguraEscolhida = 0, alturaEscolhida = ALTURA, carregado = false, cfg = null, chegou = false;
 
   // Sem anúncio (bloqueador de anúncios, proteção contra rastreamento do navegador, script que não
   // carregou ou nada para mostrar): some TAMBÉM o rótulo "Publicidade" — nada de caixa vazia.
   function semAnuncio() { if (aside && !chegou) aside.style.visibility = 'hidden'; }
+
+  // 21/12/2026 ("no firefox o termo 'publicidade' aparece e desaparece rapidamente"): o espaço nasce
+  // INVISÍVEL e só aparece quando o anúncio de fato chega — com o anúncio bloqueado (a proteção contra
+  // rastreamento do Firefox, por exemplo), nada pisca.
+  function revelar() { chegou = true; if (aside) aside.style.visibility = 'visible'; }
 
   function larguraQueCabe() {
     if (window.innerWidth < 768 || !alturaQueCabe()) return 0; // sem altura nem para o menor: nem carrega
@@ -55,7 +60,7 @@
     aside = document.createElement('aside');
     aside.id = 'ga-anuncio-esq';
     aside.setAttribute('aria-label', 'Publicidade');
-    aside.style.cssText = 'position:fixed;z-index:48;display:none;width:' + largura + 'px;';
+    aside.style.cssText = 'position:fixed;z-index:48;display:none;visibility:hidden;width:' + largura + 'px;';
     var rotulo = document.createElement('div');
     rotulo.textContent = 'Publicidade';
     rotulo.style.cssText = 'height:' + ROTULO + 'px;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;' +
@@ -116,6 +121,15 @@
     document.head.appendChild(s);
   }
 
+  function amostraDeTeste() {
+    var v = document.getElementById('ga-anuncio-esq-vaga');
+    if (!v) return;
+    v.innerHTML = '<div style="width:100%;height:100%;box-sizing:border-box;border:1px dashed #9aa4b0;background:#d9dde2;' +
+      'color:#55606c;font:600 13px sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;">' +
+      '<span>Anúncio de teste</span><span style="font-weight:400">' + larguraEscolhida + ' × ' + alturaEscolhida + '</span></div>';
+    revelar();
+  }
+
   function anuncioDeTeste(vaga) {
     carregarScript(cfg.testeScript);
     window.googletag = window.googletag || { cmd: [] };
@@ -129,8 +143,14 @@
       // sem cookies (o script vem do endereço "limited ads" do Google — ver a planilha de links)
       googletag.pubads().setPrivacySettings({ limitedAds: true });
       googletag.pubads().addEventListener('slotRenderEnded', function (e) {
-        if (e.isEmpty) { semAnuncio(); return; } // sem anúncio: nem o rótulo
-        chegou = true;
+        if (e.isEmpty) {
+          // 21/12/2026: o bloco de EXEMPLO do Google não tem os tamanhos do formato menor (120 × 240,
+          // 160 × 250): no modo de teste, uma caixa "Anúncio de teste" do tamanho certo mostra o lugar e a
+          // medida. No AdSense de verdade continua: sem anúncio, nem o rótulo.
+          if (alturaEscolhida < ALTURA) { amostraDeTeste(); return; }
+          semAnuncio(); return; // sem anúncio: nem o rótulo
+        }
+        revelar();
         ajustarAoAnuncio(e.size && e.size[0], e.size && e.size[1]);
       });
       googletag.enableServices();
@@ -171,6 +191,13 @@
     ins.setAttribute('data-ad-slot', cfg.adsenseBloco);
     vaga.appendChild(ins);
     (window.adsbygoogle = window.adsbygoogle || []).push({});
+    // o AdSense marca data-ad-status no <ins>: "filled" = chegou (aparece), "unfilled" = não veio
+    if (window.MutationObserver) {
+      new MutationObserver(function (_, obs) {
+        var st = ins.getAttribute('data-ad-status');
+        if (st === 'filled') { revelar(); obs.disconnect(); } else if (st === 'unfilled') { semAnuncio(); obs.disconnect(); }
+      }).observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+    }
   }
 
   function talvezMostrar() {
@@ -191,7 +218,7 @@
     // se em 10 s nada chegou, o rótulo sai; no AdSense, o próprio Google marca data-ad-status="filled"
     setTimeout(function () {
       var ins = vaga.querySelector('ins.adsbygoogle');
-      if (ins && ins.getAttribute('data-ad-status') === 'filled') chegou = true;
+      if (ins && ins.getAttribute('data-ad-status') === 'filled') revelar();
       semAnuncio();
     }, 10000);
   }
