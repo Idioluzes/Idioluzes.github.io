@@ -158,3 +158,21 @@ html.dark .hover\:shadow-md:hover {
 @media (min-width: 1152px) {
   main > section, #ga-footer { max-width: 1152px; margin-left: auto !important; margin-right: auto !important; }
 }
+
+/* 21/12/2026, pedido dele: "eu só quero fazer com que a centralização da página seja levemente deslocada
+   pra direita, fazendo com que o espaço livre a esquerda fique maior que o da direita permitindo ao menos
+   um nivel de zoom sem quebrar a publicidade". A coluna do site (cabeçalho, conteúdo e rodapé) anda até
+   60 px para a direita, mas nunca tira da direita os 52 px da barra das redes (48 + 4 de respiro): em tela
+   apertada o deslocamento diminui até zero — e, se ainda faltar lugar para a barra das redes, a coluna
+   recua até 40 px para a ESQUERDA (antes, com 125% de zoom, a barra ficava cortada na borda); com zoom
+   grande o anúncio some como antes (quem dá 130% quer só o conteúdo). As linhas verticais, a barra das redes, o anúncio e os botões de anterior/próximo se
+   posicionam pela coluna do cabeçalho (mobile.js, anuncios.js) — acompanham sozinhos. O "%" do left é a
+   largura de quem contém (já sem a barra de rolagem): por isso o <main> estreito (max-w-*xl mx-auto, a Bíblia
+   e afins) anda ele mesmo, e no <main> de largura toda andam os filhos. No celular (< 768 px) nada muda. */
+@media (min-width: 768px) {
+  header .max-w-6xl, main.mx-auto, main:not(.mx-auto) > *, #ga-footer {
+    position: relative;
+    /* o recuo à esquerda só usa a sobra que existe (tela mais estreita que a coluna: zero) */
+    left: clamp(max(-40px, min(0px, calc((1152px - 100%) / 2))), calc((100% - 1152px) / 2 - 52px), 60px);
+  }
+}

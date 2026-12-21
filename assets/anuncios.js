@@ -17,6 +17,11 @@
 //      – teste: o bloco de EXEMPLO do Google (Google Publisher Tag), que mostra anúncio sem conta e
 //        não paga nada; pedido sem cookies (limitedAds), para não precisar de aviso de cookies;
 //      – adsense: o bloco vertical da conta dele (ca-pub-… e data-ad-slot).
+//  • 21/12/2026, decisão dele ("Formato menor"): janela baixa demais para o vertical PARADO (600 de altura +
+//    o rótulo, abaixo do cabeçalho) — o caso da tela dele com 110% de zoom — pede um anúncio MAIS BAIXO, de
+//    250: 300 × 250 se couber 300 de largura, 160 × 250 com 160, 120 × 240 com 120. Sem altura nem para ele,
+//    não aparece. Junto, o site andou um pouco para a direita (assets/custom.css), para a lateral esquerda
+//    aguentar um nível de zoom a mais.
 // ═══════════════════════════════════════════════════════════════════════════
 (function () {
   'use strict';
@@ -24,18 +29,19 @@
   window.__gaAnuncios = true;
 
   var TOPO = 130;            // o mesmo topo da barra das redes, do outro lado
-  var ALTURA = 600;
+  var ALTURA = 600;          // o vertical (o que mais rende)
+  var ALTURA_BAIXA = 250;    // o formato menor, quando a janela é baixa para o vertical (21/12/2026)
   var ROTULO = 18;           // a linha "Publicidade" em cima
   var COLADO = 4;            // distância até a linha do conteúdo: a MESMA da barra das redes, do outro lado
   var FOLGA = 8;             // respiro mínimo até a borda da tela
-  var aside = null, larguraEscolhida = 0, carregado = false, cfg = null, chegou = false;
+  var aside = null, larguraEscolhida = 0, alturaEscolhida = ALTURA, carregado = false, cfg = null, chegou = false;
 
   // Sem anúncio (bloqueador de anúncios, proteção contra rastreamento do navegador, script que não
   // carregou ou nada para mostrar): some TAMBÉM o rótulo "Publicidade" — nada de caixa vazia.
   function semAnuncio() { if (aside && !chegou) aside.style.visibility = 'hidden'; }
 
   function larguraQueCabe() {
-    if (window.innerWidth < 768 || !cabeNaAltura()) return 0; // sem altura para o anúncio inteiro: nem carrega
+    if (window.innerWidth < 768 || !alturaQueCabe()) return 0; // sem altura nem para o menor: nem carrega
     var cnt = document.querySelector('header .max-w-6xl') || document.querySelector('header > div');
     if (!cnt) return 0;
     var livre = cnt.getBoundingClientRect().left - COLADO - FOLGA;
@@ -56,7 +62,7 @@
       'color:#8B8B8B;text-align:center;font-family:sans-serif;';
     var vaga = document.createElement('div');
     vaga.id = 'ga-anuncio-esq-vaga';
-    vaga.style.cssText = 'width:' + largura + 'px;height:' + ALTURA + 'px;text-align:center;';
+    vaga.style.cssText = 'width:' + largura + 'px;height:' + alturaEscolhida + 'px;text-align:center;';
     aside.appendChild(rotulo);
     aside.appendChild(vaga);
     document.body.appendChild(aside);
@@ -74,10 +80,11 @@
     aside.style.left = Math.round(esquerda - COLADO - larguraEscolhida) + 'px';
     // 19/12/2026, pedido dele: NÃO sobe no fim da página — "não vejo problema do adsense mostrar em
     // cima da parte esquerda do rodapé pois lá não atrapalha em nada". Fica sempre no mesmo lugar.
-    if (!cabeNaAltura()) { aside.style.display = 'none'; return; }
+    // o anúncio já carregado não muda de tamanho: se a janela ficou baixa demais para ele, some
+    if (alturaQueCabe() < alturaEscolhida) { aside.style.display = 'none'; return; }
     // tela baixa (notebook): sobe até logo abaixo do cabeçalho para caber INTEIRO (anúncio cortado
     // não conta e fica feio)
-    var alto = ALTURA + ROTULO;
+    var alto = alturaEscolhida + ROTULO;
     var topo = Math.max(topoMinimo(), Math.min(TOPO, window.innerHeight - 8 - alto));
     aside.style.top = topo + 'px';
     aside.style.display = 'block';
@@ -91,8 +98,13 @@
     return pos === 'fixed' || pos === 'sticky' ? Math.max(8, h.getBoundingClientRect().bottom + 8) : 8;
   }
 
-  function cabeNaAltura() {
-    return window.innerHeight - 8 - topoMinimo() >= ALTURA + ROTULO;
+  // A maior altura de anúncio que cabe INTEIRA abaixo do cabeçalho: o vertical (600) ou, numa janela
+  // baixa (21/12/2026, "Formato menor"), o de 250. 0 = nem o menor cabe.
+  function alturaQueCabe() {
+    var livre = window.innerHeight - 8 - topoMinimo() - ROTULO;
+    if (livre >= ALTURA) return ALTURA;
+    if (livre >= ALTURA_BAIXA) return ALTURA_BAIXA;
+    return 0;
   }
 
   function carregarScript(src, extra) {
@@ -108,15 +120,18 @@
     carregarScript(cfg.testeScript);
     window.googletag = window.googletag || { cmd: [] };
     googletag.cmd.push(function () {
-      // o bloco de exemplo do Google tem só 160 × 600 e 120 × 600: pede o maior que couber (sem sorteio)
-      var tamanhos = larguraEscolhida >= 160 ? [[160, ALTURA]] : [[120, ALTURA]]; // o exemplo só tem 160 e 120 (sem 300 × 600)
+      // o bloco de exemplo do Google tem só 160 × 600 e 120 × 600: pede o maior que couber (sem sorteio).
+      // Formato menor (21/12/2026): o tamanho escolhido e, de reserva, o 120 × 240 (o exemplo pode não ter).
+      var tamanhos = alturaEscolhida >= ALTURA
+        ? (larguraEscolhida >= 160 ? [[160, ALTURA]] : [[120, ALTURA]]) // o exemplo só tem 160 e 120 (sem 300 × 600)
+        : [[larguraEscolhida, alturaEscolhida], [120, 240]];
       googletag.defineSlot(cfg.testeBloco, tamanhos, vaga.id).addService(googletag.pubads());
       // sem cookies (o script vem do endereço "limited ads" do Google — ver a planilha de links)
       googletag.pubads().setPrivacySettings({ limitedAds: true });
       googletag.pubads().addEventListener('slotRenderEnded', function (e) {
         if (e.isEmpty) { semAnuncio(); return; } // sem anúncio: nem o rótulo
         chegou = true;
-        ajustarAoAnuncio(e.size && e.size[0]);
+        ajustarAoAnuncio(e.size && e.size[0], e.size && e.size[1]);
       });
       googletag.enableServices();
       googletag.display(vaga.id);
@@ -124,13 +139,25 @@
   }
 
   // O anúncio que veio pode ser mais estreito que o espaço (160 num espaço de 300): a coluna encolhe
-  // para a largura dele e continua colada à linha do conteúdo, com o rótulo em cima dele.
-  function ajustarAoAnuncio(largura) {
-    if (!largura || largura >= larguraEscolhida) return;
-    larguraEscolhida = largura;
-    aside.style.width = largura + 'px';
-    document.getElementById('ga-anuncio-esq-vaga').style.width = largura + 'px';
+  // para a largura dele e continua colada à linha do conteúdo, com o rótulo em cima dele. O mesmo com a
+  // altura (um 120 × 240 numa vaga de 250).
+  function ajustarAoAnuncio(largura, altura) {
+    var vaga = document.getElementById('ga-anuncio-esq-vaga');
+    if (altura && altura < alturaEscolhida) { alturaEscolhida = altura; vaga.style.height = altura + 'px'; }
+    if (largura && largura < larguraEscolhida) {
+      larguraEscolhida = largura;
+      aside.style.width = largura + 'px';
+      vaga.style.width = largura + 'px';
+    }
     posicionar();
+  }
+
+  // O formato menor para a largura que cabe: 300 × 250 (o "retângulo médio", o que mais rende entre os
+  // baixos), 160 × 250 ou 120 × 240.
+  function tamanhoBaixo(largura) {
+    if (largura >= 300) return [300, ALTURA_BAIXA];
+    if (largura >= 160) return [160, ALTURA_BAIXA];
+    return [120, 240];
   }
 
   function anuncioAdsense(vaga) {
@@ -139,7 +166,7 @@
     });
     var ins = document.createElement('ins');
     ins.className = 'adsbygoogle';
-    ins.style.cssText = 'display:inline-block;width:' + larguraEscolhida + 'px;height:' + ALTURA + 'px;';
+    ins.style.cssText = 'display:inline-block;width:' + larguraEscolhida + 'px;height:' + alturaEscolhida + 'px;';
     ins.setAttribute('data-ad-client', cfg.adsenseCliente);
     ins.setAttribute('data-ad-slot', cfg.adsenseBloco);
     vaga.appendChild(ins);
@@ -151,8 +178,14 @@
     var largura = larguraQueCabe();
     if (!largura) return; // sem espaço: nada carrega
     larguraEscolhida = largura;
+    alturaEscolhida = alturaQueCabe();
+    if (alturaEscolhida < ALTURA) { // janela baixa: o formato menor (21/12/2026)
+      var t = tamanhoBaixo(largura);
+      larguraEscolhida = t[0];
+      alturaEscolhida = t[1];
+    }
     carregado = true;
-    var vaga = criar(largura);
+    var vaga = criar(larguraEscolhida);
     posicionar();
     if (cfg.modo === 'adsense') anuncioAdsense(vaga); else anuncioDeTeste(vaga);
     // se em 10 s nada chegou, o rótulo sai; no AdSense, o próprio Google marca data-ad-status="filled"

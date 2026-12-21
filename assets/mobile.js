@@ -818,8 +818,12 @@
     // Linhas de borda no limite do container
     if (lineL) lineL.style.left = r.left  + 'px';
     if (lineR) lineR.style.left = r.right + 'px';
-    // Posiciona a barra colada à linha de conteúdo com pequeno respiro
-    if (bar) bar.style.left = (r.right + 4) + 'px';
+    // Posiciona a barra colada à linha de conteúdo com pequeno respiro. 21/12/2026: sem lugar para ela
+    // inteira à direita (zoom grande), some em vez de ficar cortada na borda da tela.
+    if (bar) {
+      bar.style.left = (r.right + 4) + 'px';
+      if (r.right + 4 + bar.offsetWidth > document.documentElement.clientWidth) bar.style.display = 'none';
+    }
   }
 
   window.addEventListener('resize', _posicionarSocialBar, { passive: true });
